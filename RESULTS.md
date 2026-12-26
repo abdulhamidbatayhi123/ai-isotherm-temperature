@@ -19,3 +19,9 @@ Must be said in the paper:
 - Medians are nearer 1 (0.90, 0.92): part of the gain is in large failures.
 Exploratory, found after the results: where the free model breaks rule T (162 of 676 tasks) R = 0.64 [0.53, 0.78], elsewhere 0.90
 [0.83, 0.97]. The free model breaks rule T in 26 % of tasks (group mean), the penalised one in 8 %.
+
+## Added after the results, 2026-12-27
+- Baselines (results/baselines.json): against Clausius-Clapeyron, on the points it covers, the free network is worse NEAR (1.14 [1.03, 1.27]), not resolved FAR
+  (1.17 [1.00, 1.40]); with rule T there is no difference larger than 25 % (0.97 NEAR, 0.94 FAR). All models are far better than copying the nearest isotherm.
+- One water set carries identical points at 393 and 413 K (results/duplicates.json); without it no confirmatory ratio changes by more than 0.001.
+- Tasks in which the free network breaks rule T carry 54 % of the total gain (paper/split.py), so "mostly" would be too strong.

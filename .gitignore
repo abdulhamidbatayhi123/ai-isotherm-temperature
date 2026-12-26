@@ -1,2 +1,6 @@
 data_raw/
 __pycache__/
+paper/main.log
+paper/main.aux
+paper/main.blg
+paper/main.spl

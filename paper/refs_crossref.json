@@ -1,0 +1,1234 @@
+{
+ "10.1021/ja02242a004": {
+  "title": "THE ADSORPTION OF GASES ON PLANE SURFACES OF GLASS, MICA AND PLATINUM.",
+  "authors": [
+   [
+    "Langmuir",
+    "Irving"
+   ]
+  ],
+  "journal": "J. Am. Chem. Soc.",
+  "full": "Journal of the American Chemical Society",
+  "volume": "40",
+  "issue": "9",
+  "page": "1361-1403",
+  "year": 1918,
+  "type": "journal-article"
+ },
+ "10.1063/1.1746922": {
+  "title": "On the Structure of a Catalyst Surface",
+  "authors": [
+   [
+    "Sips",
+    "Robert"
+   ]
+  ],
+  "journal": "The Journal of Chemical Physics",
+  "full": "The Journal of Chemical Physics",
+  "volume": "16",
+  "issue": "5",
+  "page": "490-495",
+  "year": 1948,
+  "type": "journal-article"
+ },
+ "10.1039/D0DT01784A": {
+  "title": "A practical guide to calculate the isosteric heat/enthalpy of adsorption  via  adsorption isotherms in metal–organic frameworks, MOFs",
+  "authors": [
+   [
+    "Nuhnen",
+    "Alexander"
+   ],
+   [
+    "Janiak",
+    "Christoph"
+   ]
+  ],
+  "journal": "Dalton Trans.",
+  "full": "Dalton Transactions",
+  "volume": "49",
+  "issue": "30",
+  "page": "10295-10307",
+  "year": 2020,
+  "type": "journal-article"
+ },
+ "10.1021/acs.jpcb.2c04583": {
+  "title": "Temperature Extrapolation of Henry’s Law Constants and the Isosteric Heat of Adsorption",
+  "authors": [
+   [
+    "Siderius",
+    "Daniel W."
+   ],
+   [
+    "Hatch",
+    "Harold W."
+   ],
+   [
+    "Shen",
+    "Vincent K."
+   ]
+  ],
+  "journal": "J. Phys. Chem. B",
+  "full": "The Journal of Physical Chemistry B",
+  "volume": "126",
+  "issue": "40",
+  "page": "7999-8009",
+  "year": 2022,
+  "type": "journal-article"
+ },
+ "10.1021/acs.langmuir.5c01081": {
+  "title": "Toward Faster Adsorbent Screening via the Multisite-Whittaker Approximation",
+  "authors": [
+   [
+    "Blankenship",
+    "L. Scott"
+   ],
+   [
+    "Iacomi",
+    "Paul"
+   ]
+  ],
+  "journal": "Langmuir",
+  "full": "Langmuir",
+  "volume": "41",
+  "issue": "32",
+  "page": "21243-21251",
+  "year": 2025,
+  "type": "journal-article"
+ },
+ "10.1021/acs.iecr.3c01358": {
+  "title": "A Robust Framework for Generating Adsorption Isotherms to Screen Materials for Carbon Capture",
+  "authors": [
+   [
+    "Moubarak",
+    "Elias"
+   ],
+   [
+    "Moosavi",
+    "Seyed Mohamad"
+   ],
+   [
+    "Charalambous",
+    "Charithea"
+   ],
+   [
+    "Garcia",
+    "Susana"
+   ],
+   [
+    "Smit",
+    "Berend"
+   ]
+  ],
+  "journal": "Ind. Eng. Chem. Res.",
+  "full": "Industrial &amp; Engineering Chemistry Research",
+  "volume": "62",
+  "issue": "26",
+  "page": "10252-10265",
+  "year": 2023,
+  "type": "journal-article"
+ },
+ "10.1016/j.compchemeng.2026.109678": {
+  "title": "Clapeyron neural networks for single-species vapor–liquid equilibria",
+  "authors": [
+   [
+    "Pavšek",
+    "Jan"
+   ],
+   [
+    "Mitsos",
+    "Alexander"
+   ],
+   [
+    "Sim",
+    "Elvis J."
+   ],
+   [
+    "Rittig",
+    "Jan G."
+   ]
+  ],
+  "journal": "Computers &amp; Chemical Engineering",
+  "full": "Computers &amp; Chemical Engineering",
+  "volume": "211",
+  "issue": null,
+  "page": "109678",
+  "year": 2026,
+  "type": "journal-article"
+ },
+ "10.1016/j.cma.2026.119260": {
+  "title": "Learning inelastic constitutive models from stress–strain data under hard thermodynamic constraints",
+  "authors": [
+   [
+    "Masi",
+    "Filippo"
+   ]
+  ],
+  "journal": "Computer Methods in Applied Mechanics and Engineering",
+  "full": "Computer Methods in Applied Mechanics and Engineering",
+  "volume": "461",
+  "issue": null,
+  "page": "119260",
+  "year": 2026,
+  "type": "journal-article"
+ },
+ "10.1016/j.jcp.2018.10.045": {
+  "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+  "authors": [
+   [
+    "Raissi",
+    "M."
+   ],
+   [
+    "Perdikaris",
+    "P."
+   ],
+   [
+    "Karniadakis",
+    "G.E."
+   ]
+  ],
+  "journal": "Journal of Computational Physics",
+  "full": "Journal of Computational Physics",
+  "volume": "378",
+  "issue": null,
+  "page": "686-707",
+  "year": 2019,
+  "type": "journal-article"
+ },
+ "10.1038/s42254-021-00314-5": {
+  "title": "Physics-informed machine learning",
+  "authors": [
+   [
+    "Karniadakis",
+    "George Em"
+   ],
+   [
+    "Kevrekidis",
+    "Ioannis G."
+   ],
+   [
+    "Lu",
+    "Lu"
+   ],
+   [
+    "Perdikaris",
+    "Paris"
+   ],
+   [
+    "Wang",
+    "Sifan"
+   ],
+   [
+    "Yang",
+    "Liu"
+   ]
+  ],
+  "journal": "Nat Rev Phys",
+  "full": "Nature Reviews Physics",
+  "volume": "3",
+  "issue": "6",
+  "page": "422-440",
+  "year": 2021,
+  "type": "journal-article"
+ },
+ "10.1109/TNN.2010.2044803": {
+  "title": "Monotone and Partially Monotone Neural Networks",
+  "authors": [
+   [
+    "Daniels",
+    "Hennie"
+   ],
+   [
+    "Velikova",
+    "Marina"
+   ]
+  ],
+  "journal": "IEEE Trans. Neural Netw.",
+  "full": "IEEE Transactions on Neural Networks",
+  "volume": "21",
+  "issue": "6",
+  "page": "906-917",
+  "year": 2010,
+  "type": "journal-article"
+ },
+ "10.1021/acs.chemmater.7b04287": {
+  "title": "How Reproducible Are Isotherm Measurements in Metal–Organic Frameworks?",
+  "authors": [
+   [
+    "Park",
+    "Jongwoo"
+   ],
+   [
+    "Howe",
+    "Joshua D."
+   ],
+   [
+    "Sholl",
+    "David S."
+   ]
+  ],
+  "journal": "Chem. Mater.",
+  "full": "Chemistry of Materials",
+  "volume": "29",
+  "issue": "24",
+  "page": "10487-10495",
+  "year": 2017,
+  "type": "journal-article"
+ },
+ "10.1021/la026399h": {
+  "title": "Adsorption in Porous Materials at High Pressure: Theory and Experiment",
+  "authors": [
+   [
+    "Myers",
+    "A. L."
+   ],
+   [
+    "Monson",
+    "P. A."
+   ]
+  ],
+  "journal": "Langmuir",
+  "full": "Langmuir",
+  "volume": "18",
+  "issue": "26",
+  "page": "10261-10273",
+  "year": 2002,
+  "type": "journal-article"
+ },
+ "10.1038/nature14327": {
+  "title": "Cooperative insertion of CO2 in diamine-appended metal-organic frameworks",
+  "authors": [
+   [
+    "McDonald",
+    "Thomas M."
+   ],
+   [
+    "Mason",
+    "Jarad A."
+   ],
+   [
+    "Kong",
+    "Xueqian"
+   ],
+   [
+    "Bloch",
+    "Eric D."
+   ],
+   [
+    "Gygi",
+    "David"
+   ],
+   [
+    "Dani",
+    "Alessandro"
+   ],
+   [
+    "Crocellà",
+    "Valentina"
+   ],
+   [
+    "Giordanino",
+    "Filippo"
+   ],
+   [
+    "Odoh",
+    "Samuel O."
+   ],
+   [
+    "Drisdell",
+    "Walter S."
+   ],
+   [
+    "Vlaisavljevich",
+    "Bess"
+   ],
+   [
+    "Dzubak",
+    "Allison L."
+   ],
+   [
+    "Poloni",
+    "Roberta"
+   ],
+   [
+    "Schnell",
+    "Sondre K."
+   ],
+   [
+    "Planas",
+    "Nora"
+   ],
+   [
+    "Lee",
+    "Kyuho"
+   ],
+   [
+    "Pascal",
+    "Tod"
+   ],
+   [
+    "Wan",
+    "Liwen F."
+   ],
+   [
+    "Prendergast",
+    "David"
+   ],
+   [
+    "Neaton",
+    "Jeffrey B."
+   ],
+   [
+    "Smit",
+    "Berend"
+   ],
+   [
+    "Kortright",
+    "Jeffrey B."
+   ],
+   [
+    "Gagliardi",
+    "Laura"
+   ],
+   [
+    "Bordiga",
+    "Silvia"
+   ],
+   [
+    "Reimer",
+    "Jeffrey A."
+   ],
+   [
+    "Long",
+    "Jeffrey R."
+   ]
+  ],
+  "journal": "Nature",
+  "full": "Nature",
+  "volume": "519",
+  "issue": "7543",
+  "page": "303-308",
+  "year": 2015,
+  "type": "journal-article"
+ },
+ "10.1039/C4CS00101J": {
+  "title": "Flexible metal–organic frameworks",
+  "authors": [
+   [
+    "Schneemann",
+    "A."
+   ],
+   [
+    "Bon",
+    "V."
+   ],
+   [
+    "Schwedler",
+    "I."
+   ],
+   [
+    "Senkovska",
+    "I."
+   ],
+   [
+    "Kaskel",
+    "S."
+   ],
+   [
+    "Fischer",
+    "R. A."
+   ]
+  ],
+  "journal": "Chem. Soc. Rev.",
+  "full": "Chem. Soc. Rev.",
+  "volume": "43",
+  "issue": "16",
+  "page": "6062-6096",
+  "year": 2014,
+  "type": "journal-article"
+ },
+ "10.1137/0111030": {
+  "title": "An Algorithm for Least-Squares Estimation of Nonlinear Parameters",
+  "authors": [
+   [
+    "Marquardt",
+    "Donald W."
+   ]
+  ],
+  "journal": "Journal of the Society for Industrial and Applied Mathematics",
+  "full": "Journal of the Society for Industrial and Applied Mathematics",
+  "volume": "11",
+  "issue": "2",
+  "page": "431-441",
+  "year": 1963,
+  "type": "journal-article"
+ },
+ "10.1007/s10450-018-9958-x": {
+  "title": "A reference high-pressure CO2 adsorption isotherm for ammonium ZSM-5 zeolite: results of an interlaboratory study",
+  "authors": [
+   [
+    "Nguyen",
+    "H. G. T."
+   ],
+   [
+    "Espinal",
+    "L."
+   ],
+   [
+    "van Zee",
+    "R. D."
+   ],
+   [
+    "Thommes",
+    "M."
+   ],
+   [
+    "Toman",
+    "B."
+   ],
+   [
+    "Hudson",
+    "M. S. L."
+   ],
+   [
+    "Mangano",
+    "E."
+   ],
+   [
+    "Brandani",
+    "S."
+   ],
+   [
+    "Broom",
+    "D. P."
+   ],
+   [
+    "Benham",
+    "M. J."
+   ],
+   [
+    "Cychosz",
+    "K."
+   ],
+   [
+    "Bertier",
+    "P."
+   ],
+   [
+    "Yang",
+    "F."
+   ],
+   [
+    "Krooss",
+    "B. M."
+   ],
+   [
+    "Siegelman",
+    "R. L."
+   ],
+   [
+    "Hakuman",
+    "M."
+   ],
+   [
+    "Nakai",
+    "K."
+   ],
+   [
+    "Ebner",
+    "A. D."
+   ],
+   [
+    "Erden",
+    "L."
+   ],
+   [
+    "Ritter",
+    "J. A."
+   ],
+   [
+    "Moran",
+    "A."
+   ],
+   [
+    "Talu",
+    "O."
+   ],
+   [
+    "Huang",
+    "Y."
+   ],
+   [
+    "Walton",
+    "K. S."
+   ],
+   [
+    "Billemont",
+    "P."
+   ],
+   [
+    "De Weireld",
+    "G."
+   ]
+  ],
+  "journal": "Adsorption",
+  "full": "Adsorption",
+  "volume": "24",
+  "issue": "6",
+  "page": "531-539",
+  "year": 2018,
+  "type": "journal-article"
+ },
+ "10.1021/cr2003272": {
+  "title": "Carbon Dioxide Capture in Metal–Organic Frameworks",
+  "authors": [
+   [
+    "Sumida",
+    "Kenji"
+   ],
+   [
+    "Rogow",
+    "David L."
+   ],
+   [
+    "Mason",
+    "Jarad A."
+   ],
+   [
+    "McDonald",
+    "Thomas M."
+   ],
+   [
+    "Bloch",
+    "Eric D."
+   ],
+   [
+    "Herm",
+    "Zoey R."
+   ],
+   [
+    "Bae",
+    "Tae-Hyun"
+   ],
+   [
+    "Long",
+    "Jeffrey R."
+   ]
+  ],
+  "journal": "Chem. Rev.",
+  "full": "Chemical Reviews",
+  "volume": "112",
+  "issue": "2",
+  "page": "724-781",
+  "year": 2012,
+  "type": "journal-article"
+ },
+ "10.1021/acs.energyfuels.6c02221": {
+  "title": "Adsorption Isotherm Modeling for Post-Combustion CO2 Capture: A Critical Review and Engineering Perspective",
+  "authors": [
+   [
+    "Raganati",
+    "Federica"
+   ],
+   [
+    "Ammendola",
+    "Paola"
+   ]
+  ],
+  "journal": "Energy &amp; Fuels",
+  "full": "Energy &amp; Fuels",
+  "volume": "40",
+  "issue": "30",
+  "page": "16210-16246",
+  "year": 2026,
+  "type": "journal-article"
+ },
+ "10.1016/j.cej.2023.146553": {
+  "title": "Gaussian process regression for prediction of hydrogen adsorption temperature–pressure dependence curves in metal–organic frameworks",
+  "authors": [
+   [
+    "Cao",
+    "Zijian"
+   ],
+   [
+    "Wu",
+    "Xuanjun"
+   ],
+   [
+    "Tang",
+    "Biyun"
+   ],
+   [
+    "Cai",
+    "Weiquan"
+   ]
+  ],
+  "journal": "Chemical Engineering Journal",
+  "full": "Chemical Engineering Journal",
+  "volume": "476",
+  "issue": null,
+  "page": "146553",
+  "year": 2023,
+  "type": "journal-article"
+ },
+ "10.1021/acs.jpcc.1c05266": {
+  "title": "Efficient Models for Predicting Temperature-Dependent Henry’s Constants and Adsorption Selectivities for Diverse Collections of Molecules in Metal–Organic Frameworks",
+  "authors": [
+   [
+    "Yu",
+    "Xiaohan"
+   ],
+   [
+    "Choi",
+    "Sihoon"
+   ],
+   [
+    "Tang",
+    "Dai"
+   ],
+   [
+    "Medford",
+    "Andrew J."
+   ],
+   [
+    "Sholl",
+    "David S."
+   ]
+  ],
+  "journal": "J. Phys. Chem. C",
+  "full": "The Journal of Physical Chemistry C",
+  "volume": "125",
+  "issue": "32",
+  "page": "18046-18057",
+  "year": 2021,
+  "type": "journal-article"
+ },
+ "10.1177/2515245918770963": {
+  "title": "Equivalence Testing for Psychological Research: A Tutorial",
+  "authors": [
+   [
+    "Lakens",
+    "Daniël"
+   ],
+   [
+    "Scheel",
+    "Anne M."
+   ],
+   [
+    "Isager",
+    "Peder M."
+   ]
+  ],
+  "journal": "Advances in Methods and Practices in Psychological Science",
+  "full": "Advances in Methods and Practices in Psychological Science",
+  "volume": "1",
+  "issue": "2",
+  "page": "259-269",
+  "year": 2018,
+  "type": "journal-article"
+ },
+ "10.1073/pnas.1708274114": {
+  "title": "The preregistration revolution",
+  "authors": [
+   [
+    "Nosek",
+    "Brian A."
+   ],
+   [
+    "Ebersole",
+    "Charles R."
+   ],
+   [
+    "DeHaven",
+    "Alexander C."
+   ],
+   [
+    "Mellor",
+    "David T."
+   ]
+  ],
+  "journal": "Proc. Natl. Acad. Sci. U.S.A.",
+  "full": "Proceedings of the National Academy of Sciences",
+  "volume": "115",
+  "issue": "11",
+  "page": "2600-2606",
+  "year": 2018,
+  "type": "journal-article"
+ },
+ "10.1038/s41524-025-01819-8": {
+  "title": "Neural ordinary differential equations (ODEs) for smooth, high-accuracy isotherm reconstruction, interpolation, and extrapolation",
+  "authors": [
+   [
+    "Lin",
+    "Emily"
+   ],
+   [
+    "Wang",
+    "Evelyn"
+   ],
+   [
+    "Deng",
+    "Sili"
+   ]
+  ],
+  "journal": "npj Comput Mater",
+  "full": "npj Computational Materials",
+  "volume": "11",
+  "issue": "1",
+  "page": "348",
+  "year": 2025,
+  "type": "journal-article"
+ },
+ "10.1021/acs.iecr.4c01395": {
+  "title": "Adsorption Modeling Based on Classical Density Functional Theory and PC-SAFT: Temperature Extrapolation and Fluid Transfer",
+  "authors": [
+   [
+    "Mayer",
+    "Fabian"
+   ],
+   [
+    "Rehner",
+    "Philipp"
+   ],
+   [
+    "Seiler",
+    "Jan"
+   ],
+   [
+    "Schilling",
+    "Johannes"
+   ],
+   [
+    "Gross",
+    "Joachim"
+   ],
+   [
+    "Bardow",
+    "André"
+   ]
+  ],
+  "journal": "Ind. Eng. Chem. Res.",
+  "full": "Industrial &amp; Engineering Chemistry Research",
+  "volume": "63",
+  "issue": "32",
+  "page": "14137-14147",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "10.1021/acs.chemrev.0c01266": {
+  "title": "Performance-Based Screening of Porous Materials for Carbon Capture",
+  "authors": [
+   [
+    "Farmahini",
+    "Amir H."
+   ],
+   [
+    "Krishnamurthy",
+    "Shreenath"
+   ],
+   [
+    "Friedrich",
+    "Daniel"
+   ],
+   [
+    "Brandani",
+    "Stefano"
+   ],
+   [
+    "Sarkisov",
+    "Lev"
+   ]
+  ],
+  "journal": "Chem. Rev.",
+  "full": "Chemical Reviews",
+  "volume": "121",
+  "issue": "17",
+  "page": "10666-10741",
+  "year": 2021,
+  "type": "journal-article"
+ },
+ "10.1021/acsomega.6c08678": {
+  "title": "Thermodynamically Constrained Deep Learning for Hydrogen Sorption Prediction: Overcoming Classical Isotherm Generalization Failure through Physics-Informed Cross-Lithology Transferability",
+  "authors": [
+   [
+    "Nooraiepour",
+    "Mohammad"
+   ],
+   [
+    "Masoudi",
+    "Mohammad"
+   ],
+   [
+    "Song",
+    "Zezhang"
+   ],
+   [
+    "Hellevang",
+    "Helge"
+   ]
+  ],
+  "journal": "ACS Omega",
+  "full": "ACS Omega",
+  "volume": "11",
+  "issue": "45",
+  "page": "70917-70951",
+  "year": 2026,
+  "type": "journal-article"
+ },
+ "10.1109/tkde.2021.3079836": {
+  "title": "Informed Machine Learning - A Taxonomy and Survey of Integrating Prior Knowledge into Learning Systems",
+  "authors": [
+   [
+    "von Rueden",
+    "Laura"
+   ],
+   [
+    "Mayer",
+    "Sebastian"
+   ],
+   [
+    "Beckh",
+    "Katharina"
+   ],
+   [
+    "Georgiev",
+    "Bogdan"
+   ],
+   [
+    "Giesselbach",
+    "Sven"
+   ],
+   [
+    "Heese",
+    "Raoul"
+   ],
+   [
+    "Kirsch",
+    "Birgit"
+   ],
+   [
+    "Walczak",
+    "Michal"
+   ],
+   [
+    "Pfrommer",
+    "Julius"
+   ],
+   [
+    "Pick",
+    "Annika"
+   ],
+   [
+    "Ramamurthy",
+    "Rajkumar"
+   ],
+   [
+    "Garcke",
+    "Jochen"
+   ],
+   [
+    "Bauckhage",
+    "Christian"
+   ],
+   [
+    "Schuecker",
+    "Jannis"
+   ]
+  ],
+  "journal": "IEEE Trans. Knowl. Data Eng.",
+  "full": "IEEE Transactions on Knowledge and Data Engineering",
+  "volume": null,
+  "issue": null,
+  "page": "1-1",
+  "year": 2021,
+  "type": "journal-article"
+ },
+ "10.1039/d3dd00103b": {
+  "title": "Gibbs–Duhem-informed neural networks for binary activity coefficient prediction",
+  "authors": [
+   [
+    "Rittig",
+    "Jan G."
+   ],
+   [
+    "Felton",
+    "Kobi C."
+   ],
+   [
+    "Lapkin",
+    "Alexei A."
+   ],
+   [
+    "Mitsos",
+    "Alexander"
+   ]
+  ],
+  "journal": "Digital Discovery",
+  "full": "Digital Discovery",
+  "volume": "2",
+  "issue": "6",
+  "page": "1752-1767",
+  "year": 2023,
+  "type": "journal-article"
+ },
+ "10.1137/21m1397908": {
+  "title": "Physics-Informed Neural Networks with Hard Constraints for Inverse Design",
+  "authors": [
+   [
+    "Lu",
+    "Lu"
+   ],
+   [
+    "Pestourie",
+    "Raphaël"
+   ],
+   [
+    "Yao",
+    "Wenjie"
+   ],
+   [
+    "Wang",
+    "Zhicheng"
+   ],
+   [
+    "Verdugo",
+    "Francesc"
+   ],
+   [
+    "Johnson",
+    "Steven G."
+   ]
+  ],
+  "journal": "SIAM J. Sci. Comput.",
+  "full": "SIAM Journal on Scientific Computing",
+  "volume": "43",
+  "issue": "6",
+  "page": "B1105-B1132",
+  "year": 2021,
+  "type": "journal-article"
+ },
+ "10.1021/la102186q": {
+  "title": "Net Adsorption: A Thermodynamic Framework for Supercritical Gas Adsorption and Storage in Porous Solids",
+  "authors": [
+   [
+    "Gumma",
+    "Sasidhar"
+   ],
+   [
+    "Talu",
+    "Orhan"
+   ]
+  ],
+  "journal": "Langmuir",
+  "full": "Langmuir",
+  "volume": "26",
+  "issue": "22",
+  "page": "17013-17023",
+  "year": 2010,
+  "type": "journal-article"
+ },
+ "10.1039/c1ee01720a": {
+  "title": "Evaluating metal–organic frameworks for post-combustion carbon dioxide capture via temperature swing adsorption",
+  "authors": [
+   [
+    "Mason",
+    "Jarad A."
+   ],
+   [
+    "Sumida",
+    "Kenji"
+   ],
+   [
+    "Herm",
+    "Zoey R."
+   ],
+   [
+    "Krishna",
+    "Rajamani"
+   ],
+   [
+    "Long",
+    "Jeffrey. R."
+   ]
+  ],
+  "journal": "Energy Environ. Sci.",
+  "full": "Energy &amp; Environmental Science",
+  "volume": "4",
+  "issue": "8",
+  "page": "3030",
+  "year": 2011,
+  "type": "journal-article"
+ },
+ "10.1038/s41565-020-0673-x": {
+  "title": "MOF water harvesters",
+  "authors": [
+   [
+    "Hanikel",
+    "Nikita"
+   ],
+   [
+    "Prévot",
+    "Mathieu S."
+   ],
+   [
+    "Yaghi",
+    "Omar M."
+   ]
+  ],
+  "journal": "Nat. Nanotechnol.",
+  "full": "Nature Nanotechnology",
+  "volume": "15",
+  "issue": "5",
+  "page": "348-355",
+  "year": 2020,
+  "type": "journal-article"
+ },
+ "10.1039/c8sc05340e": {
+  "title": "Deep neural network learning of complex binary sorption equilibria from molecular simulation data",
+  "authors": [
+   [
+    "Sun",
+    "Yangzesheng"
+   ],
+   [
+    "DeJaco",
+    "Robert F."
+   ],
+   [
+    "Siepmann",
+    "J. Ilja"
+   ]
+  ],
+  "journal": "Chem. Sci.",
+  "full": "Chemical Science",
+  "volume": "10",
+  "issue": "16",
+  "page": "4377-4388",
+  "year": 2019,
+  "type": "journal-article"
+ },
+ "10.1016/j.cpc.2015.11.016": {
+  "title": "pyIAST: Ideal adsorbed solution theory (IAST) Python package",
+  "authors": [
+   [
+    "Simon",
+    "Cory M."
+   ],
+   [
+    "Smit",
+    "Berend"
+   ],
+   [
+    "Haranczyk",
+    "Maciej"
+   ]
+  ],
+  "journal": "Computer Physics Communications",
+  "full": "Computer Physics Communications",
+  "volume": "200",
+  "issue": null,
+  "page": "364-380",
+  "year": 2016,
+  "type": "journal-article"
+ },
+ "10.1021/acs.langmuir.5b02390": {
+  "title": "Polyfuran-Derived Microporous Carbons for Enhanced Adsorption of CO 2  and CH 4",
+  "authors": [
+   [
+    "Wang",
+    "Jun"
+   ],
+   [
+    "Krishna",
+    "Rajamani"
+   ],
+   [
+    "Wu",
+    "Xiaofei"
+   ],
+   [
+    "Sun",
+    "Yingqiang"
+   ],
+   [
+    "Deng",
+    "Shuguang"
+   ]
+  ],
+  "journal": "Langmuir",
+  "full": "Langmuir",
+  "volume": "31",
+  "issue": "36",
+  "page": "9845-9852",
+  "year": 2015,
+  "type": "journal-article"
+ },
+ "10.1039/c3sc52348a": {
+  "title": "The first example of commensurate adsorption of atomic gas in a MOF and effective separation of xenon from other noble gases",
+  "authors": [
+   [
+    "Wang",
+    "Hao"
+   ],
+   [
+    "Yao",
+    "Kexin"
+   ],
+   [
+    "Zhang",
+    "Zhijuan"
+   ],
+   [
+    "Jagiello",
+    "Jacek"
+   ],
+   [
+    "Gong",
+    "Qihan"
+   ],
+   [
+    "Han",
+    "Yu"
+   ],
+   [
+    "Li",
+    "Jing"
+   ]
+  ],
+  "journal": "Chem. Sci.",
+  "full": "Chem. Sci.",
+  "volume": "5",
+  "issue": "2",
+  "page": "620-624",
+  "year": 2014,
+  "type": "journal-article"
+ },
+ "10.1021/la4004998": {
+  "title": "Predicting Mixed-Gas Adsorption Equilibria on Activated Carbon for Precombustion CO  2  Capture",
+  "authors": [
+   [
+    "García",
+    "S."
+   ],
+   [
+    "Pis",
+    "J. J."
+   ],
+   [
+    "Rubiera",
+    "F."
+   ],
+   [
+    "Pevida",
+    "C."
+   ]
+  ],
+  "journal": "Langmuir",
+  "full": "Langmuir",
+  "volume": "29",
+  "issue": "20",
+  "page": "6042-6052",
+  "year": 2013,
+  "type": "journal-article"
+ }
+}

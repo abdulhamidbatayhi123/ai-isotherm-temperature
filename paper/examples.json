@@ -1,0 +1,38 @@
+[
+ [
+  "PF-800 KOH",
+  "Carbon Dioxide",
+  "10.1021/acs.langmuir.5b02390",
+  "high",
+  323,
+  {
+   "off-off": 0.004,
+   "off-hard": 0.004
+  },
+  0.85
+ ],
+ [
+  "Co3(HCOO)6",
+  "Argon",
+  "10.1039/c3sc52348a",
+  "high",
+  298,
+  {
+   "off-off": 0.06,
+   "off-hard": 0.041
+  },
+  0.93
+ ],
+ [
+  "AC AP3-60",
+  "Carbon Dioxide",
+  "10.1021/la4004998",
+  "high",
+  338,
+  {
+   "off-off": 0.089,
+   "off-hard": 0.017
+  },
+  0.88
+ ]
+]
