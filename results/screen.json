@@ -1,0 +1,6337 @@
+{
+ "groups": 94,
+ "files": 1456,
+ "flow": {
+  "0 fetched sets": 400,
+  "kept": 309,
+  "x rule 1b not marked as gas phase": 37,
+  "x rule 2 mixed units": 7,
+  "x rules 3-4 too few points or temperatures": 41,
+  "x rule 5 no pressure overlap": 3,
+  "x rule 6 refrigerant blend": 3
+ },
+ "materials": 170,
+ "papers": 116,
+ "materials_4T": 52,
+ "materials_by_gas": {
+  "Carbon Dioxide": 101,
+  "Methane": 61,
+  "Nitrogen": 29,
+  "Water": 15,
+  "Ethane": 11,
+  "Hydrogen": 8,
+  "Ethene": 7,
+  "Carbon monoxide": 7,
+  "N-propane": 6,
+  "Oxygen": 5,
+  "Sulfur Hexafluoride": 5,
+  "Propene": 4,
+  "2-Propanol": 3,
+  "Toluene": 3,
+  "1-butene": 2,
+  "Isobutane": 2,
+  "Sulfur dioxide": 2,
+  "Isooctane": 2,
+  "Ethanol": 2,
+  "2,3,3,3-Tetrafluoropropene": 2,
+  "Krypton": 2,
+  "R-134A": 2,
+  "Cis-2-Butene": 1,
+  "Trans-2-Butene": 1,
+  "Xenon": 1,
+  "R-115": 1,
+  "Acetylene": 1,
+  "Argon": 1,
+  "Trichloromethane": 1,
+  "Dichloromethane": 1
+ },
+ "sets": [
+  {
+   "doi": "10.1002/ceat.201300046",
+   "material": "NIST-MATDB-20d7aa36608e434d9344bab88bf808f4",
+   "material_name": "Cu-BTC powder",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    308,
+    343,
+    373
+   ],
+   "points": {
+    "308": 16,
+    "343": 14,
+    "373": 15
+   },
+   "group": 3
+  },
+  {
+   "doi": "10.1002/ceat.201300046",
+   "material": "NIST-MATDB-20d7aa36608e434d9344bab88bf808f4",
+   "material_name": "Cu-BTC powder",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    308,
+    343,
+    373
+   ],
+   "points": {
+    "308": 16,
+    "343": 9,
+    "373": 13
+   },
+   "group": 3
+  },
+  {
+   "doi": "10.1002/cite.201300063",
+   "material": "NIST-MATDB-7746cb1f97a8094bf4bceb8ceb76355b",
+   "material_name": "Carbon Molecular Sieve",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333
+   ],
+   "points": {
+    "293": 14,
+    "313": 15,
+    "333": 16
+   },
+   "group": 33
+  },
+  {
+   "doi": "10.1002/cite.201300063",
+   "material": "NIST-MATDB-7746cb1f97a8094bf4bceb8ceb76355b",
+   "material_name": "Carbon Molecular Sieve",
+   "gas": "Oxygen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    333
+   ],
+   "points": {
+    "298": 17,
+    "313": 15,
+    "333": 17
+   },
+   "group": 33
+  },
+  {
+   "doi": "10.1002/cssc.201700657",
+   "material": "NIST-MATDB-8cae84fb784881ac1d577dea3d006c4e",
+   "material_name": "ZIF-7",
+   "gas": "Cis-2-Butene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    338,
+    373
+   ],
+   "points": {
+    "298": 46,
+    "338": 37,
+    "373": 42
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1002/cssc.201700657",
+   "material": "NIST-MATDB-8cae84fb784881ac1d577dea3d006c4e",
+   "material_name": "ZIF-7",
+   "gas": "Trans-2-Butene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    338,
+    373
+   ],
+   "points": {
+    "298": 56,
+    "338": 40,
+    "373": 25
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1002/cssc.201700657",
+   "material": "NIST-MATDB-8cae84fb784881ac1d577dea3d006c4e",
+   "material_name": "ZIF-7",
+   "gas": "1-butene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    338,
+    373
+   ],
+   "points": {
+    "298": 59,
+    "338": 30,
+    "373": 42
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1002/cssc.201700657",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Isobutane",
+   "unit": "molecules/unitcell",
+   "per_mass": false,
+   "temperatures": [
+    333,
+    353,
+    373,
+    393
+   ],
+   "points": {
+    "333": 16,
+    "353": 14,
+    "373": 19,
+    "393": 19
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1002/cssc.201700657",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "1-butene",
+   "unit": "molecules/unitcell",
+   "per_mass": false,
+   "temperatures": [
+    333,
+    353,
+    373,
+    393
+   ],
+   "points": {
+    "333": 12,
+    "353": 11,
+    "373": 13,
+    "393": 12
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1002/slct.201601095",
+   "material": "NIST-MATDB-775250b0154475da1a9521dd991a76d6",
+   "material_name": "MOF-74-Ni",
+   "gas": "Ethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    296,
+    318,
+    353
+   ],
+   "points": {
+    "296": 29,
+    "318": 40,
+    "353": 40
+   },
+   "group": 89
+  },
+  {
+   "doi": "10.1002/slct.201601095",
+   "material": "NIST-MATDB-8b2f5bfff597fd6ac1507365a3732a97",
+   "material_name": "MOF-74-Co",
+   "gas": "Ethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    296,
+    318,
+    353
+   ],
+   "points": {
+    "273": 20,
+    "296": 47,
+    "318": 48,
+    "353": 45
+   },
+   "group": 89
+  },
+  {
+   "doi": "10.1002/slct.201601095",
+   "material": "NIST-MATDB-8b2f5bfff597fd6ac1507365a3732a97",
+   "material_name": "MOF-74-Co",
+   "gas": "Ethene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    296,
+    318,
+    353
+   ],
+   "points": {
+    "273": 20,
+    "296": 21,
+    "318": 20,
+    "353": 20
+   },
+   "group": 89
+  },
+  {
+   "doi": "10.1002/slct.201601095",
+   "material": "NIST-MATDB-f615a0462385c0cf6402e3408f388123",
+   "material_name": "Mn-MOF-74",
+   "gas": "Ethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    296,
+    318,
+    353
+   ],
+   "points": {
+    "296": 27,
+    "318": 49,
+    "353": 48
+   },
+   "group": 89
+  },
+  {
+   "doi": "10.1006/jcis.1998.5733",
+   "material": "NIST-MATDB-024028219ad4a29635e01012098fb479",
+   "material_name": "Cu(I)–NaY zeolite",
+   "gas": "Nitrogen",
+   "unit": "mmol/kg",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 11,
+    "323": 10,
+    "343": 10
+   },
+   "group": 0
+  },
+  {
+   "doi": "10.1006/jcis.1998.5733",
+   "material": "NIST-MATDB-024028219ad4a29635e01012098fb479",
+   "material_name": "Cu(I)–NaY zeolite",
+   "gas": "Carbon monoxide",
+   "unit": "mmol/kg",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 14,
+    "323": 14,
+    "343": 15
+   },
+   "group": 0
+  },
+  {
+   "doi": "10.1007/bf02495483",
+   "material": "NIST-MATDB-0a934751f9049905d843594ebb2f30ed",
+   "material_name": "Microporous Active Carbon",
+   "gas": "Sulfur Hexafluoride",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    327,
+    343,
+    373,
+    408
+   ],
+   "points": {
+    "298": 23,
+    "313": 22,
+    "327": 20,
+    "343": 18,
+    "373": 16,
+    "408": 29
+   },
+   "group": 64
+  },
+  {
+   "doi": "10.1007/bf02495483",
+   "material": "NIST-MATDB-bb0785eb8d3dbeb2bf7d5afe090b801e",
+   "material_name": "Domestic Active Carbon",
+   "gas": "Sulfur Hexafluoride",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    327,
+    343,
+    373,
+    408
+   ],
+   "points": {
+    "298": 12,
+    "313": 16,
+    "327": 16,
+    "343": 19,
+    "373": 12,
+    "408": 15
+   },
+   "group": 64
+  },
+  {
+   "doi": "10.1007/bf02495483",
+   "material": "NIST-MATDB-bb0785eb8d3dbeb2bf7d5afe090b801e",
+   "material_name": "Domestic Active Carbon",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    343,
+    373,
+    408
+   ],
+   "points": {
+    "313": 15,
+    "343": 19,
+    "373": 33,
+    "408": 13
+   },
+   "group": 64
+  },
+  {
+   "doi": "10.1007/s10450-005-6043-z",
+   "material": "NIST-MATDB-95a3b439f33c756c9b0853e80f803fd1",
+   "material_name": "Activated carbon A",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 14,
+    "298": 20,
+    "323": 23
+   },
+   "group": 44
+  },
+  {
+   "doi": "10.1007/s10450-005-6043-z",
+   "material": "NIST-MATDB-95a3b439f33c756c9b0853e80f803fd1",
+   "material_name": "Activated carbon A",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 16,
+    "298": 24,
+    "323": 34
+   },
+   "group": 44
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "material": "NIST-MATDB-6e957f954c53fdb58089b9c1c783bb4c",
+   "material_name": "Na-X",
+   "gas": "N-propane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    318,
+    358,
+    404
+   ],
+   "points": {
+    "318": 50,
+    "358": 43,
+    "404": 22
+   },
+   "group": 55
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "material": "NIST-MATDB-6e957f954c53fdb58089b9c1c783bb4c",
+   "material_name": "Na-X",
+   "gas": "Propene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    318,
+    358,
+    404
+   ],
+   "points": {
+    "318": 47,
+    "358": 41,
+    "404": 37
+   },
+   "group": 55
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "material": "NIST-MATDB-ae9f527296e8bea6aec6d98ed90cdf77",
+   "material_name": "36 wt% CuCl/NaX",
+   "gas": "N-propane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    318,
+    358,
+    404
+   ],
+   "points": {
+    "318": 28,
+    "358": 25,
+    "404": 21
+   },
+   "group": 55
+  },
+  {
+   "doi": "10.1007/s10450-007-9101-x",
+   "material": "NIST-MATDB-ae9f527296e8bea6aec6d98ed90cdf77",
+   "material_name": "36 wt% CuCl/NaX",
+   "gas": "Propene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    318,
+    358,
+    404
+   ],
+   "points": {
+    "318": 29,
+    "358": 31,
+    "404": 28
+   },
+   "group": 55
+  },
+  {
+   "doi": "10.1007/s10450-012-9423-1",
+   "material": "NIST-MATDB-035dc75dddd00241bd76627f78cbef2d",
+   "material_name": "Zeolite 5A",
+   "gas": "Ethene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    303,
+    323
+   ],
+   "points": {
+    "283": 13,
+    "303": 15,
+    "323": 13
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-015-9658-8",
+   "material": "NIST-MATDB-9f48f357da31792f5382f6702572a0b8",
+   "material_name": "1.5 K-ZNT",
+   "gas": "Ethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    293,
+    333,
+    373
+   ],
+   "points": {
+    "273": 12,
+    "293": 12,
+    "333": 13,
+    "373": 12
+   },
+   "group": 73
+  },
+  {
+   "doi": "10.1007/s10450-015-9658-8",
+   "material": "NIST-MATDB-9f48f357da31792f5382f6702572a0b8",
+   "material_name": "1.5 K-ZNT",
+   "gas": "Ethene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    293,
+    333,
+    373
+   ],
+   "points": {
+    "273": 13,
+    "293": 12,
+    "333": 14,
+    "373": 12
+   },
+   "group": 73
+  },
+  {
+   "doi": "10.1007/s10450-015-9658-8",
+   "material": "NIST-MATDB-a4b87958df0af7b0f6bb26cc17459c66",
+   "material_name": "1.8 K-ZNT",
+   "gas": "Ethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    293,
+    333,
+    373
+   ],
+   "points": {
+    "273": 12,
+    "293": 16,
+    "333": 15,
+    "373": 11
+   },
+   "group": 73
+  },
+  {
+   "doi": "10.1007/s10450-015-9658-8",
+   "material": "NIST-MATDB-a4b87958df0af7b0f6bb26cc17459c66",
+   "material_name": "1.8 K-ZNT",
+   "gas": "Ethene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    293,
+    333,
+    373
+   ],
+   "points": {
+    "273": 15,
+    "293": 21,
+    "333": 15,
+    "373": 12
+   },
+   "group": 73
+  },
+  {
+   "doi": "10.1007/s10450-015-9658-8",
+   "material": "NIST-MATDB-d972efac2be9eeffd8056ce5efa0521d",
+   "material_name": "ZNT",
+   "gas": "Ethene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    293,
+    333,
+    373
+   ],
+   "points": {
+    "273": 19,
+    "293": 17,
+    "333": 18,
+    "373": 20
+   },
+   "group": 73
+  },
+  {
+   "doi": "10.1007/s10450-016-9821-x",
+   "material": "NIST-MATDB-4f5fa4f7e08d36a88816f0922f489ad8",
+   "material_name": "Zeolite Köstrolith NaMSXK",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333
+   ],
+   "points": {
+    "293": 36,
+    "313": 29,
+    "333": 29
+   },
+   "group": 82
+  },
+  {
+   "doi": "10.1007/s10450-016-9821-x",
+   "material": "NIST-MATDB-4f5fa4f7e08d36a88816f0922f489ad8",
+   "material_name": "Zeolite Köstrolith NaMSXK",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333
+   ],
+   "points": {
+    "293": 38,
+    "313": 34,
+    "333": 31
+   },
+   "group": 82
+  },
+  {
+   "doi": "10.1007/s10450-016-9821-x",
+   "material": "NIST-MATDB-cee1ffd4f87ed96401ce459f900fdb00",
+   "material_name": "CarboTech D55/1.5",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333
+   ],
+   "points": {
+    "293": 41,
+    "313": 39,
+    "333": 39
+   },
+   "group": 82
+  },
+  {
+   "doi": "10.1007/s10450-016-9821-x",
+   "material": "NIST-MATDB-cee1ffd4f87ed96401ce459f900fdb00",
+   "material_name": "CarboTech D55/1.5",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333
+   ],
+   "points": {
+    "293": 38,
+    "313": 37,
+    "333": 35
+   },
+   "group": 82
+  },
+  {
+   "doi": "10.1007/s10450-016-9821-x",
+   "material": "NIST-MATDB-ec90abc80afc6ffe95701251c71c369a",
+   "material_name": "CarboTech D 55/1.5",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333
+   ],
+   "points": {
+    "293": 39,
+    "313": 34,
+    "333": 41
+   },
+   "group": 82
+  },
+  {
+   "doi": "10.1007/s10450-016-9821-x",
+   "material": "NIST-MATDB-ec90abc80afc6ffe95701251c71c369a",
+   "material_name": "CarboTech D 55/1.5",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333
+   ],
+   "points": {
+    "293": 39,
+    "313": 36,
+    "333": 37
+   },
+   "group": 82
+  },
+  {
+   "doi": "10.1007/s10450-016-9821-x",
+   "material": "NIST-MATDB-ed378ba79d73d835787346e39b9002d6",
+   "material_name": "Köstrolith NaMSXK",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333
+   ],
+   "points": {
+    "293": 25,
+    "313": 22,
+    "333": 34
+   },
+   "group": 82
+  },
+  {
+   "doi": "10.1007/s10450-016-9821-x",
+   "material": "NIST-MATDB-ed378ba79d73d835787346e39b9002d6",
+   "material_name": "Köstrolith NaMSXK",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333
+   ],
+   "points": {
+    "293": 38,
+    "313": 34,
+    "333": 41
+   },
+   "group": 82
+  },
+  {
+   "doi": "10.1007/s10450-016-9850-5",
+   "material": "NIST-MATDB-7fb0e39f866d67466915bab460c2f549",
+   "material_name": "Nanolab CNT",
+   "gas": "Sulfur dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    348,
+    398
+   ],
+   "points": {
+    "298": 12,
+    "348": 10,
+    "398": 14
+   },
+   "group": 93
+  },
+  {
+   "doi": "10.1007/s10450-016-9850-5",
+   "material": "NIST-MATDB-fd58249e3741366b229cd5712125b12b",
+   "material_name": "CNT industrial grade, purity: 85wt%, diameter: 10-30nm, length: 5-20µm, supplier: Nanolab",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    348,
+    398
+   ],
+   "points": {
+    "298": 22,
+    "348": 22,
+    "398": 22
+   },
+   "group": 93
+  },
+  {
+   "doi": "10.1007/s10450-016-9850-5",
+   "material": "NIST-MATDB-fd58249e3741366b229cd5712125b12b",
+   "material_name": "CNT industrial grade, purity: 85wt%, diameter: 10-30nm, length: 5-20µm, supplier: Nanolab",
+   "gas": "Sulfur dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    348,
+    398
+   ],
+   "points": {
+    "298": 12,
+    "348": 9,
+    "398": 16
+   },
+   "group": 93
+  },
+  {
+   "doi": "10.1007/s10450-017-9894-1",
+   "material": "NIST-MATDB-a901b7748b538fe82ba7db946cf7a879",
+   "material_name": "High-silica CHA zeolite",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    323,
+    353,
+    393
+   ],
+   "points": {
+    "298": 10,
+    "323": 9,
+    "353": 9,
+    "393": 10
+   },
+   "group": 51
+  },
+  {
+   "doi": "10.1007/s10450-017-9894-1",
+   "material": "NIST-MATDB-a901b7748b538fe82ba7db946cf7a879",
+   "material_name": "High-silica CHA zeolite",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    323,
+    353,
+    393
+   ],
+   "points": {
+    "298": 10,
+    "323": 9,
+    "353": 9,
+    "393": 9
+   },
+   "group": 51
+  },
+  {
+   "doi": "10.1007/s10450-017-9922-1",
+   "material": "NIST-MATDB-956237d376efb7df251570a0ae242b80",
+   "material_name": "SCF82",
+   "gas": "Oxygen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    673,
+    773,
+    873
+   ],
+   "points": {
+    "673": 12,
+    "773": 14,
+    "873": 15
+   },
+   "group": 43
+  },
+  {
+   "doi": "10.1007/s10450-018-00004-2",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    323,
+    348,
+    373,
+    398,
+    423
+   ],
+   "points": {
+    "298": 49,
+    "323": 49,
+    "348": 52,
+    "373": 52,
+    "398": 16,
+    "423": 16
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-018-00004-2",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323,
+    348,
+    373,
+    398,
+    423
+   ],
+   "points": {
+    "273": 28,
+    "298": 43,
+    "323": 44,
+    "348": 44,
+    "373": 44,
+    "398": 16,
+    "423": 16
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-018-9933-6",
+   "material": "NIST-MATDB-3e23c285dfd1413564b307d1a0f09d49",
+   "material_name": "Resorcinol–formaldehyde carbon xerogel",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 10,
+    "323": 9,
+    "343": 10
+   },
+   "group": 11
+  },
+  {
+   "doi": "10.1007/s10450-018-9933-6",
+   "material": "NIST-MATDB-3e23c285dfd1413564b307d1a0f09d49",
+   "material_name": "Resorcinol–formaldehyde carbon xerogel",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 10,
+    "323": 10,
+    "343": 8
+   },
+   "group": 11
+  },
+  {
+   "doi": "10.1007/s10450-018-9935-4",
+   "material": "NIST-MATDB-47e0ee33170be88b9a79299d16ab7e55",
+   "material_name": "MCM-36-IL",
+   "gas": "Isooctane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 9,
+    "323": 12,
+    "343": 23
+   },
+   "group": 81
+  },
+  {
+   "doi": "10.1007/s10450-018-9935-4",
+   "material": "NIST-MATDB-eb5c3289f8316967d80760beb1d20adc",
+   "material_name": "MCM-36",
+   "gas": "Isooctane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 9,
+    "323": 12,
+    "343": 23
+   },
+   "group": 81
+  },
+  {
+   "doi": "10.1007/s10450-018-9943-4",
+   "material": "NIST-MATDB-bff87d06dcce85c062ef399d9ff45d4c",
+   "material_name": "ACPX-76",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323,
+    348
+   ],
+   "points": {
+    "273": 44,
+    "298": 12,
+    "323": 12,
+    "348": 13
+   },
+   "group": 66
+  },
+  {
+   "doi": "10.1007/s10450-019-00028-2",
+   "material": "NIST-MATDB-2eb7294b6d7ae3a2999bf28aff6aa5a8",
+   "material_name": "Lignite",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "303": 10,
+    "313": 10,
+    "323": 10
+   },
+   "group": 57
+  },
+  {
+   "doi": "10.1007/s10450-019-00028-2",
+   "material": "NIST-MATDB-4893112abea8381fb010e80eb095b991",
+   "material_name": "Anthracite",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "303": 13,
+    "313": 12,
+    "323": 13
+   },
+   "group": 57
+  },
+  {
+   "doi": "10.1007/s10450-019-00028-2",
+   "material": "NIST-MATDB-b205649d6859244b9c1ac17f3cc81b74",
+   "material_name": "Gas Coal",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "303": 13,
+    "313": 10,
+    "323": 10
+   },
+   "group": 57
+  },
+  {
+   "doi": "10.1007/s10450-019-00086-6",
+   "material": "NIST-MATDB-cbc2904d2251b5c41242d7f9e24771b9",
+   "material_name": "BR-Zeolite 4a",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    288,
+    298,
+    308
+   ],
+   "points": {
+    "288": 30,
+    "298": 31,
+    "308": 28
+   },
+   "group": 70
+  },
+  {
+   "doi": "10.1007/s10450-019-00086-6",
+   "material": "NIST-MATDB-cbc2904d2251b5c41242d7f9e24771b9",
+   "material_name": "BR-Zeolite 4a",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    288,
+    298,
+    308
+   ],
+   "points": {
+    "288": 33,
+    "298": 21,
+    "308": 19
+   },
+   "group": 70
+  },
+  {
+   "doi": "10.1007/s10450-019-00086-6",
+   "material": "NIST-MATDB-cbc2904d2251b5c41242d7f9e24771b9",
+   "material_name": "BR-Zeolite 4a",
+   "gas": "Hydrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    288,
+    298,
+    308
+   ],
+   "points": {
+    "288": 32,
+    "298": 31,
+    "308": 31
+   },
+   "group": 70
+  },
+  {
+   "doi": "10.1007/s10450-019-00086-6",
+   "material": "NIST-MATDB-cbc2904d2251b5c41242d7f9e24771b9",
+   "material_name": "BR-Zeolite 4a",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    288,
+    298,
+    308
+   ],
+   "points": {
+    "288": 21,
+    "298": 20,
+    "308": 19
+   },
+   "group": 70
+  },
+  {
+   "doi": "10.1007/s10450-019-00118-1",
+   "material": "NIST-MATDB-46a54b7ff146895d9741dcd00c937336",
+   "material_name": "SBA-353-20A",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338
+   ],
+   "points": {
+    "298": 28,
+    "318": 26,
+    "338": 27
+   },
+   "group": 63
+  },
+  {
+   "doi": "10.1007/s10450-019-00118-1",
+   "material": "NIST-MATDB-a1f7569da8c330a0784584246f15f945",
+   "material_name": "SBA-373-50P",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338
+   ],
+   "points": {
+    "298": 25,
+    "318": 27,
+    "338": 33
+   },
+   "group": 63
+  },
+  {
+   "doi": "10.1007/s10450-019-00118-1",
+   "material": "NIST-MATDB-b89321f89e11dc76b6c7bd4f26d45f15",
+   "material_name": "SBA-333",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338
+   ],
+   "points": {
+    "298": 21,
+    "318": 23,
+    "338": 22
+   },
+   "group": 63
+  },
+  {
+   "doi": "10.1007/s10450-019-00162-x",
+   "material": "NIST-MATDB-31605b288bc8e7bd41b9097396702439",
+   "material_name": "CPO-27–Ni",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    263,
+    283,
+    308,
+    323
+   ],
+   "points": {
+    "263": 21,
+    "283": 25,
+    "308": 24,
+    "323": 18
+   },
+   "group": 7
+  },
+  {
+   "doi": "10.1007/s10450-019-00162-x",
+   "material": "NIST-MATDB-31605b288bc8e7bd41b9097396702439",
+   "material_name": "CPO-27–Ni",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    263,
+    273,
+    283
+   ],
+   "points": {
+    "263": 21,
+    "273": 21,
+    "283": 22
+   },
+   "group": 7
+  },
+  {
+   "doi": "10.1007/s10450-019-00192-5",
+   "material": "NIST-MATDB-4233518747047a084232e0b8accdda46",
+   "material_name": "13XBF",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    323,
+    348,
+    373,
+    398
+   ],
+   "points": {
+    "298": 37,
+    "323": 32,
+    "348": 29,
+    "373": 18,
+    "398": 20
+   },
+   "group": 12
+  },
+  {
+   "doi": "10.1007/s10450-019-00192-5",
+   "material": "NIST-MATDB-4233518747047a084232e0b8accdda46",
+   "material_name": "13XBF",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    323,
+    348
+   ],
+   "points": {
+    "298": 22,
+    "323": 22,
+    "348": 21
+   },
+   "group": 12
+  },
+  {
+   "doi": "10.1007/s10450-020-00199-3",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Water",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    295,
+    303,
+    313,
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "295": 54,
+    "303": 12,
+    "313": 11,
+    "323": 11,
+    "348": 8,
+    "373": 8
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00205-8",
+   "material": "NIST-MATDB-862496b2ec4b169d0de5b9af8527aa18",
+   "material_name": "NaY zeolite",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338,
+    358
+   ],
+   "points": {
+    "298": 25,
+    "318": 28,
+    "338": 29,
+    "358": 26
+   },
+   "group": 36
+  },
+  {
+   "doi": "10.1007/s10450-020-00205-8",
+   "material": "NIST-MATDB-862496b2ec4b169d0de5b9af8527aa18",
+   "material_name": "NaY zeolite",
+   "gas": "Hydrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338,
+    358
+   ],
+   "points": {
+    "298": 8,
+    "318": 8,
+    "338": 8,
+    "358": 8
+   },
+   "group": 36
+  },
+  {
+   "doi": "10.1007/s10450-020-00205-8",
+   "material": "NIST-MATDB-862496b2ec4b169d0de5b9af8527aa18",
+   "material_name": "NaY zeolite",
+   "gas": "Carbon monoxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338,
+    358
+   ],
+   "points": {
+    "298": 25,
+    "318": 27,
+    "338": 24,
+    "358": 28
+   },
+   "group": 36
+  },
+  {
+   "doi": "10.1007/s10450-020-00205-8",
+   "material": "NIST-MATDB-862496b2ec4b169d0de5b9af8527aa18",
+   "material_name": "NaY zeolite",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338,
+    358
+   ],
+   "points": {
+    "298": 21,
+    "318": 24,
+    "338": 23,
+    "358": 20
+   },
+   "group": 36
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-035dc75dddd00241bd76627f78cbef2d",
+   "material_name": "Zeolite 5A",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    253,
+    283,
+    313,
+    343
+   ],
+   "points": {
+    "253": 52,
+    "283": 54,
+    "313": 53,
+    "343": 61
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-035dc75dddd00241bd76627f78cbef2d",
+   "material_name": "Zeolite 5A",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "293": 11,
+    "313": 12,
+    "333": 11,
+    "353": 11
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-035dc75dddd00241bd76627f78cbef2d",
+   "material_name": "Zeolite 5A",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    253,
+    283,
+    313,
+    343
+   ],
+   "points": {
+    "253": 11,
+    "283": 10,
+    "313": 10,
+    "343": 10
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-081a0818678716f502aee0b58ac1b30a",
+   "material_name": "Zeolite 4A",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    313,
+    363
+   ],
+   "points": {
+    "273": 55,
+    "313": 59,
+    "363": 56
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-081a0818678716f502aee0b58ac1b30a",
+   "material_name": "Zeolite 4A",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    363
+   ],
+   "points": {
+    "293": 16,
+    "313": 14,
+    "363": 16
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-081a0818678716f502aee0b58ac1b30a",
+   "material_name": "Zeolite 4A",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    313,
+    363
+   ],
+   "points": {
+    "273": 18,
+    "313": 18,
+    "363": 18
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    253,
+    313,
+    363
+   ],
+   "points": {
+    "253": 55,
+    "313": 51,
+    "363": 56
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    363
+   ],
+   "points": {
+    "293": 17,
+    "313": 14,
+    "363": 14
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    313,
+    363
+   ],
+   "points": {
+    "273": 18,
+    "313": 18,
+    "363": 18
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-dc8e07418122ab23781118b30627e7d3",
+   "material_name": "ZSM-5(58) Zeolite",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    293,
+    313,
+    343,
+    363
+   ],
+   "points": {
+    "273": 58,
+    "293": 50,
+    "313": 51,
+    "343": 52,
+    "363": 50
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-dc8e07418122ab23781118b30627e7d3",
+   "material_name": "ZSM-5(58) Zeolite",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    363
+   ],
+   "points": {
+    "293": 16,
+    "313": 14,
+    "363": 16
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-dc8e07418122ab23781118b30627e7d3",
+   "material_name": "ZSM-5(58) Zeolite",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    313,
+    363
+   ],
+   "points": {
+    "273": 18,
+    "313": 16,
+    "363": 18
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-ef7d1a65cf1cbc8baf3b7e79593e54e7",
+   "material_name": "ZSM-5(295) Zeolite",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    313,
+    363
+   ],
+   "points": {
+    "273": 53,
+    "313": 15,
+    "363": 15
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-ef7d1a65cf1cbc8baf3b7e79593e54e7",
+   "material_name": "ZSM-5(295) Zeolite",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    363
+   ],
+   "points": {
+    "293": 16,
+    "313": 14,
+    "363": 12
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00206-7",
+   "material": "NIST-MATDB-ef7d1a65cf1cbc8baf3b7e79593e54e7",
+   "material_name": "ZSM-5(295) Zeolite",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    313,
+    363
+   ],
+   "points": {
+    "273": 18,
+    "313": 18,
+    "363": 18
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-020-00283-8",
+   "material": "NIST-MATDB-6ba4b78d77cca6abf50ec0c98a19966a",
+   "material_name": "Zeolite 3A",
+   "gas": "Water",
+   "unit": "g/g",
+   "per_mass": true,
+   "temperatures": [
+    473,
+    523,
+    573,
+    623
+   ],
+   "points": {
+    "473": 10,
+    "523": 9,
+    "573": 10,
+    "623": 10
+   },
+   "group": 26
+  },
+  {
+   "doi": "10.1007/s10450-020-00286-5",
+   "material": "NIST-MATDB-9403a1a346b0774dad6be7e67b4e9765",
+   "material_name": "MIL-160(Al)",
+   "gas": "Oxygen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    303,
+    323
+   ],
+   "points": {
+    "283": 9,
+    "303": 9,
+    "323": 8
+   },
+   "group": 42
+  },
+  {
+   "doi": "10.1007/s10450-020-00296-3",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    298,
+    323,
+    348,
+    373,
+    398,
+    423,
+    448,
+    473
+   ],
+   "points": {
+    "273": 39,
+    "283": 37,
+    "298": 35,
+    "323": 31,
+    "348": 30,
+    "373": 24,
+    "398": 21,
+    "423": 22,
+    "448": 21,
+    "473": 19
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-021-00306-y",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Hydrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338
+   ],
+   "points": {
+    "298": 10,
+    "318": 9,
+    "338": 10
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-021-00306-y",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338
+   ],
+   "points": {
+    "298": 18,
+    "318": 11,
+    "338": 12
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-021-00312-0",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338,
+    373,
+    413
+   ],
+   "points": {
+    "298": 20,
+    "318": 16,
+    "338": 14,
+    "373": 12,
+    "413": 11
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-021-00312-0",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338,
+    373,
+    413
+   ],
+   "points": {
+    "298": 10,
+    "318": 9,
+    "338": 8,
+    "373": 8,
+    "413": 8
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1007/s10450-021-00322-y",
+   "material": "NIST-MATDB-22343a02e80f84ff5d4fe576cee79ff6",
+   "material_name": "CMK-3 carbon",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    298,
+    303,
+    308,
+    313,
+    318,
+    323
+   ],
+   "points": {
+    "293": 22,
+    "298": 23,
+    "303": 24,
+    "308": 22,
+    "313": 23,
+    "318": 23,
+    "323": 25
+   },
+   "group": 4
+  },
+  {
+   "doi": "10.1007/s10450-021-00350-8",
+   "material": "NIST-MATDB-5dfaee9a27e1ed94f9bb779beca4e91b",
+   "material_name": "FC-72",
+   "gas": "Methane",
+   "unit": "ml/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353,
+    373,
+    393
+   ],
+   "points": {
+    "313": 14,
+    "333": 16,
+    "353": 19,
+    "373": 19,
+    "393": 20
+   },
+   "group": 48
+  },
+  {
+   "doi": "10.1007/s10450-021-00350-8",
+   "material": "NIST-MATDB-6f7967e50b4a7908e957021793d691bc",
+   "material_name": "FC-47",
+   "gas": "Methane",
+   "unit": "ml/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353,
+    373,
+    393
+   ],
+   "points": {
+    "313": 17,
+    "333": 15,
+    "353": 18,
+    "373": 20,
+    "393": 19
+   },
+   "group": 48
+  },
+  {
+   "doi": "10.1007/s10450-021-00350-8",
+   "material": "NIST-MATDB-a461c7c5e2515b9f7c5eb9b6040fb064",
+   "material_name": "FC-66",
+   "gas": "Methane",
+   "unit": "ml/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353,
+    373,
+    393
+   ],
+   "points": {
+    "313": 18,
+    "333": 16,
+    "353": 18,
+    "373": 20,
+    "393": 20
+   },
+   "group": 48
+  },
+  {
+   "doi": "10.1007/s10450-022-00361-z",
+   "material": "NIST-MATDB-b2cbe7a27aa1570f2ff2c04b82289f25",
+   "material_name": "Activated Carbon",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313
+   ],
+   "points": {
+    "293": 28,
+    "303": 28,
+    "313": 27
+   },
+   "group": 58
+  },
+  {
+   "doi": "10.1007/s10450-022-00372-w",
+   "material": "NIST-MATDB-45c660850bfd0d979baaf177454f0929",
+   "material_name": "ACWW",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    293,
+    313,
+    333
+   ],
+   "points": {
+    "273": 11,
+    "293": 19,
+    "313": 15,
+    "333": 18
+   },
+   "group": 14
+  },
+  {
+   "doi": "10.1007/s10973-011-1820-2",
+   "material": "NIST-MATDB-29b5468f8817033a7c2e8c8ec1afd8f8",
+   "material_name": "EcoSorb Activated Carbon",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    323,
+    353,
+    383
+   ],
+   "points": {
+    "323": 14,
+    "353": 14,
+    "383": 14
+   },
+   "group": 6
+  },
+  {
+   "doi": "10.1007/s10973-011-1820-2",
+   "material": "NIST-MATDB-29b5468f8817033a7c2e8c8ec1afd8f8",
+   "material_name": "EcoSorb Activated Carbon",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    323,
+    353,
+    383
+   ],
+   "points": {
+    "323": 17,
+    "353": 11,
+    "383": 12
+   },
+   "group": 6
+  },
+  {
+   "doi": "10.1016/j.apsusc.2016.06.112",
+   "material": "NIST-MATDB-f58fd33c12521ba9af9908c3779f2eab",
+   "material_name": "template-synthesized carbon",
+   "gas": "Ethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    263,
+    273,
+    303
+   ],
+   "points": {
+    "263": 10,
+    "273": 10,
+    "303": 8
+   },
+   "group": 88
+  },
+  {
+   "doi": "10.1016/j.apsusc.2016.06.112",
+   "material": "NIST-MATDB-f58fd33c12521ba9af9908c3779f2eab",
+   "material_name": "template-synthesized carbon",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    263,
+    273,
+    303
+   ],
+   "points": {
+    "263": 11,
+    "273": 13,
+    "303": 13
+   },
+   "group": 88
+  },
+  {
+   "doi": "10.1016/j.apsusc.2017.06.143",
+   "material": "NIST-MATDB-7c30879b115a103afe7320ac8e3a61b2",
+   "material_name": "brown coal",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    373
+   ],
+   "points": {
+    "298": 26,
+    "313": 26,
+    "373": 26
+   },
+   "group": 34
+  },
+  {
+   "doi": "10.1016/j.apsusc.2017.06.143",
+   "material": "NIST-MATDB-7c30879b115a103afe7320ac8e3a61b2",
+   "material_name": "brown coal",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    373
+   ],
+   "points": {
+    "298": 24,
+    "313": 24,
+    "373": 23
+   },
+   "group": 34
+  },
+  {
+   "doi": "10.1016/j.carbon.2013.10.081",
+   "material": "NIST-MATDB-5442cdd93ee8028ce1e8b57896f7a844",
+   "material_name": "Carbon Nanosheets",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    288,
+    303,
+    318
+   ],
+   "points": {
+    "288": 33,
+    "303": 31,
+    "318": 31
+   },
+   "group": 16
+  },
+  {
+   "doi": "10.1016/j.carbon.2013.10.081",
+   "material": "NIST-MATDB-5442cdd93ee8028ce1e8b57896f7a844",
+   "material_name": "Carbon Nanosheets",
+   "gas": "Carbon monoxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    288,
+    303,
+    318
+   ],
+   "points": {
+    "288": 31,
+    "303": 29,
+    "318": 31
+   },
+   "group": 16
+  },
+  {
+   "doi": "10.1016/j.carbon.2013.10.081",
+   "material": "NIST-MATDB-5442cdd93ee8028ce1e8b57896f7a844",
+   "material_name": "Carbon Nanosheets",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    288,
+    303,
+    318
+   ],
+   "points": {
+    "288": 30,
+    "303": 29,
+    "318": 29
+   },
+   "group": 16
+  },
+  {
+   "doi": "10.1016/j.cej.2014.09.123",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    298,
+    313
+   ],
+   "points": {
+    "283": 25,
+    "298": 17,
+    "313": 16
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1016/j.cej.2014.09.123",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Sulfur Hexafluoride",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    298,
+    313
+   ],
+   "points": {
+    "283": 31,
+    "298": 28,
+    "313": 28
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1016/j.cej.2014.09.123",
+   "material": "NIST-MATDB-f29882182db86fed33f1592eb84038f5",
+   "material_name": "MIL-100(Fe)-granule",
+   "gas": "Sulfur Hexafluoride",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    298,
+    313
+   ],
+   "points": {
+    "283": 30,
+    "298": 21,
+    "313": 21
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1016/j.cej.2015.02.088",
+   "material": "NIST-MATDB-73c8709ccad1f5e72673412ce393fd62",
+   "material_name": "TE7-20",
+   "gas": "Methane",
+   "unit": "wt%",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    300,
+    325,
+    350
+   ],
+   "points": {
+    "273": 20,
+    "300": 22,
+    "325": 22,
+    "350": 22
+   },
+   "group": 79
+  },
+  {
+   "doi": "10.1016/j.cej.2015.02.088",
+   "material": "NIST-MATDB-e23e0f3921a269533d74caae8c5a12bf",
+   "material_name": "Cr-MIL(101)",
+   "gas": "Methane",
+   "unit": "wt%",
+   "per_mass": true,
+   "temperatures": [
+    250,
+    273,
+    300,
+    325,
+    350
+   ],
+   "points": {
+    "250": 17,
+    "273": 18,
+    "300": 16,
+    "325": 13,
+    "350": 16
+   },
+   "group": 79
+  },
+  {
+   "doi": "10.1016/j.cej.2015.04.087",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Sulfur Hexafluoride",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    293
+   ],
+   "points": {
+    "273": 40,
+    "283": 40,
+    "293": 44
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1016/j.cej.2015.04.087",
+   "material": "NIST-MATDB-e8a1a82c4fe2ad952d1c107156f780f2",
+   "material_name": "MIL-100(Fe)",
+   "gas": "Sulfur Hexafluoride",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    293
+   ],
+   "points": {
+    "273": 22,
+    "283": 22,
+    "293": 22
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1016/j.ces.2014.08.039",
+   "material": "NIST-MATDB-ab995b569e3eef266e371252ec189e8b",
+   "material_name": "UTSA-16",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    338
+   ],
+   "points": {
+    "298": 35,
+    "313": 21,
+    "338": 20
+   },
+   "group": 53
+  },
+  {
+   "doi": "10.1016/j.ces.2014.08.039",
+   "material": "NIST-MATDB-ab995b569e3eef266e371252ec189e8b",
+   "material_name": "UTSA-16",
+   "gas": "Hydrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    338
+   ],
+   "points": {
+    "298": 22,
+    "313": 24,
+    "338": 22
+   },
+   "group": 53
+  },
+  {
+   "doi": "10.1016/j.ces.2014.08.039",
+   "material": "NIST-MATDB-ab995b569e3eef266e371252ec189e8b",
+   "material_name": "UTSA-16",
+   "gas": "Carbon monoxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    338
+   ],
+   "points": {
+    "298": 23,
+    "313": 28,
+    "338": 17
+   },
+   "group": 53
+  },
+  {
+   "doi": "10.1016/j.ces.2014.08.039",
+   "material": "NIST-MATDB-ab995b569e3eef266e371252ec189e8b",
+   "material_name": "UTSA-16",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    338
+   ],
+   "points": {
+    "298": 22,
+    "313": 21,
+    "338": 17
+   },
+   "group": 53
+  },
+  {
+   "doi": "10.1016/j.ces.2014.10.028",
+   "material": "NIST-MATDB-1b5c20248717ca46ef341e3c5f2c1f30",
+   "material_name": "NH2-MIL-53(Al)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    257,
+    263,
+    273,
+    298
+   ],
+   "points": {
+    "257": 20,
+    "263": 21,
+    "273": 24,
+    "298": 25
+   },
+   "group": 1
+  },
+  {
+   "doi": "10.1016/j.ces.2014.10.028",
+   "material": "NIST-MATDB-1b5c20248717ca46ef341e3c5f2c1f30",
+   "material_name": "NH2-MIL-53(Al)",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    298
+   ],
+   "points": {
+    "273": 11,
+    "283": 22,
+    "298": 22
+   },
+   "group": 1
+  },
+  {
+   "doi": "10.1016/j.ces.2015.06.064",
+   "material": "NIST-MATDB-775250b0154475da1a9521dd991a76d6",
+   "material_name": "MOF-74-Ni",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    323,
+    343,
+    383
+   ],
+   "points": {
+    "323": 40,
+    "343": 31,
+    "383": 28
+   },
+   "group": 89
+  },
+  {
+   "doi": "10.1016/j.ces.2015.06.064",
+   "material": "NIST-MATDB-775250b0154475da1a9521dd991a76d6",
+   "material_name": "MOF-74-Ni",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    328,
+    383
+   ],
+   "points": {
+    "313": 30,
+    "328": 26,
+    "383": 20
+   },
+   "group": 89
+  },
+  {
+   "doi": "10.1016/j.energy.2014.11.022",
+   "material": "NIST-MATDB-e23e0f3921a269533d74caae8c5a12bf",
+   "material_name": "Cr-MIL(101)",
+   "gas": "Ethanol",
+   "unit": "g/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    323,
+    333,
+    343
+   ],
+   "points": {
+    "293": 61,
+    "323": 11,
+    "333": 11,
+    "343": 10
+   },
+   "group": 79
+  },
+  {
+   "doi": "10.1016/j.fluid.2016.09.008",
+   "material": "NIST-MATDB-b2cbe7a27aa1570f2ff2c04b82289f25",
+   "material_name": "Activated Carbon",
+   "gas": "N-propane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    303,
+    333
+   ],
+   "points": {
+    "283": 10,
+    "303": 11,
+    "333": 10
+   },
+   "group": 58
+  },
+  {
+   "doi": "10.1016/j.fluid.2016.09.008",
+   "material": "NIST-MATDB-b2cbe7a27aa1570f2ff2c04b82289f25",
+   "material_name": "Activated Carbon",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313
+   ],
+   "points": {
+    "293": 15,
+    "303": 13,
+    "313": 14
+   },
+   "group": 58
+  },
+  {
+   "doi": "10.1016/j.fuel.2017.09.012",
+   "material": "NIST-MATDB-ed5c35c809f5276b61315433bc8afac1",
+   "material_name": "Marcellus Shale",
+   "gas": "Ethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    323,
+    333
+   ],
+   "points": {
+    "313": 9,
+    "323": 9,
+    "333": 9
+   },
+   "group": 83
+  },
+  {
+   "doi": "10.1016/j.fuproc.2015.10.038",
+   "material": "NIST-MATDB-5cb38d2cf6e21a0cc452e609202b728e",
+   "material_name": "CS-H2O",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 21,
+    "323": 21,
+    "343": 21
+   },
+   "group": 29
+  },
+  {
+   "doi": "10.1016/j.fuproc.2015.10.038",
+   "material": "NIST-MATDB-6e06b600852a831d878e281ae41a7d6d",
+   "material_name": "CS-CO2",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 20,
+    "323": 21,
+    "343": 19
+   },
+   "group": 29
+  },
+  {
+   "doi": "10.1016/j.fuproc.2015.10.038",
+   "material": "NIST-MATDB-6e06b600852a831d878e281ae41a7d6d",
+   "material_name": "CS-CO2",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 22,
+    "323": 21,
+    "343": 21
+   },
+   "group": 29
+  },
+  {
+   "doi": "10.1016/j.jct.2018.06.009",
+   "material": "NIST-MATDB-91e6017ce2073e123992c958a96dfbc3",
+   "material_name": "UFZ-700",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "303": 24,
+    "323": 23,
+    "348": 24,
+    "373": 23
+   },
+   "group": 40
+  },
+  {
+   "doi": "10.1016/j.jct.2018.06.009",
+   "material": "NIST-MATDB-91e6017ce2073e123992c958a96dfbc3",
+   "material_name": "UFZ-700",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "303": 23,
+    "323": 23,
+    "348": 23,
+    "373": 23
+   },
+   "group": 40
+  },
+  {
+   "doi": "10.1016/j.jssc.2015.09.034",
+   "material": "NIST-MATDB-66f2d2d9660b71455b0c8ed966123a2c",
+   "material_name": "[Zr6O4(OH)4(DMTDC)6] 4.8DMF 10H2O",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    293
+   ],
+   "points": {
+    "273": 13,
+    "283": 13,
+    "293": 13
+   },
+   "group": 25
+  },
+  {
+   "doi": "10.1016/j.micromeso.2011.06.024",
+   "material": "NIST-MATDB-991daf7313251e7e607e2bab2da57e33",
+   "material_name": "CuBTC",
+   "gas": "N-propane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "323": 13,
+    "348": 13,
+    "373": 16
+   },
+   "group": 46
+  },
+  {
+   "doi": "10.1016/j.micromeso.2011.06.024",
+   "material": "NIST-MATDB-991daf7313251e7e607e2bab2da57e33",
+   "material_name": "CuBTC",
+   "gas": "Isobutane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "323": 13,
+    "348": 12,
+    "373": 11
+   },
+   "group": 46
+  },
+  {
+   "doi": "10.1016/j.micromeso.2011.06.024",
+   "material": "NIST-MATDB-991daf7313251e7e607e2bab2da57e33",
+   "material_name": "CuBTC",
+   "gas": "Propene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "323": 17,
+    "348": 17,
+    "373": 16
+   },
+   "group": 46
+  },
+  {
+   "doi": "10.1016/j.micromeso.2016.12.015",
+   "material": "NIST-MATDB-370bba64762a1df97a9bc00ef4e9611f",
+   "material_name": "sulfur doped activated carbon (activated with 2.5:1 sodium thiosulfate mixture)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    278,
+    288,
+    298
+   ],
+   "points": {
+    "278": 21,
+    "288": 20,
+    "298": 21
+   },
+   "group": 67
+  },
+  {
+   "doi": "10.1016/j.micromeso.2016.12.015",
+   "material": "NIST-MATDB-c84d71a391c805c0933b38ecd967e723",
+   "material_name": "Maxsorb activated carbon (BET~3300 m2/g)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    278,
+    288,
+    298
+   ],
+   "points": {
+    "278": 21,
+    "288": 20,
+    "298": 21
+   },
+   "group": 67
+  },
+  {
+   "doi": "10.1016/j.physe.2013.10.024",
+   "material": "NIST-MATDB-4144e097d2fa7a491cec2a7a4322f2bc",
+   "material_name": "AC",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 12
+   },
+   "group": 41
+  },
+  {
+   "doi": "10.1016/j.physe.2013.10.024",
+   "material": "NIST-MATDB-76036d91509479a097716d043f18f393",
+   "material_name": "AC-Chitosan",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 12
+   },
+   "group": 41
+  },
+  {
+   "doi": "10.1016/j.physe.2013.10.024",
+   "material": "NIST-MATDB-93b9fbdab2263ccc0b3cba0cf36ef6c2",
+   "material_name": "AC-TETA",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 12
+   },
+   "group": 41
+  },
+  {
+   "doi": "10.1016/j.seppur.2014.11.040",
+   "material": "NIST-MATDB-1b85b1862d4e9cc2e0f46d0e2698ab79",
+   "material_name": "MIL-53(Al)",
+   "gas": "Methane",
+   "unit": "g/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    353
+   ],
+   "points": {
+    "303": 13,
+    "323": 14,
+    "353": 17
+   },
+   "group": 2
+  },
+  {
+   "doi": "10.1016/j.seppur.2017.03.036",
+   "material": "NIST-MATDB-62df1ce09c126da2a0753b6c5e4da27b",
+   "material_name": "Silicalite-1",
+   "gas": "Ethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    338,
+    373,
+    408,
+    438,
+    473
+   ],
+   "points": {
+    "303": 25,
+    "338": 21,
+    "373": 19,
+    "408": 18,
+    "438": 16,
+    "473": 18
+   },
+   "group": 22
+  },
+  {
+   "doi": "10.1016/j.seppur.2017.03.036",
+   "material": "NIST-MATDB-62df1ce09c126da2a0753b6c5e4da27b",
+   "material_name": "Silicalite-1",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    338,
+    373,
+    408
+   ],
+   "points": {
+    "303": 26,
+    "338": 21,
+    "373": 20,
+    "408": 19
+   },
+   "group": 22
+  },
+  {
+   "doi": "10.1016/j.seppur.2021.119917",
+   "material": "NIST-MATDB-8c187de1a2a90cccbb4f22172e7ff0b7",
+   "material_name": "13X-5CB",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    303,
+    323
+   ],
+   "points": {
+    "283": 16,
+    "303": 19,
+    "323": 15
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1016/j.seppur.2021.119917",
+   "material": "NIST-MATDB-8c187de1a2a90cccbb4f22172e7ff0b7",
+   "material_name": "13X-5CB",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    303,
+    323
+   ],
+   "points": {
+    "283": 23,
+    "303": 22,
+    "323": 20
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1016/j.seppur.2021.119917",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    303,
+    323
+   ],
+   "points": {
+    "283": 8,
+    "303": 9,
+    "323": 8
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1016/j.seppur.2021.119917",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    303,
+    323
+   ],
+   "points": {
+    "283": 10,
+    "303": 10,
+    "323": 10
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1016/j.supflu.2016.01.008",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "273": 19,
+    "283": 21,
+    "303": 21,
+    "323": 19,
+    "343": 19
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1016/j.supflu.2016.01.008",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "273": 16,
+    "283": 16,
+    "303": 16,
+    "323": 16,
+    "343": 16
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-43f81b4d30505ad85fbb5a068dc15b84",
+   "material_name": "Joppe-I IX coal (moist)",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 65,
+    "333": 78,
+    "353": 67
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-43f81b4d30505ad85fbb5a068dc15b84",
+   "material_name": "Joppe-I IX coal (moist)",
+   "gas": "Methane",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 30,
+    "333": 21,
+    "353": 25
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-50795815320296fdc8c87c278f32b5a2",
+   "material_name": "Joppe-I VI coal (dry)",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 71,
+    "333": 65,
+    "353": 67
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-50795815320296fdc8c87c278f32b5a2",
+   "material_name": "Joppe-I VI coal (dry)",
+   "gas": "Methane",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 31,
+    "333": 35,
+    "353": 30
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-6c208ac0227820bbc0d83b8bfec48571",
+   "material_name": "Hengevelde-I VI coal (moist)",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 56,
+    "333": 62,
+    "353": 42
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-6c208ac0227820bbc0d83b8bfec48571",
+   "material_name": "Hengevelde-I VI coal (moist)",
+   "gas": "Methane",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 44,
+    "333": 23,
+    "353": 41
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-73e6e05359d63109dd164ac218709833",
+   "material_name": "Joppe-I IV coal (moist)",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 69,
+    "333": 60,
+    "353": 45
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-aadd69529c91b291008e539280bcf355",
+   "material_name": "Joppe-I VI coal (moist)",
+   "gas": "Methane",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 61,
+    "333": 37,
+    "353": 44
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-afa224761e553161ca5e45fd7b0de20c",
+   "material_name": "Joppe-I IX coal (dry)",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 69,
+    "333": 43,
+    "353": 35
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-afa224761e553161ca5e45fd7b0de20c",
+   "material_name": "Joppe-I IX coal (dry)",
+   "gas": "Methane",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 45,
+    "333": 30,
+    "353": 27
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-e97e3b4166661050647b22ae80eedbf0",
+   "material_name": "Hengevelde-I VI coal (dry)",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 94,
+    "333": 78,
+    "353": 60
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1016/s0166-5162(02)00078-2",
+   "material": "NIST-MATDB-e97e3b4166661050647b22ae80eedbf0",
+   "material_name": "Hengevelde-I VI coal (dry)",
+   "gas": "Methane",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 59,
+    "333": 36,
+    "353": 50
+   },
+   "group": 80
+  },
+  {
+   "doi": "10.1021/acs.cgd.5b00746",
+   "material": "NIST-MATDB-5edda51b99d4160b259988add0c51c1a",
+   "material_name": "[Pb2@L]n",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    293
+   ],
+   "points": {
+    "273": 73,
+    "283": 71,
+    "293": 74
+   },
+   "group": 20
+  },
+  {
+   "doi": "10.1021/acs.chemmater.5b02151",
+   "material": "NIST-MATDB-64c8cd9e0f48182695f0cb4a4f033d96",
+   "material_name": "AB-COF",
+   "gas": "Water",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    288,
+    298,
+    313
+   ],
+   "points": {
+    "288": 82,
+    "298": 28,
+    "313": 38
+   },
+   "group": 23
+  },
+  {
+   "doi": "10.1021/acs.chemmater.8b04683",
+   "material": "NIST-MATDB-864fdb8e089d4fb59dbfe1d0ebcead9c",
+   "material_name": "TBICOF",
+   "gas": "Methane",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    263,
+    273,
+    298,
+    313
+   ],
+   "points": {
+    "263": 38,
+    "273": 37,
+    "298": 38,
+    "313": 37
+   },
+   "group": 37
+  },
+  {
+   "doi": "10.1021/acs.energyfuels.5b00975",
+   "material": "NIST-MATDB-62cac39e7df6723d237dfb0c4bd20985",
+   "material_name": "MIL-125(Ti)",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 10,
+    "323": 11,
+    "343": 11
+   },
+   "group": 21
+  },
+  {
+   "doi": "10.1021/acs.energyfuels.5b00975",
+   "material": "NIST-MATDB-62cac39e7df6723d237dfb0c4bd20985",
+   "material_name": "MIL-125(Ti)",
+   "gas": "Carbon monoxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 9,
+    "323": 10,
+    "343": 12
+   },
+   "group": 21
+  },
+  {
+   "doi": "10.1021/acs.energyfuels.5b00975",
+   "material": "NIST-MATDB-62cac39e7df6723d237dfb0c4bd20985",
+   "material_name": "MIL-125(Ti)",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 13,
+    "323": 14,
+    "343": 13
+   },
+   "group": 21
+  },
+  {
+   "doi": "10.1021/acs.energyfuels.7b02671",
+   "material": "NIST-MATDB-d5d85c36970e85d96281f49547769c72",
+   "material_name": "RF-700",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "303": 25,
+    "323": 25,
+    "348": 25,
+    "373": 25
+   },
+   "group": 71
+  },
+  {
+   "doi": "10.1021/acs.energyfuels.7b02671",
+   "material": "NIST-MATDB-d5d85c36970e85d96281f49547769c72",
+   "material_name": "RF-700",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "303": 25,
+    "323": 25,
+    "348": 25,
+    "373": 25
+   },
+   "group": 71
+  },
+  {
+   "doi": "10.1021/acs.iecr.0c05067",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    323,
+    343,
+    363,
+    423,
+    473,
+    523
+   ],
+   "points": {
+    "323": 17,
+    "343": 17,
+    "363": 13,
+    "423": 12,
+    "473": 11,
+    "523": 11
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1021/acs.iecr.0c05067",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    343,
+    363,
+    473
+   ],
+   "points": {
+    "343": 10,
+    "363": 10,
+    "473": 8
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1021/acs.iecr.5b01305",
+   "material": "NIST-MATDB-6caf591d7590fcda4898fb2620536cb0",
+   "material_name": "PGMA-PEI hydrogel",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323,
+    333,
+    343,
+    353
+   ],
+   "points": {
+    "293": 17,
+    "303": 19,
+    "313": 23,
+    "323": 24,
+    "333": 25,
+    "343": 23,
+    "353": 22
+   },
+   "group": 28
+  },
+  {
+   "doi": "10.1021/acs.iecr.5b01608",
+   "material": "NIST-MATDB-bf8f058bd6dfd8a8c33e388588bd30e6",
+   "material_name": "Binderless Beads of Zeolite 5A",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    305,
+    333,
+    363
+   ],
+   "points": {
+    "305": 10,
+    "333": 10,
+    "363": 10
+   },
+   "group": 65
+  },
+  {
+   "doi": "10.1021/acs.iecr.6b03139",
+   "material": "NIST-MATDB-43bd1af63d46e8c9c904a5e9727c544f",
+   "material_name": "Cu-BTC@GO",
+   "gas": "Ethanol",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    298,
+    303
+   ],
+   "points": {
+    "283": 25,
+    "298": 29,
+    "303": 37
+   },
+   "group": 13
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b00229",
+   "material": "NIST-MATDB-810f774ed06a6416ba74c19ba4d8d6c9",
+   "material_name": "Cu(I)Y",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 12,
+    "323": 12
+   },
+   "group": 38
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b00229",
+   "material": "NIST-MATDB-810f774ed06a6416ba74c19ba4d8d6c9",
+   "material_name": "Cu(I)Y",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 12,
+    "323": 12
+   },
+   "group": 38
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b00229",
+   "material": "NIST-MATDB-810f774ed06a6416ba74c19ba4d8d6c9",
+   "material_name": "Cu(I)Y",
+   "gas": "Hydrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 12,
+    "323": 12
+   },
+   "group": 38
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b00229",
+   "material": "NIST-MATDB-810f774ed06a6416ba74c19ba4d8d6c9",
+   "material_name": "Cu(I)Y",
+   "gas": "Carbon monoxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 12,
+    "323": 12
+   },
+   "group": 38
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b00229",
+   "material": "NIST-MATDB-810f774ed06a6416ba74c19ba4d8d6c9",
+   "material_name": "Cu(I)Y",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 12,
+    "323": 12
+   },
+   "group": 38
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b00229",
+   "material": "NIST-MATDB-8a8f6b8befba091e13b80a67b12a16d1",
+   "material_name": "Cu(I)AC",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 12,
+    "323": 12
+   },
+   "group": 38
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b00229",
+   "material": "NIST-MATDB-8a8f6b8befba091e13b80a67b12a16d1",
+   "material_name": "Cu(I)AC",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 10,
+    "323": 12
+   },
+   "group": 38
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b00229",
+   "material": "NIST-MATDB-8a8f6b8befba091e13b80a67b12a16d1",
+   "material_name": "Cu(I)AC",
+   "gas": "Hydrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 12,
+    "323": 12
+   },
+   "group": 38
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b00229",
+   "material": "NIST-MATDB-8a8f6b8befba091e13b80a67b12a16d1",
+   "material_name": "Cu(I)AC",
+   "gas": "Carbon monoxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "293": 12,
+    "303": 12,
+    "313": 12,
+    "323": 12
+   },
+   "group": 38
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b00229",
+   "material": "NIST-MATDB-8a8f6b8befba091e13b80a67b12a16d1",
+   "material_name": "Cu(I)AC",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323
+   ],
+   "points": {
+    "293": 10,
+    "303": 12,
+    "313": 11,
+    "323": 12
+   },
+   "group": 38
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b01536",
+   "material": "NIST-MATDB-b2dc02871a66ac38e4b195796cf3e00b",
+   "material_name": "ZIF-8",
+   "gas": "Ethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "298": 11,
+    "323": 11,
+    "348": 11,
+    "373": 11
+   },
+   "group": 59
+  },
+  {
+   "doi": "10.1021/acs.iecr.7b01536",
+   "material": "NIST-MATDB-b2dc02871a66ac38e4b195796cf3e00b",
+   "material_name": "ZIF-8",
+   "gas": "Ethene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "298": 10,
+    "323": 11,
+    "348": 10,
+    "373": 11
+   },
+   "group": 59
+  },
+  {
+   "doi": "10.1021/acs.jced.1c00787",
+   "material": "NIST-MATDB-34c0cfc36c169b1b80b597bcd3df774c",
+   "material_name": "NKMOF-8-Br",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 82,
+    "298": 82,
+    "323": 83
+   },
+   "group": 8
+  },
+  {
+   "doi": "10.1021/acs.jced.1c00900",
+   "material": "NIST-MATDB-b2dc02871a66ac38e4b195796cf3e00b",
+   "material_name": "ZIF-8",
+   "gas": "Hydrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    333,
+    353,
+    393
+   ],
+   "points": {
+    "298": 10,
+    "333": 10,
+    "353": 10,
+    "393": 9
+   },
+   "group": 59
+  },
+  {
+   "doi": "10.1021/acs.jced.1c00900",
+   "material": "NIST-MATDB-b2dc02871a66ac38e4b195796cf3e00b",
+   "material_name": "ZIF-8",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "313": 18,
+    "333": 18,
+    "353": 18
+   },
+   "group": 59
+  },
+  {
+   "doi": "10.1021/acs.jced.1c00921",
+   "material": "NIST-MATDB-1d2e999e9f9dd5311829563e2ed07d5a",
+   "material_name": "PA-01 Activated Carbon",
+   "gas": "2,3,3,3-Tetrafluoropropene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    293,
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "273": 9,
+    "293": 9,
+    "313": 9,
+    "333": 9,
+    "353": 9
+   },
+   "group": 68
+  },
+  {
+   "doi": "10.1021/acs.jced.1c00921",
+   "material": "NIST-MATDB-c98fbdda40971aed0e37255955541597",
+   "material_name": "NS-01 Activated Carbon",
+   "gas": "2,3,3,3-Tetrafluoropropene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    293,
+    313,
+    333,
+    353
+   ],
+   "points": {
+    "273": 8,
+    "293": 11,
+    "313": 11,
+    "333": 11,
+    "353": 11
+   },
+   "group": 68
+  },
+  {
+   "doi": "10.1021/acs.jced.1c00942",
+   "material": "NIST-MATDB-65613ea76922139c41a49790007acb45",
+   "material_name": "AQSOA-FAM-Z02",
+   "gas": "Water",
+   "unit": "g/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 20,
+    "323": 17,
+    "343": 19
+   },
+   "group": 24
+  },
+  {
+   "doi": "10.1021/acs.jced.6b00374",
+   "material": "NIST-MATDB-70115cb9031821a26027a4c9d98ac864",
+   "material_name": "ACZC",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    303,
+    323
+   ],
+   "points": {
+    "283": 12,
+    "303": 10,
+    "323": 10
+   },
+   "group": 61
+  },
+  {
+   "doi": "10.1021/acs.jced.6b00374",
+   "material": "NIST-MATDB-70115cb9031821a26027a4c9d98ac864",
+   "material_name": "ACZC",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    303,
+    323
+   ],
+   "points": {
+    "283": 11,
+    "303": 11,
+    "323": 11
+   },
+   "group": 61
+  },
+  {
+   "doi": "10.1021/acs.jced.6b00374",
+   "material": "NIST-MATDB-b48d99c3dda5b02ce7bc35a8b758a016",
+   "material_name": "SZX",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    303,
+    323
+   ],
+   "points": {
+    "283": 10,
+    "303": 9,
+    "323": 9
+   },
+   "group": 61
+  },
+  {
+   "doi": "10.1021/acs.jced.6b00374",
+   "material": "NIST-MATDB-b48d99c3dda5b02ce7bc35a8b758a016",
+   "material_name": "SZX",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    303,
+    323
+   ],
+   "points": {
+    "283": 11,
+    "303": 12,
+    "323": 11
+   },
+   "group": 61
+  },
+  {
+   "doi": "10.1021/acs.jced.6b00604",
+   "material": "NIST-MATDB-fb877f45a8159b706491376bfb744e67",
+   "material_name": "MF-700",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "303": 26,
+    "323": 26,
+    "348": 27,
+    "373": 27
+   },
+   "group": 92
+  },
+  {
+   "doi": "10.1021/acs.jced.6b00604",
+   "material": "NIST-MATDB-fb877f45a8159b706491376bfb744e67",
+   "material_name": "MF-700",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    348,
+    373
+   ],
+   "points": {
+    "303": 24,
+    "323": 24,
+    "348": 23,
+    "373": 24
+   },
+   "group": 92
+  },
+  {
+   "doi": "10.1021/acs.jpcc.7b03459",
+   "material": "NIST-MATDB-991daf7313251e7e607e2bab2da57e33",
+   "material_name": "CuBTC",
+   "gas": "N-propane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    295,
+    303,
+    323
+   ],
+   "points": {
+    "295": 9,
+    "303": 8,
+    "323": 15
+   },
+   "group": 46
+  },
+  {
+   "doi": "10.1021/acs.jpcc.7b04405",
+   "material": "NIST-MATDB-d8a7a0be0ece93c3c4f34ded58c6ff4b",
+   "material_name": "Zeolite Na-ZSM-5",
+   "gas": "Water",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    308,
+    323,
+    358,
+    393
+   ],
+   "points": {
+    "308": 13,
+    "323": 13,
+    "358": 13,
+    "393": 13
+   },
+   "group": 72
+  },
+  {
+   "doi": "10.1021/acs.langmuir.5b02390",
+   "material": "NIST-MATDB-2fe240d51711eb0a08df862a62523b78",
+   "material_name": "PF-600 ZnCl2",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 38,
+    "298": 33,
+    "323": 34
+   },
+   "group": 49
+  },
+  {
+   "doi": "10.1021/acs.langmuir.5b02390",
+   "material": "NIST-MATDB-2fe240d51711eb0a08df862a62523b78",
+   "material_name": "PF-600 ZnCl2",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 31,
+    "298": 30,
+    "323": 31
+   },
+   "group": 49
+  },
+  {
+   "doi": "10.1021/acs.langmuir.5b02390",
+   "material": "NIST-MATDB-40c696858306a07479b5d9d33bf2e501",
+   "material_name": "PF-800 KOH",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 41,
+    "298": 42,
+    "323": 41
+   },
+   "group": 49
+  },
+  {
+   "doi": "10.1021/acs.langmuir.5b02390",
+   "material": "NIST-MATDB-6879515ed690fea6c4270f2ce3f002e7",
+   "material_name": "PF-800 ZnCl2",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 41,
+    "298": 41,
+    "323": 38
+   },
+   "group": 49
+  },
+  {
+   "doi": "10.1021/acs.langmuir.5b02390",
+   "material": "NIST-MATDB-6879515ed690fea6c4270f2ce3f002e7",
+   "material_name": "PF-800 ZnCl2",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 36,
+    "298": 34,
+    "323": 36
+   },
+   "group": 49
+  },
+  {
+   "doi": "10.1021/acs.langmuir.5b02390",
+   "material": "NIST-MATDB-a725006d4c48604d4cb358c596baabef",
+   "material_name": "PF-600 KOH",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 41,
+    "298": 36,
+    "323": 33
+   },
+   "group": 49
+  },
+  {
+   "doi": "10.1021/acs.langmuir.5b02390",
+   "material": "NIST-MATDB-a725006d4c48604d4cb358c596baabef",
+   "material_name": "PF-600 KOH",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 35,
+    "298": 34,
+    "323": 29
+   },
+   "group": 49
+  },
+  {
+   "doi": "10.1021/acs.langmuir.7b02686",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338,
+    378,
+    413
+   ],
+   "points": {
+    "298": 19,
+    "318": 15,
+    "338": 14,
+    "378": 12,
+    "413": 11
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1021/acs.langmuir.7b02686",
+   "material": "NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f",
+   "material_name": "Zeolite 13X",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338,
+    373,
+    413
+   ],
+   "points": {
+    "298": 10,
+    "318": 9,
+    "338": 8,
+    "373": 8,
+    "413": 8
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1021/acs.langmuir.7b02686",
+   "material": "NIST-MATDB-f20f8d9a6badff95e3125811355a12b6",
+   "material_name": "MSC5A",
+   "gas": "Ethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    279,
+    303,
+    323
+   ],
+   "points": {
+    "279": 12,
+    "303": 11,
+    "323": 12
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1021/acsami.5b07953",
+   "material": "NIST-MATDB-b326c3dbf440a20fdd9fa30b84918fb1",
+   "material_name": "NPC-7-Cu",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    293,
+    303
+   ],
+   "points": {
+    "273": 29,
+    "283": 24,
+    "293": 24,
+    "303": 23
+   },
+   "group": 60
+  },
+  {
+   "doi": "10.1021/acsami.5b07953",
+   "material": "NIST-MATDB-b326c3dbf440a20fdd9fa30b84918fb1",
+   "material_name": "NPC-7-Cu",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    293,
+    303
+   ],
+   "points": {
+    "273": 25,
+    "283": 24,
+    "293": 22,
+    "303": 24
+   },
+   "group": 60
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-19e421ef0dc17ba45425ec03725d2e2f",
+   "material_name": "Graphite Oxide Cu-BTC (3rd cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    276,
+    299,
+    319
+   ],
+   "points": {
+    "276": 15,
+    "299": 16,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-1ff6de109bbbb406886f1a8bdf86bedb",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 3 (3rd cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    276,
+    296,
+    319
+   ],
+   "points": {
+    "276": 15,
+    "296": 15,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-2f934b82360475b4483ff95481efe325",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 1 (1st cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    277,
+    296,
+    319
+   ],
+   "points": {
+    "277": 15,
+    "296": 15,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-345d951effaf38422763255b4393495c",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 3 (2nd cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    276,
+    296,
+    319
+   ],
+   "points": {
+    "276": 15,
+    "296": 15,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-416c6a5472c887712eda9008c47df1d5",
+   "material_name": "Graphite Oxide Cu-BTC",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    277,
+    298,
+    318
+   ],
+   "points": {
+    "277": 16,
+    "298": 16,
+    "318": 16
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-6407ce93af0ea5c0f4f7d4f9e62de8f3",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 1 (3rd cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    277,
+    296,
+    319
+   ],
+   "points": {
+    "277": 15,
+    "296": 15,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-6d6c0b4be11df2c1d3b6d42b0b680684",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 2 (4th cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    277,
+    296,
+    318
+   ],
+   "points": {
+    "277": 15,
+    "296": 15,
+    "318": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-8b602c9f4bea3f3e427f02b9c68169db",
+   "material_name": "Graphite Oxide Cu-BTC (2nd cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    276,
+    299,
+    319
+   ],
+   "points": {
+    "276": 15,
+    "299": 16,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-985f7140f9aab5b4214090e2d0cfa392",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 2 (2nd cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    277,
+    296,
+    318
+   ],
+   "points": {
+    "277": 15,
+    "296": 15,
+    "318": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-988e2344208307996bea9f6ca9fcddad",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 1 (4th cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    277,
+    296,
+    319
+   ],
+   "points": {
+    "277": 15,
+    "296": 15,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-9a934a8b04b9c2df33d72209e684bbfb",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 1 (2nd cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    277,
+    296,
+    319
+   ],
+   "points": {
+    "277": 15,
+    "296": 15,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-b101b517903573cbf3169a444440f238",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 1",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    277,
+    298,
+    318
+   ],
+   "points": {
+    "277": 16,
+    "298": 16,
+    "318": 16
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-b549744284aa529c2cb1ec732cedb2fb",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 3 (1st cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    276,
+    296,
+    319
+   ],
+   "points": {
+    "276": 15,
+    "296": 15,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-bd6851e152ad446b16927f959efe4722",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 2 (3rd cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    277,
+    296,
+    318
+   ],
+   "points": {
+    "277": 15,
+    "296": 15,
+    "318": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-c0fbfed4724d172cf9d09810605ce826",
+   "material_name": "Graphite Oxide Cu-BTC (1st cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    276,
+    299,
+    319
+   ],
+   "points": {
+    "276": 14,
+    "299": 16,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-ca1e1d6eb427abb04a6e3ed19af8f5d8",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 2",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    277,
+    298,
+    318
+   ],
+   "points": {
+    "277": 16,
+    "298": 16,
+    "318": 16
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-d034be362e7e4dbe8326044ed97ada85",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 3 (4th cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    276,
+    296,
+    319
+   ],
+   "points": {
+    "276": 15,
+    "296": 15,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-f7d31e1fd28ba6fbb192ff53fd0bea3a",
+   "material_name": "Graphite Oxide Cu-BTC (4th cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    276,
+    299,
+    319
+   ],
+   "points": {
+    "276": 15,
+    "299": 16,
+    "319": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/am404952z",
+   "material": "NIST-MATDB-f8832e0a2d25bc4ed2110cff585bfeb2",
+   "material_name": "Graphite Oxide/Urea Cu-BTC 2 (1st cycle)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    277,
+    296,
+    318
+   ],
+   "points": {
+    "277": 15,
+    "296": 15,
+    "318": 15
+   },
+   "group": 90
+  },
+  {
+   "doi": "10.1021/cg501758a",
+   "material": "NIST-MATDB-af024f601636c62dab8f880c2ae7615c",
+   "material_name": "activated {[Zn4(bpydb)3(datz)2(H2O)](DMF)4(EtOH)5(H2O)8}n",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    298
+   ],
+   "points": {
+    "273": 86,
+    "283": 85,
+    "298": 80
+   },
+   "group": 56
+  },
+  {
+   "doi": "10.1021/ie9705867",
+   "material": "NIST-MATDB-6bcb84092e236cafeeab5c82fa56f2b9",
+   "material_name": "BAX-Activated Carbon",
+   "gas": "N-propane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    303,
+    307,
+    312,
+    313,
+    323,
+    333
+   ],
+   "points": {
+    "298": 23,
+    "303": 23,
+    "307": 23,
+    "312": 23,
+    "313": 22,
+    "323": 23,
+    "333": 23
+   },
+   "group": 27
+  },
+  {
+   "doi": "10.1021/ja01159a024",
+   "material": "NIST-MATDB-90f0951725860967c6b057ba27a8977d",
+   "material_name": "Silica Gel",
+   "gas": "N-propane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    313
+   ],
+   "points": {
+    "273": 10,
+    "298": 13,
+    "313": 12
+   },
+   "group": 39
+  },
+  {
+   "doi": "10.1021/jacs.5b02556",
+   "material": "NIST-MATDB-36e6d6fa10ea3bfb7d41432cc77db300",
+   "material_name": "SBMOF-2",
+   "gas": "Krypton",
+   "unit": "mmol/kg",
+   "per_mass": true,
+   "temperatures": [
+    278,
+    288,
+    298
+   ],
+   "points": {
+    "278": 24,
+    "288": 24,
+    "298": 23
+   },
+   "group": 9
+  },
+  {
+   "doi": "10.1021/jacs.5b02556",
+   "material": "NIST-MATDB-36e6d6fa10ea3bfb7d41432cc77db300",
+   "material_name": "SBMOF-2",
+   "gas": "Xenon",
+   "unit": "mmol/kg",
+   "per_mass": true,
+   "temperatures": [
+    278,
+    288,
+    298
+   ],
+   "points": {
+    "278": 24,
+    "288": 23,
+    "298": 31
+   },
+   "group": 9
+  },
+  {
+   "doi": "10.1021/jacs.7b11940",
+   "material": "NIST-MATDB-908cff92f6c9ef38a0afa048a18733b7",
+   "material_name": "COF-366-(OMe)2-Co",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    298
+   ],
+   "points": {
+    "273": 28,
+    "283": 21,
+    "298": 21
+   },
+   "group": 84
+  },
+  {
+   "doi": "10.1021/jacs.7b11940",
+   "material": "NIST-MATDB-dde4fbfd24a062ee187ddb04b68132ea",
+   "material_name": "COF-366-(F)4-Co",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    298
+   ],
+   "points": {
+    "273": 28,
+    "283": 25,
+    "298": 24
+   },
+   "group": 84
+  },
+  {
+   "doi": "10.1021/jacs.7b11940",
+   "material": "NIST-MATDB-ed956bc4981ca84a67c58a228fafc7be",
+   "material_name": "COF-366-F-Co",
+   "gas": "Carbon Dioxide",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    298
+   ],
+   "points": {
+    "273": 28,
+    "283": 23,
+    "298": 22
+   },
+   "group": 84
+  },
+  {
+   "doi": "10.1021/je00029a025",
+   "material": "NIST-MATDB-568a444327e11ca53e58a725fdac5224",
+   "material_name": "MSC-5A",
+   "gas": "Propene",
+   "unit": "mg/g",
+   "per_mass": true,
+   "temperatures": [
+    274,
+    303,
+    323
+   ],
+   "points": {
+    "274": 8,
+    "303": 8,
+    "323": 8
+   },
+   "group": 17
+  },
+  {
+   "doi": "10.1021/je025636f",
+   "material": "NIST-MATDB-99b2d1b315d9bd0b70972c5b0da4b675",
+   "material_name": "Activated Charcoal",
+   "gas": "R-115",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338,
+    358
+   ],
+   "points": {
+    "298": 11,
+    "318": 11,
+    "338": 11,
+    "358": 12
+   },
+   "group": 47
+  },
+  {
+   "doi": "10.1021/je3008099",
+   "material": "NIST-MATDB-06a6c834832845e6617053b376fcd706",
+   "material_name": "Maxsorb III",
+   "gas": "R-134A",
+   "unit": "g/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    298,
+    308,
+    318,
+    328,
+    338,
+    348,
+    358
+   ],
+   "points": {
+    "293": 11,
+    "298": 11,
+    "308": 11,
+    "318": 11,
+    "328": 11,
+    "338": 11,
+    "348": 11,
+    "358": 11
+   },
+   "group": 62
+  },
+  {
+   "doi": "10.1021/je3008099",
+   "material": "NIST-MATDB-b7ce0d023b6a83154a8296992cb6940f",
+   "material_name": "ACF-A20",
+   "gas": "R-134A",
+   "unit": "g/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    308,
+    318,
+    328
+   ],
+   "points": {
+    "298": 9,
+    "308": 8,
+    "318": 9,
+    "328": 9
+   },
+   "group": 62
+  },
+  {
+   "doi": "10.1021/je400517c",
+   "material": "NIST-MATDB-34bf34c35a760d32736792d000f12c45",
+   "material_name": "Grade 03 Silica Gel",
+   "gas": "2-Propanol",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333,
+    348,
+    373,
+    393,
+    413
+   ],
+   "points": {
+    "293": 21,
+    "313": 22,
+    "333": 22,
+    "348": 22,
+    "373": 22,
+    "393": 22,
+    "413": 22
+   },
+   "group": 69
+  },
+  {
+   "doi": "10.1021/je400517c",
+   "material": "NIST-MATDB-34bf34c35a760d32736792d000f12c45",
+   "material_name": "Grade 03 Silica Gel",
+   "gas": "Water",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333,
+    348,
+    373,
+    393,
+    413
+   ],
+   "points": {
+    "293": 20,
+    "313": 22,
+    "333": 22,
+    "348": 22,
+    "373": 22,
+    "393": 22,
+    "413": 22
+   },
+   "group": 69
+  },
+  {
+   "doi": "10.1021/je400517c",
+   "material": "NIST-MATDB-34bf34c35a760d32736792d000f12c45",
+   "material_name": "Grade 03 Silica Gel",
+   "gas": "Toluene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333,
+    348,
+    373,
+    393,
+    413
+   ],
+   "points": {
+    "293": 20,
+    "313": 22,
+    "333": 22,
+    "348": 22,
+    "373": 22,
+    "393": 22,
+    "413": 22
+   },
+   "group": 69
+  },
+  {
+   "doi": "10.1021/je400517c",
+   "material": "NIST-MATDB-3bbd678da7e3b737c4373ac0e2a4e18b",
+   "material_name": "Sorbonorit 4 Activated Carbon",
+   "gas": "2-Propanol",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333,
+    348,
+    373,
+    393,
+    413
+   ],
+   "points": {
+    "293": 20,
+    "313": 22,
+    "333": 22,
+    "348": 22,
+    "373": 22,
+    "393": 22,
+    "413": 22
+   },
+   "group": 69
+  },
+  {
+   "doi": "10.1021/je400517c",
+   "material": "NIST-MATDB-3bbd678da7e3b737c4373ac0e2a4e18b",
+   "material_name": "Sorbonorit 4 Activated Carbon",
+   "gas": "Water",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313,
+    323,
+    333,
+    348,
+    373,
+    393,
+    413
+   ],
+   "points": {
+    "293": 21,
+    "303": 15,
+    "313": 22,
+    "323": 10,
+    "333": 22,
+    "348": 22,
+    "373": 22,
+    "393": 22,
+    "413": 22
+   },
+   "group": 69
+  },
+  {
+   "doi": "10.1021/je400517c",
+   "material": "NIST-MATDB-3bbd678da7e3b737c4373ac0e2a4e18b",
+   "material_name": "Sorbonorit 4 Activated Carbon",
+   "gas": "Toluene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333,
+    348,
+    373,
+    393,
+    413
+   ],
+   "points": {
+    "293": 20,
+    "313": 22,
+    "333": 22,
+    "348": 22,
+    "373": 22,
+    "393": 22,
+    "413": 22
+   },
+   "group": 69
+  },
+  {
+   "doi": "10.1021/je400517c",
+   "material": "NIST-MATDB-ca1adf6343498a52b1d5d36b94dccb25",
+   "material_name": "HiSiv 3000 Zeolite",
+   "gas": "2-Propanol",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333,
+    348,
+    373,
+    393,
+    413
+   ],
+   "points": {
+    "293": 20,
+    "313": 22,
+    "333": 22,
+    "348": 22,
+    "373": 22,
+    "393": 22,
+    "413": 22
+   },
+   "group": 69
+  },
+  {
+   "doi": "10.1021/je400517c",
+   "material": "NIST-MATDB-ca1adf6343498a52b1d5d36b94dccb25",
+   "material_name": "HiSiv 3000 Zeolite",
+   "gas": "Water",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333,
+    348,
+    373,
+    393,
+    413
+   ],
+   "points": {
+    "293": 19,
+    "313": 22,
+    "333": 22,
+    "348": 17,
+    "373": 22,
+    "393": 22,
+    "413": 22
+   },
+   "group": 69
+  },
+  {
+   "doi": "10.1021/je400517c",
+   "material": "NIST-MATDB-ca1adf6343498a52b1d5d36b94dccb25",
+   "material_name": "HiSiv 3000 Zeolite",
+   "gas": "Toluene",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    313,
+    333,
+    348,
+    373,
+    393,
+    413
+   ],
+   "points": {
+    "293": 20,
+    "313": 22,
+    "333": 22,
+    "348": 22,
+    "373": 22,
+    "393": 22,
+    "413": 22
+   },
+   "group": 69
+  },
+  {
+   "doi": "10.1021/je700183y",
+   "material": "NIST-MATDB-5e1799fc58eeae66f4589bc647c395d4",
+   "material_name": "Silicalite MOLSIV",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    343,
+    373
+   ],
+   "points": {
+    "313": 11,
+    "343": 11,
+    "373": 11
+   },
+   "group": 19
+  },
+  {
+   "doi": "10.1021/je700183y",
+   "material": "NIST-MATDB-5e1799fc58eeae66f4589bc647c395d4",
+   "material_name": "Silicalite MOLSIV",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    343,
+    373
+   ],
+   "points": {
+    "313": 11,
+    "343": 11,
+    "373": 11
+   },
+   "group": 19
+  },
+  {
+   "doi": "10.1021/je7005902",
+   "material": "NIST-MATDB-5d0728ebc1e0053aa120288307a704c8",
+   "material_name": "Silicalite MFI",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    343,
+    373
+   ],
+   "points": {
+    "313": 9,
+    "343": 10,
+    "373": 11
+   },
+   "group": 18
+  },
+  {
+   "doi": "10.1021/je7005902",
+   "material": "NIST-MATDB-5d0728ebc1e0053aa120288307a704c8",
+   "material_name": "Silicalite MFI",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    343,
+    373
+   ],
+   "points": {
+    "313": 10,
+    "343": 10,
+    "373": 10
+   },
+   "group": 18
+  },
+  {
+   "doi": "10.1021/je8006919",
+   "material": "NIST-MATDB-035dc75dddd00241bd76627f78cbef2d",
+   "material_name": "Zeolite 5A",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    283,
+    303,
+    343
+   ],
+   "points": {
+    "273": 12,
+    "283": 11,
+    "303": 13,
+    "343": 10
+   },
+   "group": 86
+  },
+  {
+   "doi": "10.1021/jp048323v",
+   "material": "NIST-MATDB-a82b9efbfe9fa7e7e7280ef2f624e8ba",
+   "material_name": "Activated Carbon Fiber",
+   "gas": "Water",
+   "unit": "Fractional Loading",
+   "per_mass": false,
+   "temperatures": [
+    293,
+    303,
+    323,
+    328,
+    333
+   ],
+   "points": {
+    "293": 19,
+    "303": 27,
+    "323": 15,
+    "328": 14,
+    "333": 25
+   },
+   "group": 50
+  },
+  {
+   "doi": "10.1021/jp3046356",
+   "material": "NIST-MATDB-dd648c6388274576eaa6f506d849b3f9",
+   "material_name": "Cu-TDPAT",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    288,
+    298,
+    308,
+    323
+   ],
+   "points": {
+    "273": 40,
+    "288": 37,
+    "298": 42,
+    "308": 33,
+    "323": 31
+   },
+   "group": 76
+  },
+  {
+   "doi": "10.1021/la00050a030",
+   "material": "NIST-MATDB-83bafcbaebca8a102626ebb20d216c18",
+   "material_name": "Hydrogen Treated Graphite (HYG25)",
+   "gas": "Water",
+   "unit": "molecules/nm2",
+   "per_mass": false,
+   "temperatures": [
+    275,
+    283,
+    291,
+    298
+   ],
+   "points": {
+    "275": 11,
+    "283": 15,
+    "291": 13,
+    "298": 39
+   },
+   "group": 35
+  },
+  {
+   "doi": "10.1021/la4004998",
+   "material": "NIST-MATDB-1201974f149c6afd96c47007dd9f0916",
+   "material_name": "AC AP3-60",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338
+   ],
+   "points": {
+    "298": 22,
+    "318": 18,
+    "338": 14
+   },
+   "group": 32
+  },
+  {
+   "doi": "10.1021/la4004998",
+   "material": "NIST-MATDB-75d324fa468d5bc9ddef4ffd7f5a09a0",
+   "material_name": "Phenol-Formaldehyde Resin-based Activated Carbon",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338
+   ],
+   "points": {
+    "298": 14,
+    "318": 11,
+    "338": 13
+   },
+   "group": 32
+  },
+  {
+   "doi": "10.1021/la4004998",
+   "material": "NIST-MATDB-75d324fa468d5bc9ddef4ffd7f5a09a0",
+   "material_name": "Phenol-Formaldehyde Resin-based Activated Carbon",
+   "gas": "Hydrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    318,
+    338
+   ],
+   "points": {
+    "298": 16,
+    "318": 15,
+    "338": 15
+   },
+   "group": 32
+  },
+  {
+   "doi": "10.1021/la980492h",
+   "material": "NIST-MATDB-4ea0793b61cce54c7d7744d404766adc",
+   "material_name": "Xtrusorb",
+   "gas": "Water",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    283,
+    288,
+    293,
+    298,
+    303
+   ],
+   "points": {
+    "283": 42,
+    "288": 30,
+    "293": 35,
+    "298": 37,
+    "303": 37
+   },
+   "group": 15
+  },
+  {
+   "doi": "10.1038/nature15732",
+   "material": "NIST-MATDB-2550464c822ab8167fa0d14bb017902e",
+   "material_name": "Co(BDP)",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    285,
+    298,
+    311,
+    323
+   ],
+   "points": {
+    "273": 39,
+    "285": 39,
+    "298": 42,
+    "311": 44,
+    "323": 38
+   },
+   "group": 5
+  },
+  {
+   "doi": "10.1038/ncomms8575",
+   "material": "NIST-MATDB-e011114fa1ee20332c977f16f729690d",
+   "material_name": "FJI-H8",
+   "gas": "Acetylene",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    295,
+    303,
+    308
+   ],
+   "points": {
+    "273": 37,
+    "295": 26,
+    "303": 23,
+    "308": 22
+   },
+   "group": 78
+  },
+  {
+   "doi": "10.1039/c3ra44250k",
+   "material": "NIST-MATDB-f9c80f26cd5c83b20f5c0983e904eb7b",
+   "material_name": "CuBTC/VACNT",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    308
+   ],
+   "points": {
+    "273": 17,
+    "298": 19,
+    "308": 16
+   },
+   "group": 91
+  },
+  {
+   "doi": "10.1039/c3ra44250k",
+   "material": "NIST-MATDB-f9c80f26cd5c83b20f5c0983e904eb7b",
+   "material_name": "CuBTC/VACNT",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    308
+   ],
+   "points": {
+    "273": 15,
+    "298": 15,
+    "308": 14
+   },
+   "group": 91
+  },
+  {
+   "doi": "10.1039/c3sc52348a",
+   "material": "NIST-MATDB-98261e1cacd11dbc66fdc2910f2226ce",
+   "material_name": "Co3(HCOO)6",
+   "gas": "Krypton",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    278,
+    288,
+    298
+   ],
+   "points": {
+    "278": 20,
+    "288": 18,
+    "298": 22
+   },
+   "group": 45
+  },
+  {
+   "doi": "10.1039/c3sc52348a",
+   "material": "NIST-MATDB-98261e1cacd11dbc66fdc2910f2226ce",
+   "material_name": "Co3(HCOO)6",
+   "gas": "Argon",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    278,
+    288,
+    298
+   ],
+   "points": {
+    "278": 24,
+    "288": 23,
+    "298": 23
+   },
+   "group": 45
+  },
+  {
+   "doi": "10.1039/c4dt03183k",
+   "material": "NIST-MATDB-db9292834bd222bebfdb169ed5de5afc",
+   "material_name": "ZrFA",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313
+   ],
+   "points": {
+    "293": 47,
+    "303": 43,
+    "313": 47
+   },
+   "group": 74
+  },
+  {
+   "doi": "10.1039/c4dt03183k",
+   "material": "NIST-MATDB-db9292834bd222bebfdb169ed5de5afc",
+   "material_name": "ZrFA",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    303,
+    313
+   ],
+   "points": {
+    "293": 14,
+    "303": 11,
+    "313": 12
+   },
+   "group": 74
+  },
+  {
+   "doi": "10.1039/c5ra02756j",
+   "material": "NIST-MATDB-f036f0c554636b0832a5407c5b814aa2",
+   "material_name": "NJFU-2a",
+   "gas": "Carbon Dioxide",
+   "unit": "wt%",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    313
+   ],
+   "points": {
+    "273": 60,
+    "298": 47,
+    "313": 44
+   },
+   "group": 85
+  },
+  {
+   "doi": "10.1039/c5ra23888a",
+   "material": "NIST-MATDB-991daf7313251e7e607e2bab2da57e33",
+   "material_name": "CuBTC",
+   "gas": "Trichloromethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    308,
+    318
+   ],
+   "points": {
+    "298": 13,
+    "308": 13,
+    "318": 13
+   },
+   "group": 46
+  },
+  {
+   "doi": "10.1039/c5ra23888a",
+   "material": "NIST-MATDB-991daf7313251e7e607e2bab2da57e33",
+   "material_name": "CuBTC",
+   "gas": "Dichloromethane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    308,
+    318
+   ],
+   "points": {
+    "298": 13,
+    "308": 13,
+    "318": 13
+   },
+   "group": 46
+  },
+  {
+   "doi": "10.1039/c5sc01191d",
+   "material": "NIST-MATDB-74a41ba99c5a226cbde0bc0393f310db",
+   "material_name": "dmen-Mg2(dopdc)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    323,
+    333,
+    348,
+    363
+   ],
+   "points": {
+    "298": 30,
+    "313": 48,
+    "323": 48,
+    "333": 41,
+    "348": 36,
+    "363": 42
+   },
+   "group": 31
+  },
+  {
+   "doi": "10.1039/c5ta01776a",
+   "material": "NIST-MATDB-b39e34bfb7c84792f722059334f5997b",
+   "material_name": "SNS2-20",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 35,
+    "298": 37,
+    "323": 38
+   },
+   "group": 87
+  },
+  {
+   "doi": "10.1039/c5ta01776a",
+   "material": "NIST-MATDB-f53d2560f462316f1a8cb0d450be637b",
+   "material_name": "SNS2-10",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 40,
+    "298": 37,
+    "323": 40
+   },
+   "group": 87
+  },
+  {
+   "doi": "10.1039/c5ta02357b",
+   "material": "NIST-MATDB-75f71aa95a5f799d9f0a04c5733bfbab",
+   "material_name": "ppz-Mg2(dondc)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    333
+   ],
+   "points": {
+    "298": 36,
+    "313": 36,
+    "333": 55
+   },
+   "group": 77
+  },
+  {
+   "doi": "10.1039/c5ta02357b",
+   "material": "NIST-MATDB-77700cb0f2ac4cf7b40d9f0137479df6",
+   "material_name": "en-Mg2(dondc)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    333
+   ],
+   "points": {
+    "298": 62,
+    "313": 56,
+    "333": 56
+   },
+   "group": 77
+  },
+  {
+   "doi": "10.1039/c5ta02357b",
+   "material": "NIST-MATDB-7eba5db32fe81faa4d6c608e15eae5d4",
+   "material_name": "Mg2(dondc)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    333
+   ],
+   "points": {
+    "298": 60,
+    "313": 64,
+    "333": 62
+   },
+   "group": 77
+  },
+  {
+   "doi": "10.1039/c5ta02357b",
+   "material": "NIST-MATDB-de7870106828b8e82a2e590a78b33cbc",
+   "material_name": "mmen-Mg2(dondc)",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    313,
+    333
+   ],
+   "points": {
+    "298": 41,
+    "313": 37,
+    "333": 57
+   },
+   "group": 77
+  },
+  {
+   "doi": "10.1039/c7cp02993d",
+   "material": "NIST-MATDB-3b0ab976116044bd11735a36748b3eb6",
+   "material_name": "C214H180O24N2",
+   "gas": "Carbon Dioxide",
+   "unit": "molecules/unitcell",
+   "per_mass": false,
+   "temperatures": [
+    263,
+    273,
+    283,
+    293,
+    303,
+    313,
+    323,
+    333,
+    343,
+    353
+   ],
+   "points": {
+    "263": 21,
+    "273": 21,
+    "283": 21,
+    "293": 21,
+    "303": 21,
+    "313": 21,
+    "323": 21,
+    "333": 21,
+    "343": 21,
+    "353": 21
+   },
+   "group": 10
+  },
+  {
+   "doi": "10.1039/c7cp02993d",
+   "material": "NIST-MATDB-3b0ab976116044bd11735a36748b3eb6",
+   "material_name": "C214H180O24N2",
+   "gas": "Methane",
+   "unit": "molecules/unitcell",
+   "per_mass": false,
+   "temperatures": [
+    263,
+    273,
+    283,
+    293,
+    303,
+    313,
+    323,
+    333,
+    343,
+    353,
+    363
+   ],
+   "points": {
+    "263": 21,
+    "273": 21,
+    "283": 21,
+    "293": 21,
+    "303": 21,
+    "313": 21,
+    "323": 21,
+    "333": 21,
+    "343": 21,
+    "353": 21,
+    "363": 21
+   },
+   "group": 10
+  },
+  {
+   "doi": "10.1039/c7cp02993d",
+   "material": "NIST-MATDB-3b0ab976116044bd11735a36748b3eb6",
+   "material_name": "C214H180O24N2",
+   "gas": "Water",
+   "unit": "molecules/unitcell",
+   "per_mass": false,
+   "temperatures": [
+    263,
+    273,
+    283,
+    293,
+    303,
+    313,
+    323,
+    333,
+    343,
+    353,
+    363
+   ],
+   "points": {
+    "263": 20,
+    "273": 20,
+    "283": 20,
+    "293": 20,
+    "303": 20,
+    "313": 21,
+    "323": 20,
+    "333": 21,
+    "343": 21,
+    "353": 21,
+    "363": 21
+   },
+   "group": 10
+  },
+  {
+   "doi": "10.1039/c8ce01397g",
+   "material": "NIST-MATDB-2739d7875f61356249be003eede39e59",
+   "material_name": "TpBD",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 35,
+    "298": 35,
+    "323": 35
+   },
+   "group": 52
+  },
+  {
+   "doi": "10.1039/c8ce01397g",
+   "material": "NIST-MATDB-43374620f5335bb0cb4e5c5b8f0b12b0",
+   "material_name": "CAA-COF-2",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 35,
+    "298": 35,
+    "323": 35
+   },
+   "group": 52
+  },
+  {
+   "doi": "10.1039/c8ce01397g",
+   "material": "NIST-MATDB-43374620f5335bb0cb4e5c5b8f0b12b0",
+   "material_name": "CAA-COF-2",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    313
+   ],
+   "points": {
+    "273": 42,
+    "298": 42,
+    "313": 42
+   },
+   "group": 52
+  },
+  {
+   "doi": "10.1039/c8ce01397g",
+   "material": "NIST-MATDB-9eca9de4913e6da0291b076626d9bb91",
+   "material_name": "CAA-COF-1",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 36,
+    "298": 35,
+    "323": 35
+   },
+   "group": 52
+  },
+  {
+   "doi": "10.1039/c8ce01397g",
+   "material": "NIST-MATDB-9eca9de4913e6da0291b076626d9bb91",
+   "material_name": "CAA-COF-1",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    313
+   ],
+   "points": {
+    "273": 42,
+    "298": 42,
+    "313": 42
+   },
+   "group": 52
+  },
+  {
+   "doi": "10.1039/c8ce01397g",
+   "material": "NIST-MATDB-aa1b3116a47fa98e1fa9c160167a7f2b",
+   "material_name": "TpPA-1",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    323
+   ],
+   "points": {
+    "273": 34,
+    "298": 35,
+    "323": 35
+   },
+   "group": 52
+  },
+  {
+   "doi": "10.1039/c8ce01397g",
+   "material": "NIST-MATDB-aa1b3116a47fa98e1fa9c160167a7f2b",
+   "material_name": "TpPA-1",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    273,
+    298,
+    313
+   ],
+   "points": {
+    "273": 42,
+    "298": 42,
+    "313": 42
+   },
+   "group": 52
+  },
+  {
+   "doi": "10.1080/01457631003603949",
+   "material": "NIST-MATDB-06a6c834832845e6617053b376fcd706",
+   "material_name": "Maxsorb III",
+   "gas": "R-134A",
+   "unit": "g/g",
+   "per_mass": true,
+   "temperatures": [
+    293,
+    298,
+    318,
+    338
+   ],
+   "points": {
+    "293": 11,
+    "298": 11,
+    "318": 11,
+    "338": 11
+   },
+   "group": 62
+  },
+  {
+   "doi": "10.1080/01496390701512034",
+   "material": "NIST-MATDB-5d0728ebc1e0053aa120288307a704c8",
+   "material_name": "Silicalite MFI",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    343,
+    373
+   ],
+   "points": {
+    "313": 11,
+    "343": 10,
+    "373": 11
+   },
+   "group": 18
+  },
+  {
+   "doi": "10.1080/01496390701512034",
+   "material": "NIST-MATDB-5d0728ebc1e0053aa120288307a704c8",
+   "material_name": "Silicalite MFI",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    313,
+    343,
+    373
+   ],
+   "points": {
+    "313": 11,
+    "343": 11,
+    "373": 11
+   },
+   "group": 18
+  },
+  {
+   "doi": "10.1080/01496395.2013.812118",
+   "material": "NIST-MATDB-71e258921af11fdef45c4fe8b66b466f",
+   "material_name": "SAPO-34 zeolite",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    278,
+    288,
+    298
+   ],
+   "points": {
+    "278": 8,
+    "288": 8,
+    "298": 8
+   },
+   "group": 30
+  },
+  {
+   "doi": "10.1080/01496395.2013.812118",
+   "material": "NIST-MATDB-71e258921af11fdef45c4fe8b66b466f",
+   "material_name": "SAPO-34 zeolite",
+   "gas": "Methane",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    278,
+    288,
+    298
+   ],
+   "points": {
+    "278": 8,
+    "288": 8,
+    "298": 8
+   },
+   "group": 30
+  },
+  {
+   "doi": "10.3390/en10060827",
+   "material": "NIST-MATDB-1950b2c6351a608a3186dd65fc2efa1f",
+   "material_name": "Norit R2030",
+   "gas": "Water",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 32,
+    "323": 38,
+    "343": 38
+   },
+   "group": 75
+  },
+  {
+   "doi": "10.3390/en10060827",
+   "material": "NIST-MATDB-711a5d86d8c3d6b2444cbc4cc6215ce0",
+   "material_name": "IH2",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 32,
+    "323": 28,
+    "343": 26
+   },
+   "group": 75
+  },
+  {
+   "doi": "10.3390/en10060827",
+   "material": "NIST-MATDB-711a5d86d8c3d6b2444cbc4cc6215ce0",
+   "material_name": "IH2",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 25,
+    "323": 24,
+    "343": 26
+   },
+   "group": 75
+  },
+  {
+   "doi": "10.3390/en10060827",
+   "material": "NIST-MATDB-711a5d86d8c3d6b2444cbc4cc6215ce0",
+   "material_name": "IH2",
+   "gas": "Oxygen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 26,
+    "323": 26,
+    "343": 26
+   },
+   "group": 75
+  },
+  {
+   "doi": "10.3390/en10060827",
+   "material": "NIST-MATDB-711a5d86d8c3d6b2444cbc4cc6215ce0",
+   "material_name": "IH2",
+   "gas": "Water",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 29,
+    "323": 35,
+    "343": 40
+   },
+   "group": 75
+  },
+  {
+   "doi": "10.3390/en10060827",
+   "material": "NIST-MATDB-dd54d7cacde7ac48a6f3c53b525617d7",
+   "material_name": "IH3",
+   "gas": "Carbon Dioxide",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 35,
+    "323": 29,
+    "343": 27
+   },
+   "group": 75
+  },
+  {
+   "doi": "10.3390/en10060827",
+   "material": "NIST-MATDB-dd54d7cacde7ac48a6f3c53b525617d7",
+   "material_name": "IH3",
+   "gas": "Nitrogen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 26,
+    "323": 26,
+    "343": 26
+   },
+   "group": 75
+  },
+  {
+   "doi": "10.3390/en10060827",
+   "material": "NIST-MATDB-dd54d7cacde7ac48a6f3c53b525617d7",
+   "material_name": "IH3",
+   "gas": "Oxygen",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 26,
+    "323": 26,
+    "343": 26
+   },
+   "group": 75
+  },
+  {
+   "doi": "10.3390/en10060827",
+   "material": "NIST-MATDB-dd54d7cacde7ac48a6f3c53b525617d7",
+   "material_name": "IH3",
+   "gas": "Water",
+   "unit": "mmol/g",
+   "per_mass": true,
+   "temperatures": [
+    303,
+    323,
+    343
+   ],
+   "points": {
+    "303": 26,
+    "323": 35,
+    "343": 38
+   },
+   "group": 75
+  },
+  {
+   "doi": "10.3390/ma10101159",
+   "material": "NIST-MATDB-ae6259bb1e493730cebe104ab746bb64",
+   "material_name": "Clinoptilolite",
+   "gas": "Ethane",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    373,
+    473,
+    573,
+    673
+   ],
+   "points": {
+    "298": 25,
+    "373": 14,
+    "473": 14,
+    "573": 14,
+    "673": 14
+   },
+   "group": 54
+  },
+  {
+   "doi": "10.3390/ma10101159",
+   "material": "NIST-MATDB-ae6259bb1e493730cebe104ab746bb64",
+   "material_name": "Clinoptilolite",
+   "gas": "Ethene",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    373,
+    473,
+    573,
+    673
+   ],
+   "points": {
+    "298": 28,
+    "373": 22,
+    "473": 20,
+    "573": 20,
+    "673": 21
+   },
+   "group": 54
+  },
+  {
+   "doi": "10.3390/ma10101159",
+   "material": "NIST-MATDB-ae6259bb1e493730cebe104ab746bb64",
+   "material_name": "Clinoptilolite",
+   "gas": "Methane",
+   "unit": "cm3(STP)/g",
+   "per_mass": true,
+   "temperatures": [
+    298,
+    373,
+    473,
+    573,
+    673
+   ],
+   "points": {
+    "298": 20,
+    "373": 13,
+    "473": 14,
+    "573": 13,
+    "673": 14
+   },
+   "group": 54
+  }
+ ]
+}

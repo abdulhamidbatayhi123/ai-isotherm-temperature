@@ -1,5 +1,5 @@
 """Apply docs/SCREENING_RULES.md to fetched ISODB files: python -I scripts/screen.py RAW_DIR OUT.json [N_EXPECTED]"""
-import collections, glob, json, os, sys
+import collections, glob, json, os, re, sys
 raw, out = sys.argv[1:3]
 MASS = {"mmol/g", "mol/kg", "mmol/kg", "mg/g", "g/g", "wt%", "cm3(STP)/g", "ml/g"}
 sets, units, name = collections.defaultdict(dict), collections.defaultdict(set), {}
@@ -24,6 +24,7 @@ for k, S in sorted(sets.items()):
     flow["0 fetched sets"] += 1
     if not ok(S): flow["x incomplete (not all files fetched)"] += 1; continue
     if k in liquid: flow["x rule 1b not marked as gas phase"] += 1; continue
+    if re.match(r"R-[45]\d\d", name[k][1] or ""): flow["x rule 6 refrigerant blend"] += 1; continue
     if len(units[k]) > 1: flow["x rule 2 mixed units"] += 1; continue
     S = {t: p for t, p in S.items() if len(p) >= 8}
     if not ok(S): flow["x rules 3-4 too few points or temperatures"] += 1; continue
@@ -34,7 +35,15 @@ for k, S in sorted(sets.items()):
                      temperatures=sorted(S), points={t: len(S[t]) for t in sorted(S)}))
 g = collections.defaultdict(set)
 for s in kept: g[s["gas"]].add(s["material"])
-res = dict(files=len(files), flow=dict(flow), materials=len({s["material"] for s in kept}), papers=len({s["doi"] for s in kept}),
+par = {}
+def root(x):
+    par.setdefault(x, x)
+    while par[x] != x: x = par[x]
+    return x
+for s in kept: par[root(("d", s["doi"]))] = root(("m", s["material"]))
+ids = {r: i for i, r in enumerate(sorted({root(("m", s["material"])) for s in kept}))}
+for s in kept: s["group"] = ids[root(("m", s["material"]))]
+res = dict(groups=len(ids), files=len(files), flow=dict(flow), materials=len({s["material"] for s in kept}), papers=len({s["doi"] for s in kept}),
            materials_4T=len({s["material"] for s in kept if len(s["temperatures"]) >= 4}),
            materials_by_gas=dict(sorted(((a, len(v)) for a, v in g.items()), key=lambda x: -x[1])), sets=kept)
 json.dump(res, open(out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)

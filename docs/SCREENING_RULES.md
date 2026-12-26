@@ -1,4 +1,4 @@
-# Data screening rules, version 2 (2026-12-26)
+# Data screening rules, version 3 (2026-12-26)
 
 Written after looking at the raw data only (units, number of points, order of the curves in 227 partly fetched sets).
 No model has been fitted. A set = one paper (DOI), one material (ISODB hashkey), one gas. Applied in this order:
@@ -18,5 +18,9 @@ NOT a reason for exclusion: uptake that rises with temperature. Removing such se
 sign of the heat, which is one of the questions. They are flagged, checked against the source paper for label or digitising
 errors, and reported with and without.
 
-Unit of analysis: the material (hashkey), not the set. Several sets of one material are averaged, and synonyms are merged by hand
-before the freeze. Stop rule: fewer than 60 materials after screening and the study does not go ahead in this form.
+6. (added in version 3) Refrigerant blends (R-4xx, R-5xx) are removed: they are mixtures.
+
+Unit of analysis (changed in version 3): the independent group, not the material. Materials that share a paper, and papers that
+share a material, are linked into one group, whose sets are averaged. Reason: one paper gives 19 Cu-BTC variants, most of them the
+same sample after reuse cycles; counted singly they would overstate the evidence. Full download, 2026-12-26: 1456 of 1457
+isotherms fetched, 309 sets, 170 materials, 116 papers, 94 groups. The per-material analysis is reported as secondary. Stop rule: fewer than 60 groups after screening and the study does not go ahead in this form.
