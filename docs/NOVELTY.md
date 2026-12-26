@@ -31,3 +31,9 @@ by its README: neural models, constraints that hold exactly, shape constraints, 
 (4 locked pairs + 17), a pre-registered margin. Our question must be narrowed to that, and this work cited prominently.
 Also unread (site refused): S1385894723052841 (Gaussian process, H2 in MOFs, "extended temperatures"), IsothermODE
 (10.1038/s41524-025-01819-8, extrapolation in pressure per the search summary).
+
+## Added 2026-12-27
+S1385894723052841 (Cao, Wu, Tang, Cai 2023): Gaussian processes on H2 isotherms COMPUTED by classical DFT; search summary only, no
+comparison of physical rules seen. Yu et al. 2021: ML on computed Henry constants, abstract only. energyfuels.6c02221: review of
+isotherm models for CO2 capture, abstract only. IsothermODE: still unread (503). Works citing acs.langmuir.5c01081 (2) and
+acs.jpcb.2c04583 (21): titles read, none asks our question.

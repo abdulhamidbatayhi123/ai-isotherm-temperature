@@ -1,0 +1,17 @@
+{
+ "rule": "Read by title (and abstract where Crossref has one), before any fit. Kept: papers reporting synthesis or measurement. ISODB gives no category for them, so the results without them are reported too.",
+ "excluded": {
+  "10.1021/jp410152p": "simulation and experiment, cannot tell which",
+  "10.1016/j.ces.2011.09.009": "simulation and experiment, cannot tell which",
+  "10.1071/en06034": "simulation",
+  "10.1016/j.carbon.2013.07.061": "molecular model paper",
+  "10.1021/la010232r": "calculated isotherms",
+  "10.1016/j.seppur.2014.08.021": "theory paper, secondary data",
+  "10.1021/jp101531m": "simulation",
+  "10.1002/chem.201100958": "abstract names simulation",
+  "10.1021/jp102212w": "simulation (MD)",
+  "10.1021/la020319s": "simulation",
+  "10.1039/c4ee00143e": "review",
+  "10.8888/0009-2509(83)80087-6": "DOI has no record"
+ }
+}

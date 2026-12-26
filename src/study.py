@@ -65,3 +65,10 @@ def run_task(iso, T_out, cells=CELLS, width=8, lam=1.0, l2=1e-4, seeds=5, iters=
 
 def tasks(iso):
     return (("high", max(iso)), ("low", min(iso)))
+
+
+def step(iso, task):
+    """Distance from the held-out to the nearest training temperature over the training range, in 1/T. FAR means >= 1."""
+    T = sorted(iso)
+    tr, out = (T[:-1], T[-1]) if task == "high" else (T[1:], T[0])
+    return min(abs(1 / out - 1 / x) for x in tr) / (1 / min(tr) - 1 / max(tr))

@@ -1,0 +1,27 @@
+cut 0.5 confirmatory groups with a far task 66 near 38
+cut 0.75 confirmatory groups with a far task 51 near 46
+cut 1.0 confirmatory groups with a far task 51 near 79
+off-hard vs off-off cut 0.5 far : dev groups 25, mean R 0.74, median R 0.96, SD 0.22; P(mean resolved at 5 %, n=66) 1.00, at 1.67 % 1.00
+off-hard vs off-off cut 0.5 near: dev groups 12, mean R 1.12, median R 1.11, SD 0.20; P(mean resolved at 5 %, n=38) 0.34, at 1.67 % 0.20
+off-hard vs off-off cut 0.75 far : dev groups 22, mean R 0.65, median R 0.92, SD 0.29; P(mean resolved at 5 %, n=51) 1.00, at 1.67 % 1.00
+off-hard vs off-off cut 0.75 near: dev groups 18, mean R 1.04, median R 1.00, SD 0.14; P(mean resolved at 5 %, n=46) 0.12, at 1.67 % 0.06
+off-hard vs off-off cut 1.0 far : dev groups 21, mean R 0.64, median R 0.93, SD 0.34; P(mean resolved at 5 %, n=51) 1.00, at 1.67 % 1.00
+off-hard vs off-off cut 1.0 near: dev groups 30, mean R 0.98, median R 0.99, SD 0.13; P(mean resolved at 5 %, n=79) 0.08, at 1.67 % 0.04
+off-pen vs off-off cut 0.5 far : dev groups 25, mean R 0.76, median R 0.99, SD 0.28; P(mean resolved at 5 %, n=66) 1.00, at 1.67 % 0.98
+off-pen vs off-off cut 0.5 near: dev groups 12, mean R 0.94, median R 0.94, SD 0.06; P(mean resolved at 5 %, n=38) 0.82, at 1.67 % 0.68
+off-pen vs off-off cut 0.75 far : dev groups 22, mean R 0.67, median R 0.99, SD 0.33; P(mean resolved at 5 %, n=51) 1.00, at 1.67 % 0.99
+off-pen vs off-off cut 0.75 near: dev groups 18, mean R 0.97, median R 0.99, SD 0.04; P(mean resolved at 5 %, n=46) 0.44, at 1.67 % 0.27
+off-pen vs off-off cut 1.0 far : dev groups 21, mean R 0.61, median R 0.97, SD 0.47; P(mean resolved at 5 %, n=51) 0.99, at 1.67 % 0.94
+off-pen vs off-off cut 1.0 near: dev groups 30, mean R 0.96, median R 1.00, SD 0.07; P(mean resolved at 5 %, n=79) 0.58, at 1.67 % 0.34
+hard-off vs off-off cut 0.5 far : dev groups 25, mean R 0.92, median R 0.99, SD 0.18; P(mean resolved at 5 %, n=66) 0.40, at 1.67 % 0.19
+hard-off vs off-off cut 0.5 near: dev groups 12, mean R 0.99, median R 1.04, SD 0.13; P(mean resolved at 5 %, n=38) 0.06, at 1.67 % 0.02
+hard-off vs off-off cut 0.75 far : dev groups 22, mean R 0.80, median R 0.97, SD 0.32; P(mean resolved at 5 %, n=51) 0.66, at 1.67 % 0.33
+hard-off vs off-off cut 0.75 near: dev groups 18, mean R 1.08, median R 1.05, SD 0.14; P(mean resolved at 5 %, n=46) 0.40, at 1.67 % 0.23
+hard-off vs off-off cut 1.0 far : dev groups 21, mean R 0.85, median R 0.99, SD 0.34; P(mean resolved at 5 %, n=51) 0.25, at 1.67 % 0.08
+hard-off vs off-off cut 1.0 near: dev groups 30, mean R 1.02, median R 1.00, SD 0.13; P(mean resolved at 5 %, n=79) 0.08, at 1.67 % 0.03
+pen-pen vs hard-hard cut 0.5 far : dev groups 25, mean R 1.02, median R 1.00, SD 0.21; P(mean resolved at 5 %, n=66) 0.06, at 1.67 % 0.02
+pen-pen vs hard-hard cut 0.5 near: dev groups 12, mean R 0.75, median R 0.83, SD 0.17; P(mean resolved at 5 %, n=38) 1.00, at 1.67 % 1.00
+pen-pen vs hard-hard cut 0.75 far : dev groups 22, mean R 1.06, median R 1.01, SD 0.25; P(mean resolved at 5 %, n=51) 0.10, at 1.67 % 0.04
+pen-pen vs hard-hard cut 0.75 near: dev groups 18, mean R 0.87, median R 0.93, SD 0.15; P(mean resolved at 5 %, n=46) 0.81, at 1.67 % 0.66
+pen-pen vs hard-hard cut 1.0 far : dev groups 21, mean R 0.95, median R 0.99, SD 0.31; P(mean resolved at 5 %, n=51) 0.08, at 1.67 % 0.02
+pen-pen vs hard-hard cut 1.0 near: dev groups 30, mean R 0.93, median R 1.00, SD 0.13; P(mean resolved at 5 %, n=79) 0.53, at 1.67 % 0.35

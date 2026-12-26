@@ -1,0 +1,27 @@
+{
+ "settings": {
+  "width": 4,
+  "lam": 1.0,
+  "l2": 0.0001,
+  "classical_l2": 1e-06
+ },
+ "raw_data_sha256": "e991a5e937be3ce01a3001cf0f0a65ee7adf7c4d27e0544c87716eb4bebaf604",
+ "files": {
+  "PREREG.md": "24c29790f09356b0cd6c3eda0e0c8b393dbc90f159921ec97e0b39889d88b49d",
+  "docs/NOVELTY.md": "ea91fabe843d216941a669f31621ff4802558819063369aacf015b842644cf58",
+  "docs/SCREENING_RULES.md": "ea1fec3462a8fe483c75234b15e9935d5f317b38e88a71dda2d591296c307fe2",
+  "results/dev_selection.json": "16a34101914e6c0d75e41b6001057b621717dea067b6cbab4239460f6e96891a",
+  "results/dev_summary.txt": "7775e9990c02a2e58e4cdc2250d5767d20cccdf50423bd194f80107e9de9e841",
+  "results/extra_excluded.json": "dce2d120e32eab69937f37a5c058dce3f6bd795daf5c3b60093baf10dfd4c152",
+  "results/power.txt": "06a83f7955a068effc07e5e353ff5689498817f7293895a7b6db2d633dd458b4",
+  "results/screen_all.json": "a1141a701920094be57e57f3f7bea5553ecbbdd4951c9bac37b23fa1e4f1774d",
+  "scripts/analyse.py": "4c9d5b97790eac721d956860292746e33a83e81a3f3eedc3f85fd092f6e67d39",
+  "scripts/merge_raw.py": "3ef2568708a3b275d1d5684ecac282fa0dfd954361bb84620083535fc5ada61d",
+  "scripts/run_confirmatory.py": "5c5a283d2e443d65df7fc51ed5a18555dbb67b07d0ec6025188438eda8030b91",
+  "scripts/screen.py": "fce236d7487e144c79925de58dca986e04508f236707bbe25f65f5ae6ab265de",
+  "scripts/second_scorer.py": "8f7e1fb9040fca18bf908b50fd1727f72da65c571068096d2abad0c039f93910",
+  "src/net.py": "6ae4f95e12c9164766b329e574e57199cd0c36b3880e05877658b896a0c4098d",
+  "src/study.py": "e9766f2535b0a24c4f44bd6663be6875005c84740cb63074145293663dd26307",
+  "src/verdict.py": "1023a59a790e98a509af2a20ea0b091111545055be3e21cd162431ead7367150"
+ }
+}
