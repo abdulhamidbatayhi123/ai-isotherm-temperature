@@ -3,10 +3,13 @@ import collections, glob, json, os, sys
 raw, out = sys.argv[1:3]
 MASS = {"mmol/g", "mol/kg", "mmol/kg", "mg/g", "g/g", "wt%", "cm3(STP)/g", "ml/g"}
 sets, units, name = collections.defaultdict(dict), collections.defaultdict(set), {}
+liquid = set()
 files = glob.glob(os.path.join(raw, "*.json"))
 for f in files:
     d = json.load(open(f, encoding="utf-8"))
     k = (d["DOI"].lower(), d["adsorbent"]["hashkey"], d["adsorbates"][0]["InChIKey"])
+    if d.get("compositionType") == "concentration":
+        liquid.add(k)
     name[k] = (d["adsorbent"].get("name"), d["adsorbates"][0].get("name"))
     units[k].add((d["adsorptionUnits"], d["pressureUnits"]))
     pts = {(p["pressure"], p["species_data"][0]["adsorption"]) for p in d["isotherm_data"]
@@ -20,6 +23,7 @@ for k, S in sorted(sets.items()):
     ok = lambda s: len(s) >= 3 and max(s) - min(s) >= 20
     flow["0 fetched sets"] += 1
     if not ok(S): flow["x incomplete (not all files fetched)"] += 1; continue
+    if k in liquid: flow["x rule 1b not marked as gas phase"] += 1; continue
     if len(units[k]) > 1: flow["x rule 2 mixed units"] += 1; continue
     S = {t: p for t, p in S.items() if len(p) >= 8}
     if not ok(S): flow["x rules 3-4 too few points or temperatures"] += 1; continue
