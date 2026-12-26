@@ -19,3 +19,15 @@ Read directly or through a page reader (quotes checked there, not re-read by a s
 
 Not yet read, must be before the freeze: Yu et al. 2021 (temperature-dependent Henry constants in MOFs); 10.1021/acs.energyfuels.6c02221 (CO2 isotherm review).
 Citation tracking of these still to do.
+
+## Added 2026-12-26 late: a direct competitor
+Kokonda, Mukherjee, Colon: AIB-21 (doi:10.5281/zenodo.21894623, 2026-08-11; github SatyaK-0/AIB21-AdsorptionBenchmark), code for
+"Interpolation Is Not Understanding: A Benchmark Revealing the Thermodynamic Limits of Symbolic Regression for Adsorption
+Extrapolation Compared to Classical Models" (Kokonda et al., 2026; README: "manuscript revision"). The paper itself was not found
+in one web search, Crossref, arXiv or OpenAlex. ISODB data, 21 gas/material pairs, held-out temperature range, unconstrained
+symbolic regression vs thermodynamics-informed symbolic regression vs best of five classical forms.
+Consequence: "constrained vs free vs classical models for temperature extrapolation on ISODB" is NOT new. What it does not cover,
+by its README: neural models, constraints that hold exactly, shape constraints, the sign of the heat, many independent materials
+(4 locked pairs + 17), a pre-registered margin. Our question must be narrowed to that, and this work cited prominently.
+Also unread (site refused): S1385894723052841 (Gaussian process, H2 in MOFs, "extended temperatures"), IsothermODE
+(10.1038/s41524-025-01819-8, extrapolation in pressure per the search summary).
