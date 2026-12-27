@@ -81,7 +81,6 @@ for a, c, l, k in ((ax[0], "off", "Network without rules", FREE), (ax[1], "both"
     r = [(f"{n}, {w}" if c == "off" else "", K[f"{c} / {q} | {w}"] if q != "classical" else P_(f"{c} / classical", w), k, m) for q, n in [("classical", "two-site Sips, planned fit")] + fm for w, m in W2]
     forest(a, r, (.55, 1.45)); a.set_title(l, fontsize=8.5, fontweight="bold"); a.set_xlabel("Error ratio $R$, network / formula")
 save(f, "fig_formulas")
-f, ax = plt.subplots(figsize=(4.6, 2.2)); forest(ax, [(f"{l}, {w}", B[f"{c} / clausius | {w}"], col, m) for c, l, col in (("off-off", "network, no rule", FREE), ("off-hard", "network, temperature rule", HARD), ("classical", "two-site Sips formula", CLA)) for w, m in W2], (.75, 1.5)); save(f, "fig_textbook")
 # settings (added): only complete runs are drawn
 sn = [("base", "main settings"), ("k2", "2 units"), ("k8", "8 units"), ("l2_1e5", "$\\mu=10^{-5}$"), ("l2_1e3", "$\\mu=10^{-3}$"), ("l2_1e2", "$\\mu=10^{-2}$"), ("it50", "50 iterations"), ("it200", "200 iterations"), ("it400", "400 iterations"), ("no_offset", "no offset $c$"), ("random_sign", "random signs at the start")]
 f, ax = plt.subplots(1, 2, figsize=(7.2, 3.4), gridspec_kw=dict(wspace=.62)); sn = [x for x in sn if f"{x[0]} T / off | far" in K]

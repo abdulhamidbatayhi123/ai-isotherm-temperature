@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: >-
+  Code, frozen protocol and results for: Do physical rules help a neural network predict adsorption isotherms at unmeasured temperatures?
+message: If you use this software or its results, please cite it.
+type: software
+authors:
+  - given-names: Abdulhamid
+    family-names: Batayhi
+    orcid: "https://orcid.org/0009-0007-0374-6755"
+    affiliation: Yildiz Technical University, Department of Mechatronics Engineering, Istanbul, Türkiye
+version: v1.0.0
+doi: 10.5281/zenodo.25673531
+repository-code: "https://github.com/abdulhamidbatayhi123/ai-isotherm-temperature"
+license: MIT

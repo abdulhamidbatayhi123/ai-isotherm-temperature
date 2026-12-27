@@ -262,6 +262,8 @@ The two-site Sips formula was also fitted in these two ways. In near tasks no di
 
 Against the formulas with one site, the network with both rules had a smaller error in near tasks. In far tasks only the one-site Langmuir formula was clearly worse. The network without rules was not shown to be better than any formula, however it was fitted.
 
+The Clausius--Clapeyron method leads to the same picture. On the points it can predict, the free network had a larger error in near tasks, $R=1.14\;[1.03, 1.27]$, while the far comparison was not resolved, $R=1.17\;[1.00, 1.40]$. The guaranteed network differed from the method by less than 25\,\%, with $R=0.94\;[0.85, 1.09]$ in far and $0.97\;[0.89, 1.06]$ in near tasks. The rule brings the network back to the level of a method that has the same physics built in. The network also predicts the points where the measured isotherms share no uptake, but so does a formula.
+
 \begin{figure}[t]\centering\includegraphics[width=\linewidth]{figures/fig_formulas.pdf}
 \caption{Error of the network relative to classical formulas, without rules (left) and with both rules guaranteed (right). The formulas were fitted as planned, without regularisation ($\mu=0$) or with that of the network ($\mu=10^{-4}$). Marks and band as in Fig.~\ref{fig:main}; circles are far, squares near tasks. Only the first comparison was planned.}\label{fig:formulas}\end{figure}
 
@@ -276,7 +278,7 @@ The second is the swing capacity, the difference in uptake between the nearest m
 The third is the error at low uptake, below 10\,\% of the largest training uptake. It matters for dilute gases and is hidden in $E$. It could be tested in 220 tasks with at least three such points, of which 180 are near tasks. Here even the network with both rules was worse than the two-site Sips formula in near tasks, $R=1.32\;[1.17, 1.50]$. The offset $c$ explains most of this. Without it the ratio to the formula was $1.07\;[0.95, 1.21]$, and the error of the network itself fell by 19\,\%. A network for isotherms should therefore be built without an offset.
 
 \begin{figure}[t]\centering\includegraphics[width=\linewidth]{figures/fig_process.pdf}
-\caption{Quantities for a process model at the hidden temperature, averaged over groups. (a) Isosteric heat that differs from the reference by more than 10\,kJ/mol. (b) Swing capacity with the wrong sign. (c) Swing capacity within 20\,\% of the measured value (here more is better). Added after the main results.}\label{fig:process}\end{figure}
+\caption{Quantities for a process model at the hidden temperature, averaged over groups. (a) Isosteric heat that differs from the reference by more than 10\,kJ/mol. (b) Swing capacity with the wrong sign. (c) Swing capacity within 20\,\% of the measured value (here more is better). Panel (a) uses the tasks with a reference heat between 5 and 200\,kJ/mol, panels (b) and (c) those with a measured swing above 2\,\% of the largest training uptake. Added after the main results.}\label{fig:process}\end{figure}
 
 \subsection{Stability and errors in the database}\label{sec:records}
 
@@ -321,7 +323,7 @@ The author declares no known competing financial interests or personal relations
 This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
 
 \section*{Data availability}
-The code, the frozen protocol with its file hashes, the list of data sets and all result files are available at TODO-REPOSITORY-DOI. The isotherms belong to the database of the National Institute of Standards and Technology and are not copied; a script downloads them from there.
+The code, the frozen protocol with its file hashes, the list of data sets and all result files are available at \url{https://doi.org/10.5281/zenodo.25673531} and \url{https://github.com/abdulhamidbatayhi123/ai-isotherm-temperature}. The isotherms belong to the database of the National Institute of Standards and Technology and are not copied; a script downloads them from there.
 
 \section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
 During the preparation of this work the author used a generative AI assistant (Claude, Anthropic) as a tool to assist with drafting and language editing, with writing and checking code, and with checking bibliographic records. The author designed the study, made every scientific decision, reviewed and edited all content, and takes full responsibility for the content of the published article.

@@ -17,5 +17,10 @@ The isotherms belong to the NIST/ARPA-E Database of Novel and Emerging Adsorbent
 copied here. `scripts/fetch_isodb_candidates.py` and `fetch_list.py` download them; `merge_raw.py` and `screen.py` rebuild the data sets.
 
 ## Run
-Python with numpy, scipy, torch and matplotlib. `python -m pytest tests`, then the scripts above from the repository root, then
+Python 3 with the packages in `requirements.txt`. `python -m pytest tests`, then the scripts above from the repository root, then
 `paper/summary.py`, `paper/split.py`, `paper/figs.py`, `paper/diagrams.py`, `paper/build.py` (LaTeX by Tectonic).
+
+Without the raw isotherms these still run from the stored results: the tests, `scripts/analyse.py`, `scripts/second_scorer.py`,
+`scripts/added.py`, `paper/split.py`, `paper/summary.py` and `paper/build.py`. The fits and `paper/figs.py` need the raw data.
+
+Licence: MIT for the code and result files. Cite as in `CITATION.cff` (doi:10.5281/zenodo.25673531).
