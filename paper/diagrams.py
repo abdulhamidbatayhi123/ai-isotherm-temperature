@@ -4,7 +4,7 @@ os.chdir(pathlib.Path(__file__).resolve().parents[1])
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt, numpy as np
 from matplotlib.patches import FancyBboxPatch
-plt.rcParams.update({"font.family": "Arial", "font.size": 8, "pdf.fonttype": 42, "axes.linewidth": .7, "savefig.dpi": 200})
+plt.rcParams.update({"font.family": "Arial", "font.size": 8, "pdf.fonttype": 42, "axes.linewidth": .7, "savefig.dpi": 400})
 FREE, PEN, HARD, GREY = "#D55E00", "#E69F00", "#0072B2", "#8A8A8A"; S = json.load(open("paper/summary.json"))
 def save(f, n, **k):
     f.canvas.draw(); f.savefig(f"paper/figures/{n}.pdf", bbox_inches="tight"); f.savefig(f"paper/figures/{n}.png", bbox_inches="tight", **k); plt.close(f)
