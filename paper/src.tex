@@ -34,7 +34,7 @@ Whether a guarantee is better than a penalty is an open question in chemical eng
 Three things are missing. For a temperature that was not measured, the effect of single rules has not been separated on measured data of many materials. It is not known whether the rule must be guaranteed. A gain is often reported against a network without rules, which says little if a textbook formula does better than both. This work addresses all three. Nine networks that differ only in how they treat two rules are compared on <<S['sets']>> sets of measured isotherms. The question, the settings, the statistics and the words for each outcome were fixed before a model was fitted to the test data, following the idea of pre-registration \citep{nosek}. The contributions are a controlled comparison that separates the two rules, an estimate of the gain with its uncertainty over independent groups of materials, a comparison with six textbook methods, and a check of what the gain means for the heat of adsorption and for a temperature swing. Fig.~\ref{fig:question} shows the task, the rules and the nine networks.
 
 \begin{figure}[t]\centering\includegraphics[width=\linewidth]{figures/fig_question.pdf}
-\caption{The question. (a) Isotherms are measured at some temperatures and needed at another. (b) Two rules that a prediction may break. (c) Nine networks: each rule is left out, penalised or guaranteed. Curves are illustrative.}\label{fig:question}\end{figure}
+\caption{The question. (a) Isotherms are measured at some temperatures and needed at another. (b) Two rules that a prediction may break. (c) Nine networks: each rule is left out, penalised or guaranteed. Curves are illustrative. Drawn with Matplotlib; the drawing code was written with the assistance of Claude Opus 5.6 (Anthropic).}\label{fig:question}\end{figure}
 
 \section{Data}
 
@@ -71,7 +71,7 @@ Data sets are not independent of each other. One paper may report many variants 
 Choices such as the width of the network have to be made on some data. A separate practice collection of 31 sets in 30 groups was used for this. It was drawn at random and shares no paper and no material with the test data. Fig.~\ref{fig:flow} shows how the two collections were used.
 
 \begin{figure}[t]\centering\includegraphics[width=\linewidth]{figures/fig_flow.pdf}
-\caption{Work flow. All choices were made on the practice data and frozen before a model was fitted to the test data.}\label{fig:flow}\end{figure}
+\caption{Work flow. All choices were made on the practice data and frozen before a model was fitted to the test data. Drawn with Matplotlib; the drawing code was written with the assistance of Claude Opus 5.6 (Anthropic).}\label{fig:flow}\end{figure}
 
 \section{Models}
 
@@ -138,6 +138,8 @@ $\sigma$ & sigmoid function\\\bottomrule
 \subsection{Fitting and settings}
 
 Each network was fitted by the Levenberg--Marquardt method \citep{marquardt}. The analytic gradients were tested against automatic differentiation. Every fit was repeated from five random starts, and the prediction is the median of the five at each point. A median of curves that obey a rule obeys it as well. Table~\ref{tab:settings} lists the settings and where they came from. One setting was used for all nine networks. It was a compromise: for the temperature penalty alone, $\lambda=100$ was marginally better on the practice data. The solver runs a fixed number of iterations and does not test for convergence. Section~\ref{sec:settings} and \ref{app:settings} show what other settings give.
+
+All fits and analyses were done in Python with NumPy, SciPy and PyTorch. Every plot was drawn with Matplotlib directly from the result files. A generative AI tool, Claude Opus 5.6 (Anthropic), was used to help write and check this code. The code is tested against automatic differentiation, against formulas with known answers and by a second scoring program, and it is available with all result files \citep{code}.
 
 \begin{table}[t]\centering\caption{Settings and their origin. Tuned values were chosen on the practice data.}\label{tab:settings}\footnotesize
 \begin{tabular}{lll}\toprule
@@ -312,19 +314,20 @@ The author declares no known competing financial interests or personal relations
 This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
 
 \section*{Data availability}
-The code, the frozen protocol with its file hashes, the list of data sets and all result files are available at \url{https://doi.org/10.5281/zenodo.25673531} and \url{https://github.com/abdulhamidbatayhi123/ai-isotherm-temperature}. The isotherms belong to the database of the National Institute of Standards and Technology and are not copied; a script downloads them from there.
+The code, the frozen protocol with its file hashes, the list of data sets and all result files are available at \url{https://doi.org/10.5281/zenodo.25673531} \citep{code} and \url{https://github.com/abdulhamidbatayhi123/ai-isotherm-temperature}. The isotherms belong to the database of the National Institute of Standards and Technology and are not copied; a script downloads them from there.
 
 \section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
-During the preparation of this work the author used a generative AI assistant (Claude, Anthropic) as a tool to assist with drafting and language editing, with writing and checking code, and with checking bibliographic records. The author designed the study, made every scientific decision, reviewed and edited all content, and takes full responsibility for the content of the published article.
+During the preparation of this work the author used Claude Opus 5.6 (Anthropic) in order to assist with the literature search, the design of the study, writing, running and checking code (including the code that draws the figures and the graphical abstract), the analysis of the results, drafting and language editing, and checking bibliographic records. After using this tool, the author reviewed and edited the content as needed and takes full responsibility for the content of the published article.
 
 \appendix
+\setcounter{figure}{0}\setcounter{table}{0}\renewcommand{\thefigure}{A.\arabic{figure}}\renewcommand{\thetable}{B.\arabic{table}}\renewcommand{\theHfigure}{A.\arabic{figure}}\renewcommand{\theHtable}{B.\arabic{table}}
 \section{Other choices and settings}\label{app:settings}
 Fig.~\ref{fig:robust} shows the main comparison for parts of the data and other ways to form the groups, Fig.~\ref{fig:settings} for other settings of the network.
 
-\begin{figure}[t]\centering\includegraphics[width=\linewidth]{figures/fig_robust.pdf}
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{figures/fig_robust.pdf}
 \caption{Error ratio of the guaranteed temperature rule to no rule under other choices, with the number of groups in brackets. Marks and band as in Fig.~\ref{fig:main}. The arrow marks an interval that leaves the axis. The splits by hidden side and by number of temperatures were added after the main results.}\label{fig:robust}\end{figure}
 
-\begin{figure}[t]\centering\includegraphics[width=\linewidth]{figures/fig_settings.pdf}
+\begin{figure}[ht]\centering\includegraphics[width=\linewidth]{figures/fig_settings.pdf}
 \caption{Error ratio of the guaranteed temperature rule to no rule when one setting is changed. Marks and band as in Fig.~\ref{fig:main}. Added after the main results.}\label{fig:settings}\end{figure}
 
 \FloatBarrier
