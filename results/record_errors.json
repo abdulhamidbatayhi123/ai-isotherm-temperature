@@ -1,0 +1,90 @@
+{
+ "sets": [
+  {
+   "key": "10.1007/s10450-019-00162-x|NIST-MATDB-31605b288bc8e7bd41b9097396702439|Carbon Dioxide",
+   "check": "copied",
+   "reason": "263 K curve is the nitrogen curve of the same solid"
+  },
+  {
+   "key": "10.1007/s10450-016-9821-x|NIST-MATDB-ed378ba79d73d835787346e39b9002d6|Methane",
+   "check": "copied",
+   "reason": "313 and 333 K curves are carbon dioxide on another solid"
+  },
+  {
+   "key": "10.1016/j.micromeso.2014.03.022|NIST-MATDB-1ce14eb3e9cae7c5664342ced717c6d0|N-Butane",
+   "check": "copied",
+   "reason": "273 K curve is the propane curve"
+  },
+  {
+   "key": "10.1021/je400517c|NIST-MATDB-3bbd678da7e3b737c4373ac0e2a4e18b|Water",
+   "check": "copied",
+   "reason": "393 and 413 K curves are identical"
+  },
+  {
+   "key": "10.1016/j.cej.2012.04.071|NIST-MATDB-e23e0f3921a269533d74caae8c5a12bf|Carbon Dioxide",
+   "check": "jump",
+   "reason": "288 K curve more than 100 times the 303 K curve"
+  },
+  {
+   "key": "10.1016/j.cej.2012.04.071|NIST-MATDB-e23e0f3921a269533d74caae8c5a12bf|Carbon monoxide",
+   "check": "jump",
+   "reason": "288 K curve more than 100 times the 303 K curve"
+  },
+  {
+   "key": "10.1016/j.cej.2012.04.071|NIST-MATDB-e23e0f3921a269533d74caae8c5a12bf|Methane",
+   "check": "jump",
+   "reason": "288 K curve more than 100 times the 303 K curve"
+  },
+  {
+   "key": "10.1021/ic9002115|NIST-MATDB-8b172de5717b1e1b857c475da2a14a80|P-Xylene",
+   "check": "jump",
+   "reason": "393 K curve about 60 times the 388 K curve"
+  },
+  {
+   "key": "10.1021/jp048323v|NIST-MATDB-a82b9efbfe9fa7e7e7280ef2f624e8ba|Water",
+   "check": "jump",
+   "reason": "303 K curve on a scale of 0 to 1, the others up to 1000"
+  },
+  {
+   "key": "10.1021/acs.jpcc.7b04405|NIST-MATDB-d8a7a0be0ece93c3c4f34ded58c6ff4b|Water",
+   "check": "flat",
+   "reason": "total pressure stored in place of the partial pressure"
+  },
+  {
+   "key": "10.1021/am5028346|NIST-MATDB-b2dc02871a66ac38e4b195796cf3e00b|Nitrogen",
+   "check": "nitrogen",
+   "reason": "uptake possible only near 77 K"
+  },
+  {
+   "key": "10.1039/c2jm15860d|NIST-MATDB-c13650734eb64829309037d71e280fc3|Nitrogen",
+   "check": "nitrogen",
+   "reason": "uptake possible only near 77 K"
+  },
+  {
+   "key": "10.1038/nchem.1003|NIST-MATDB-3af2b8d03277489c91ea92ac602cc2ae|Water",
+   "check": "saturated",
+   "reason": "pressures above saturation; order of temperatures probably reversed"
+  },
+  {
+   "key": "10.1007/s10450-018-9943-4|NIST-MATDB-bff87d06dcce85c062ef399d9ff45d4c|Carbon Dioxide",
+   "check": "read",
+   "reason": "273 K curve on another scale (109 mmol/g at 0.035 bar)"
+  },
+  {
+   "key": "10.1021/am404952z|NIST-MATDB-416c6a5472c887712eda9008c47df1d5|Carbon Dioxide",
+   "check": "read",
+   "reason": "277 and 298 K curves agree within 1 %"
+  },
+  {
+   "key": "10.1021/am404952z|NIST-MATDB-ca1e1d6eb427abb04a6e3ed19af8f5d8|Carbon Dioxide",
+   "check": "read",
+   "reason": "277 and 298 K curves agree within 1 %"
+  }
+ ],
+ "flagged_but_kept": [
+  "10.1007/s10450-016-9821-x|NIST-MATDB-ec90abc80afc6ffe95701251c71c369a|Carbon Dioxide",
+  "10.1007/s10450-019-00162-x|NIST-MATDB-31605b288bc8e7bd41b9097396702439|Nitrogen",
+  "10.1016/j.micromeso.2014.03.022|NIST-MATDB-1ce14eb3e9cae7c5664342ced717c6d0|N-propane",
+  "10.1002/cssc.201700657|NIST-MATDB-8cae84fb784881ac1d577dea3d006c4e|1-butene"
+ ]
+}

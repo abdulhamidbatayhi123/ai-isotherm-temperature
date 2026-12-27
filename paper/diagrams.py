@@ -28,7 +28,7 @@ a = ax[2]; a.axis("off"); a.set_xlim(0, 1); a.set_ylim(0, 1); a.set_title("c  Th
 col = {"off": "#F3D3BF", "penalised": "#F8E3B5", "guaranteed": "#BFDCEE"}; n = list(col)
 for j, t in enumerate(n): a.text(.40 + .22 * j, .80, t, ha="center", fontsize=6.6)
 a.text(.62, .91, "Temperature rule", ha="center", fontsize=7.5, fontweight="bold"); a.text(.015, .42, "Pressure rule", rotation=90, va="center", ha="center", fontsize=7.5, fontweight="bold")
-tx = {(0, 0): "free\nnetwork", (0, 2): "main\ntest", (2, 2): "several-\nsite Sips", (0, 1): "usual\npenalty"}
+tx = {(0, 0): "free\nnetwork", (0, 2): "main\ntest", (2, 2): "Sips form\nplus offset", (0, 1): "usual\npenalty"}
 for i, t in enumerate(n):
     a.text(.27, .65 - .23 * i, t, ha="right", va="center", fontsize=7)
     for j, u in enumerate(n): a.add_patch(plt.Rectangle((.295 + .22 * j, .545 - .23 * i), .21, .215, fc=col[u], ec="white")); a.text(.40 + .22 * j, .652 - .23 * i, tx.get((i, j), ""), ha="center", va="center", fontsize=6.5)
@@ -46,7 +46,7 @@ save(f, "fig_flow")
 f, ax = plt.subplots(1, 3, figsize=(7.4, 2.9), gridspec_kw=dict(wspace=.42, width_ratios=[1, 1.05, 1])); A = json.load(open("results/analysis.json"))["tests"]; B = json.load(open("results/baselines.json"))
 a = ax[0]; clean(a); a.plot(p, lang(p, 283), color="#444444", lw=2); a.plot(p, lang(p, 298), color="#999999", lw=2); a.plot(p, lang(p, 333), ":", color="k", lw=2.4); a.set_ylim(0, 1.0); a.set_xlim(0, 4.1); a.text(1.3, .86, "measured", ha="center", fontsize=9); a.text(2.7, .36, "hotter,\nnot measured", ha="center", fontsize=9); a.set_xlabel("Pressure", fontsize=9); a.set_ylabel("Gas uptake", fontsize=9); a.set_title("Isotherms are needed at\ntemperatures not measured", fontsize=10, fontweight="bold")
 a = ax[1]; a.axis("off"); a.set_xlim(0, 1); a.set_ylim(0, 1); f.canvas.draw(); a.set_title("One rule built into\na small network", fontsize=10, fontweight="bold")
-box(a, .02, .60, .96, .34, "Uptake must not rise\nwith temperature", "#BFDCEE", fs=9); box(a, .02, .08, .96, .34, f"Pre-registered test on\n{S['sets']} measured data sets", fs=9); arrow(a, (.5, .60), (.5, .42))
+box(a, .02, .60, .96, .34, "Uptake must not rise\nwith temperature", "#BFDCEE", fs=9); box(a, .02, .08, .96, .34, f"Pre-specified test on\n{S['sets']} measured data sets", fs=9); arrow(a, (.5, .60), (.5, .42))
 a = ax[2]; a.spines[["top", "right"]].set_visible(False); v = [B["off-off / clausius | near"]["R"], B["off-hard / clausius | near"]["R"]]; e = [B["off-off / clausius | near"]["R95"], B["off-hard / clausius | near"]["R95"]]
 for i, c in enumerate((FREE, HARD)): a.errorbar(i, v[i], yerr=[[v[i] - e[i][0]], [e[i][1] - v[i]]], fmt="o", color=c, ms=9, capsize=4, lw=2)
 a.axhline(1, color="k", lw=1); a.set_xlim(-.5, 1.5); a.set_ylim(.8, 1.35); a.set_xticks([0, 1]); a.set_xticklabels(["free\nnetwork", "network\nwith rule"], fontsize=9); a.set_ylabel("Error relative to\ntextbook method", fontsize=9); a.set_title("The rule closes the gap to\nthe textbook method", fontsize=10, fontweight="bold")

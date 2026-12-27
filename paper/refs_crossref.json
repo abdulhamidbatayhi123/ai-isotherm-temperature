@@ -1230,5 +1230,157 @@
   "page": "6042-6052",
   "year": 2013,
   "type": "journal-article"
+ },
+ "10.1039/d4sc05115g": {
+  "title": "HANNA: hard-constraint neural network for consistent activity coefficient prediction",
+  "authors": [
+   [
+    "Specht",
+    "Thomas"
+   ],
+   [
+    "Nagda",
+    "Mayank"
+   ],
+   [
+    "Fellenz",
+    "Sophie"
+   ],
+   [
+    "Mandt",
+    "Stephan"
+   ],
+   [
+    "Hasse",
+    "Hans"
+   ],
+   [
+    "Jirasek",
+    "Fabian"
+   ]
+  ],
+  "journal": "Chem. Sci.",
+  "full": "Chemical Science",
+  "volume": "15",
+  "issue": "47",
+  "page": "19777-19786",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "10.1039/d4sc04554h": {
+  "title": "Thermodynamics-consistent graph neural networks",
+  "authors": [
+   [
+    "Rittig",
+    "Jan G."
+   ],
+   [
+    "Mitsos",
+    "Alexander"
+   ]
+  ],
+  "journal": "Chem. Sci.",
+  "full": "Chemical Science",
+  "volume": "15",
+  "issue": "44",
+  "page": "18504-18512",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "10.1021/cr200274s": {
+  "title": "Hydrogen Storage in Metal–Organic Frameworks",
+  "authors": [
+   [
+    "Suh",
+    "Myunghyun Paik"
+   ],
+   [
+    "Park",
+    "Hye Jeong"
+   ],
+   [
+    "Prasad",
+    "Thazhe Kootteri"
+   ],
+   [
+    "Lim",
+    "Dae-Woon"
+   ]
+  ],
+  "journal": "Chem. Rev.",
+  "full": "Chemical Reviews",
+  "volume": "112",
+  "issue": "2",
+  "page": "782-835",
+  "year": 2012,
+  "type": "journal-article"
+ },
+ "10.1021/acs.iecr.5b01305": {
+  "title": "Moisture-Responsive Hydrogel Impregnated in Porous Polymer Foam as CO 2  Adsorbent in High-Humidity Flue Gas",
+  "authors": [
+   [
+    "Han",
+    "Jiaxi"
+   ],
+   [
+    "Du",
+    "Zhongjie"
+   ],
+   [
+    "Zou",
+    "Wei"
+   ],
+   [
+    "Li",
+    "Hangquan"
+   ],
+   [
+    "Zhang",
+    "Chen"
+   ]
+  ],
+  "journal": "Ind. Eng. Chem. Res.",
+  "full": "Industrial &amp; Engineering Chemistry Research",
+  "volume": "54",
+  "issue": "31",
+  "page": "7623-7631",
+  "year": 2015,
+  "type": "journal-article"
+ },
+ "10.1016/0001-8686(94)00226-3": {
+  "title": "Uniform interpretation of gas/solid adsorption",
+  "authors": [
+   [
+    "Tóth",
+    "József"
+   ]
+  ],
+  "journal": "Advances in Colloid and Interface Science",
+  "full": "Advances in Colloid and Interface Science",
+  "volume": "55",
+  "issue": null,
+  "page": "1-239",
+  "year": 1995,
+  "type": "journal-article"
+ },
+ "10.1093/biomet/76.2.297": {
+  "title": "Regression and time series model selection in small samples",
+  "authors": [
+   [
+    "HURVICH",
+    "CLIFFORD M."
+   ],
+   [
+    "TSAI",
+    "CHIH-LING"
+   ]
+  ],
+  "journal": "Biometrika",
+  "full": "Biometrika",
+  "volume": "76",
+  "issue": "2",
+  "page": "297-307",
+  "year": 1989,
+  "type": "journal-article"
  }
 }

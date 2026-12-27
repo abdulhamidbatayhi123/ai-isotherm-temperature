@@ -20,7 +20,7 @@ c = collections.Counter(d["gas"] for d in D.values()); top = c.most_common(8); n
 lab = [name.get(a, a) for a, _ in top] + [f"{len(c) - 8} others"]; val = [n for _, n in top] + [sum(c.values()) - sum(n for _, n in top)]
 ax[0].barh(lab[::-1], val[::-1], color=HARD); ax[0].set_xlabel("Data sets"); [ax[0].text(n + 1.5, i, str(n), va="center", fontsize=7) for i, n in enumerate(val[::-1])]; ax[0].set_xlim(0, max(val) * 1.15)
 nT = collections.Counter(min(len(d["iso"]), 7) for d in D.values()); k = sorted(nT); ax[1].bar([str(i) if i < 7 else "7+" for i in k], [nT[i] for i in k], color=HARD); ax[1].set_xlabel("Measured temperatures"); ax[1].set_ylabel("Data sets")
-st = np.array([r["step"] for r in M]); ax[2].hist(np.clip(st, .03, 30), bins=np.logspace(-1.5, 1.5, 25), color=GREY); ax[2].set_xscale("log"); ax[2].axvline(1, color="k", lw=.8, ls="--"); ax[2].set_xlabel("Step length"); ax[2].set_ylabel("Tasks")
+st = {t: np.array([r["step"] for r in M if r["id"][1] == t]) for t in ("low", "high")}; ax[2].hist([st["low"], st["high"]], bins=np.logspace(np.log10(.02), np.log10(5), 22), color=[HARD, PEN], stacked=True, label=["coldest hidden", "hottest hidden"]); ax[2].legend(fontsize=6.5, loc="upper left", bbox_to_anchor=(0, .92), handlelength=1); ax[2].set_xscale("log"); ax[2].axvline(1, color="k", lw=.8, ls="--"); ax[2].set_xlabel("Step length"); ax[2].set_ylabel("Tasks")
 y = ax[2].get_ylim()[1]; ax[2].text(.85, y * .97, "near", ha="right", fontsize=7.5); ax[2].text(1.2, y * .97, "far", fontsize=7.5); [tag(a, s, x) for a, s, x in zip(ax, "abc", (-.35, -.2, -.24))]; save(f, "fig_data")
 
 # examples: the median-gain task among those where the free model breaks the rule, and among those where it does not
@@ -62,17 +62,34 @@ f, ax = plt.subplots(1, 3, figsize=(7.2, 2.5), gridspec_kw=dict(wspace=.5, width
 W = json.load(open("results/violation_shares.json")); ax[0].bar(["none", "pena-\nlised", "guaran-\nteed"], [100 * W[c]["T"] for c in ("off-off", "off-pen", "off-hard")], color=[FREE, PEN, HARD]); ax[0].set_ylabel("Predicted curves breaking\nthe temperature rule (%)"); ax[0].tick_params(axis="x", labelsize=7); [ax[0].text(i, 100 * W[c]["T"] + .5, f"{100 * W[c]['T']:.0f}", ha="center", fontsize=7.5) for i, c in enumerate(("off-off", "off-pen", "off-hard"))]
 def sub(cond, a="off-hard", b="off-off"):
     d = v.groups([(r["group"], *r["id"], np.log10(r["r"][a]["E"] / r["r"][b]["E"])) for r in M if cond(r)]); lo, hi = v.interval(d, .95); return dict(R=10 ** d.mean(), R95=[10 ** lo, 10 ** hi], n=len(d))
-bars = [("breaks\nthe rule", sub(lambda r: V[tuple(r["id"])]["r"]["off-off"]["T"] > .01)), ("obeys\nthe rule", sub(lambda r: V[tuple(r["id"])]["r"]["off-off"]["T"] <= .01)), ("2 training\ntemperatures", sub(lambda r: r["n_T"] == 3)), ("3 or\nmore", sub(lambda r: r["n_T"] > 3))]
+bars = [("breaks\nthe rule", sub(lambda r: V[tuple(r["id"])]["r"]["off-off"]["T"] > .01)), ("obeys\nthe rule", sub(lambda r: V[tuple(r["id"])]["r"]["off-off"]["T"] <= .01)), ("3 tempe-\nratures", sub(lambda r: r["n_T"] == 3 and r["step"] < 1)), ("more\nthan 3", sub(lambda r: r["n_T"] > 3 and r["step"] < 1))]
 for i, (l, x) in enumerate(bars): ax[1].errorbar(i + .3 * (i > 1), x["R"], yerr=[[x["R"] - x["R95"][0]], [x["R95"][1] - x["R"]]], fmt="o", color=HARD, ms=5, capsize=2, lw=1.2)
-ax[1].axhline(1, color="k", lw=.7); ax[1].set_xticks([0, 1, 2.3, 3.3]); ax[1].set_xticklabels([b[0] for b in bars], fontsize=6.6); ax[1].set_ylabel("Error ratio R,\nguaranteed / no rule"); ax[1].set_ylim(.45, 1.12); ax[1].text(.5, 1.05, "free model", ha="center", fontsize=7); ax[1].text(2.8, 1.05, "data", ha="center", fontsize=7)
+ax[1].axhline(1, color="k", lw=.7); ax[1].set_xticks([0, 1, 2.3, 3.3]); ax[1].set_xticklabels([b[0] for b in bars], fontsize=6.6); ax[1].set_ylabel("Error ratio R,\nguaranteed / no rule"); ax[1].set_ylim(.45, 1.22); ax[1].text(.5, 1.13, "free model", ha="center", fontsize=7); ax[1].text(2.8, 1.13, "measured, near", ha="center", fontsize=7)
 for c, col, ls, l in (("off-off", FREE, "--", "no rule"), ("off-pen", PEN, "-.", "penalised"), ("off-hard", HARD, "-", "guaranteed"), ("classical", CLA, ":", "classical")):
     e = np.sort([r["r"][c]["E"] for r in M]); ax[2].plot(e, 100 * (1 - np.arange(len(e)) / len(e)), ls, color=col, lw=1.3, label=l)
 ax[2].set_xscale("log"); ax[2].set_xlim(.1, 1); ax[2].set_ylim(0, 32); ax[2].set_xticks([.1, .2, .5, 1]); ax[2].set_xticklabels(["0.1", "0.2", "0.5", "1"]); ax[2].minorticks_off(); ax[2].set_xlabel("Error E"); ax[2].set_ylabel("Tasks with a larger error (%)"); ax[2].legend(fontsize=6.5); [tag(a, s, -.3) for a, s in zip(ax, "abc")]; save(f, "fig_why")
 json.dump({l.replace("\n", " "): x for l, x in bars}, open("paper/subgroups.json", "w"), indent=1)
 
 f, ax = plt.subplots(1, 2, figsize=(7.2, 3.4), gridspec_kw=dict(wspace=.62)); vs = ["primary", "single seeds", "category exp only", "without rule-breaking sets", "CO2 only", "one group = one paper", "no pressure limit", "predict hottest", "predict coldest", "3 temperatures", "more than 3"]
-nm = {"primary": "main analysis", "single seeds": "single starts, no median", "category exp only": "marked experimental only", "without rule-breaking sets": "without 18 odd sets", "CO2 only": "CO$_2$ only", "one group = one paper": "each paper one group", "no pressure limit": "all pressures", "predict hottest": "hottest held out", "predict coldest": "coldest held out", "3 temperatures": "3 temperatures", "more than 3": "more than 3"}
+nm = {"primary": "main analysis", "single seeds": "single starts, no median", "category exp only": "marked experimental only", "without rule-breaking sets": "without 18 rule-breaking sets", "CO2 only": "CO$_2$ only", "one group = one paper": "each paper one group", "no pressure limit": "all pressures", "predict hottest": "hottest held out", "predict coldest": "coldest held out", "3 temperatures": "3 temperatures", "more than 3": "more than 3"}
 for a, w in zip(ax, ("far", "near")): forest(a, [((nm[k] + " " if w == "far" else "") + f"({S[f'{k} | rule T guaranteed / off | {w}']['groups']})", S[f"{k} | rule T guaranteed / off | {w}"], HARD, "o") for k in vs], (.5, 1.3)); a.set_title(w, fontsize=8.5, fontweight="bold")
 save(f, "fig_robust"); print(info); print({k: (round(x["R"], 2), np.round(x["R95"], 2).tolist(), x["n"]) for k, x in bars})
-B = json.load(open("results/baselines.json")); f, ax = plt.subplots(figsize=(4.6, 2.2))
-forest(ax, [(f"{l}, {w}", B[f"{c} / clausius | {w}"], col, m) for c, l, col in (("off-off", "network, no rule", FREE), ("off-hard", "network, temperature rule", HARD), ("classical", "two-site Sips formula", CLA)) for w, m in (("far", "o"), ("near", "s"))], (.75, 1.5)); save(f, "fig_textbook")
+B, K = json.load(open("results/baselines.json")), json.load(open("results/added.json")); W2 = (("far", "o"), ("near", "s"))
+f, ax = plt.subplots(1, 2, figsize=(7.2, 3.5), gridspec_kw=dict(wspace=.5))
+fm = [("sips1", "one-site Sips"), ("toth", "Toth"), ("lang2", "dual-site Langmuir"), ("lang1", "one-site Langmuir"), ("aicc", "chosen by AICc")]
+for a, c, l, k in ((ax[0], "off", "Network without rules", FREE), (ax[1], "both", "Network with both rules", HARD)):
+    r = [(f"{n}, {w}" if c == "off" else "", K[f"{c} / {q} | {w}"] if q != "classical" else P_(f"{c} / classical", w), k, m) for q, n in [("classical", "two-site Sips")] + fm for w, m in W2]
+    forest(a, r, (.55, 1.45)); a.set_title(l, fontsize=8.5, fontweight="bold"); a.set_xlabel("Error ratio $R$, network / formula")
+save(f, "fig_formulas")
+f, ax = plt.subplots(figsize=(4.6, 2.2)); forest(ax, [(f"{l}, {w}", B[f"{c} / clausius | {w}"], col, m) for c, l, col in (("off-off", "network, no rule", FREE), ("off-hard", "network, temperature rule", HARD), ("classical", "two-site Sips formula", CLA)) for w, m in W2], (.75, 1.5)); save(f, "fig_textbook")
+# settings (added): only complete runs are drawn
+sn = [("base", "main settings"), ("k2", "2 units"), ("k8", "8 units"), ("l2_1e5", "$\\mu=10^{-5}$"), ("l2_1e3", "$\\mu=10^{-3}$"), ("l2_1e2", "$\\mu=10^{-2}$"), ("it50", "50 iterations"), ("it200", "200 iterations"), ("it400", "400 iterations"), ("no_offset", "no offset $c$"), ("random_sign", "random signs at the start")]
+f, ax = plt.subplots(1, 2, figsize=(7.2, 3.4), gridspec_kw=dict(wspace=.62)); sn = [x for x in sn if f"{x[0]} T / off | far" in K]
+for a, w in zip(ax, ("far", "near")): forest(a, [(n if w == "far" else "", K[f"{c} T / off | {w}"], HARD, "o") for c, n in sn], (.45, 1.3)); a.set_title(w, fontsize=8.5, fontweight="bold")
+save(f, "fig_settings")
+# process quantities (added)
+if "swing" in K:
+    f, ax = plt.subplots(1, 3, figsize=(7.2, 2.4), gridspec_kw=dict(wspace=.5)); cs = [("off-off", "no\nrule", FREE), ("off-pen", "pena-\nlised", PEN), ("off-hard", "guaran-\nteed", HARD), ("classical", "two-site\nSips", CLA)]
+    for a, (q, z, t) in zip(ax, (("Q", "off10", "Heat of adsorption off by more\nthan 10 kJ/mol (% of tasks)"), ("swing", "wrong_sign", "Swing capacity with\nthe wrong sign (% of tasks)"), ("swing", "within20", "Swing capacity within\n20 % of measured (% of tasks)"))):
+        v_ = [100 * K[q][c][z] for c, *_ in cs]; a.bar(range(4), v_, color=[c[2] for c in cs]); a.set_xticks(range(4)); a.set_xticklabels([c[1] for c in cs], fontsize=6.6); a.set_ylabel(t, fontsize=7.5); [a.text(i, x + max(v_) * .02, f"{x:.0f}", ha="center", fontsize=7.5) for i, x in enumerate(v_)]
+    [tag(a, s_, -.34) for a, s_ in zip(ax, "abc")]; save(f, "fig_process")

@@ -1,0 +1,234 @@
+{
+ "10.1007/s10450-016-9821-x|NIST-MATDB-ec90abc80afc6ffe95701251c71c369a|Carbon Dioxide": [
+  [
+   "copied",
+   313,
+   "10.1007/s10450-016-9821-x|NIST-MATDB-ed378ba79d73d835787346e39b9002d6|Methane",
+   313,
+   24
+  ],
+  [
+   "copied",
+   333,
+   "10.1007/s10450-016-9821-x|NIST-MATDB-ed378ba79d73d835787346e39b9002d6|Methane",
+   333,
+   31
+  ]
+ ],
+ "10.1007/s10450-016-9821-x|NIST-MATDB-ed378ba79d73d835787346e39b9002d6|Methane": [
+  [
+   "copied",
+   313,
+   "10.1007/s10450-016-9821-x|NIST-MATDB-ec90abc80afc6ffe95701251c71c369a|Carbon Dioxide",
+   313,
+   24
+  ],
+  [
+   "copied",
+   333,
+   "10.1007/s10450-016-9821-x|NIST-MATDB-ec90abc80afc6ffe95701251c71c369a|Carbon Dioxide",
+   333,
+   31
+  ]
+ ],
+ "10.1007/s10450-019-00162-x|NIST-MATDB-31605b288bc8e7bd41b9097396702439|Carbon Dioxide": [
+  [
+   "copied",
+   263,
+   "10.1007/s10450-019-00162-x|NIST-MATDB-31605b288bc8e7bd41b9097396702439|Nitrogen",
+   263,
+   21
+  ],
+  [
+   "jump",
+   263,
+   283,
+   15.683470036186627
+  ]
+ ],
+ "10.1007/s10450-019-00162-x|NIST-MATDB-31605b288bc8e7bd41b9097396702439|Nitrogen": [
+  [
+   "copied",
+   263,
+   "10.1007/s10450-019-00162-x|NIST-MATDB-31605b288bc8e7bd41b9097396702439|Carbon Dioxide",
+   263,
+   21
+  ]
+ ],
+ "10.1016/j.micromeso.2014.03.022|NIST-MATDB-1ce14eb3e9cae7c5664342ced717c6d0|N-Butane": [
+  [
+   "copied",
+   273,
+   "10.1016/j.micromeso.2014.03.022|NIST-MATDB-1ce14eb3e9cae7c5664342ced717c6d0|N-propane",
+   273,
+   10
+  ]
+ ],
+ "10.1016/j.micromeso.2014.03.022|NIST-MATDB-1ce14eb3e9cae7c5664342ced717c6d0|N-propane": [
+  [
+   "copied",
+   273,
+   "10.1016/j.micromeso.2014.03.022|NIST-MATDB-1ce14eb3e9cae7c5664342ced717c6d0|N-Butane",
+   273,
+   10
+  ]
+ ],
+ "10.1021/je400517c|NIST-MATDB-3bbd678da7e3b737c4373ac0e2a4e18b|Water": [
+  [
+   "copied",
+   393,
+   "10.1021/je400517c|NIST-MATDB-3bbd678da7e3b737c4373ac0e2a4e18b|Water",
+   413,
+   22
+  ],
+  [
+   "copied",
+   413,
+   "10.1021/je400517c|NIST-MATDB-3bbd678da7e3b737c4373ac0e2a4e18b|Water",
+   393,
+   22
+  ]
+ ],
+ "10.1002/cssc.201700657|NIST-MATDB-8cae84fb784881ac1d577dea3d006c4e|1-butene": [
+  [
+   "jump",
+   338,
+   373,
+   0.08952524382451627
+  ]
+ ],
+ "10.1016/j.cej.2012.04.071|NIST-MATDB-e23e0f3921a269533d74caae8c5a12bf|Carbon Dioxide": [
+  [
+   "jump",
+   288,
+   303,
+   0.005229353538610351
+  ]
+ ],
+ "10.1016/j.cej.2012.04.071|NIST-MATDB-e23e0f3921a269533d74caae8c5a12bf|Carbon monoxide": [
+  [
+   "jump",
+   288,
+   303,
+   0.008602844756175822
+  ]
+ ],
+ "10.1016/j.cej.2012.04.071|NIST-MATDB-e23e0f3921a269533d74caae8c5a12bf|Methane": [
+  [
+   "jump",
+   288,
+   303,
+   0.006888724998159661
+  ]
+ ],
+ "10.1021/acs.jpcc.7b04405|NIST-MATDB-d8a7a0be0ece93c3c4f34ded58c6ff4b|Water": [
+  [
+   "saturated",
+   308,
+   18.157843127054004
+  ],
+  [
+   "flat",
+   308,
+   1.01325
+  ],
+  [
+   "saturated",
+   323,
+   8.266200514321719
+  ],
+  [
+   "flat",
+   323,
+   1.01325
+  ],
+  [
+   "saturated",
+   358,
+   1.7617098194495373
+  ],
+  [
+   "flat",
+   358,
+   1.01325
+  ],
+  [
+   "flat",
+   393,
+   1.01325
+  ]
+ ],
+ "10.1021/am5028346|NIST-MATDB-b2dc02871a66ac38e4b195796cf3e00b|Nitrogen": [
+  [
+   "nitrogen",
+   333,
+   373.134,
+   "cm3(STP)/g"
+  ],
+  [
+   "nitrogen",
+   298,
+   330.627,
+   "cm3(STP)/g"
+  ],
+  [
+   "nitrogen",
+   273,
+   355.556,
+   "cm3(STP)/g"
+  ]
+ ],
+ "10.1021/ic9002115|NIST-MATDB-8b172de5717b1e1b857c475da2a14a80|P-Xylene": [
+  [
+   "jump",
+   388,
+   393,
+   58.81095816592202
+  ]
+ ],
+ "10.1021/jp048323v|NIST-MATDB-a82b9efbfe9fa7e7e7280ef2f624e8ba|Water": [
+  [
+   "jump",
+   293,
+   303,
+   0.0002092441169812138
+  ]
+ ],
+ "10.1038/nchem.1003|NIST-MATDB-3af2b8d03277489c91ea92ac602cc2ae|Water": [
+  [
+   "saturated",
+   308,
+   1.2602627314245736
+  ],
+  [
+   "saturated",
+   303,
+   1.9008213819948765
+  ],
+  [
+   "saturated",
+   298,
+   1.682547864551401
+  ]
+ ],
+ "10.1039/c2jm15860d|NIST-MATDB-c13650734eb64829309037d71e280fc3|Nitrogen": [
+  [
+   "nitrogen",
+   373,
+   56.8915,
+   "cm3(STP)/g"
+  ],
+  [
+   "nitrogen",
+   423,
+   65.1026,
+   "cm3(STP)/g"
+  ],
+  [
+   "nitrogen",
+   523,
+   82.4047,
+   "cm3(STP)/g"
+  ]
+ ]
+}
