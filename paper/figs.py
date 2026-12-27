@@ -76,7 +76,7 @@ for a, w in zip(ax, ("far", "near")): forest(a, [((nm[k] + " " if w == "far" els
 save(f, "fig_robust"); print(info); print({k: (round(x["R"], 2), np.round(x["R95"], 2).tolist(), x["n"]) for k, x in bars})
 B, K = json.load(open("results/baselines.json")), json.load(open("results/added.json")); W2 = (("far", "o"), ("near", "s"))
 f, ax = plt.subplots(1, 2, figsize=(7.2, 4.6), gridspec_kw=dict(wspace=.5))
-fm = [("sips2_r0", "two-site Sips, $\\mu=0$"), ("sips2_r4", "two-site Sips, $\\mu=10^{-4}$"), ("lang2_r0", "dual-site Langmuir, $\\mu=0$"), ("lang2_r4", "dual-site Langmuir, $\\mu=10^{-4}$"), ("sips1_r4", "one-site Sips, $\\mu=10^{-4}$"), ("toth_r4", "Toth, $\\mu=10^{-4}$"), ("lang1_r4", "one-site Langmuir, $\\mu=10^{-4}$"), ("aicc", "chosen by AICc, $\\mu=0$")]
+fm = [("sips2_r0", "two-site Sips, $\\mu=0$"), ("sips2_r4", "two-site Sips, $\\mu=10^{-4}$"), ("lang2_r0", "dual-site Langmuir, $\\mu=0$"), ("lang2_r4", "dual-site Langmuir, $\\mu=10^{-4}$"), ("sips1_r4", "one-site Sips, $\\mu=10^{-4}$"), ("toth_r4", "Tóth, $\\mu=10^{-4}$"), ("lang1_r4", "one-site Langmuir, $\\mu=10^{-4}$"), ("aicc", "chosen by AICc, $\\mu=0$")]
 for a, c, l, k in ((ax[0], "off", "Network without rules", FREE), (ax[1], "both", "Network with both rules", HARD)):
     r = [(f"{n}, {w}" if c == "off" else "", K[f"{c} / {q} | {w}"] if q != "classical" else P_(f"{c} / classical", w), k, m) for q, n in [("classical", "two-site Sips, planned fit")] + fm for w, m in W2]
     forest(a, r, (.55, 1.45)); a.set_title(l, fontsize=8.5, fontweight="bold"); a.set_xlabel("Error ratio $R$, network / formula")

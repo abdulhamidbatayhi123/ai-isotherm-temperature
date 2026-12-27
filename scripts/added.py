@@ -90,6 +90,7 @@ if len(Z) == 676:
         for n, a in (("both", "hard-hard"), ("T", "off-hard")): cmp(f"low pressure, no offset {n} / classical", W, None, None, ea=lambda r: lo_[tuple(r["id"])][a], eb=lambda r: r["r"]["classical"]["low"]); cmp(f"low pressure, no offset {n} / with offset", W, None, None, ea=lambda r: lo_[tuple(r["id"])][a], eb=lambda r: r["r"][a]["low"])
     O["low"] = dict(tasks=len(W), groups=len({r["group"] for r in W}))
     U = [r for r in Z if r["swing"] is not None and r["swing"] > .02]; H = [r for r in Z if r["Q"] is not None and 5 < r["Q"] < 200 and "Q" in r["r"]["off-off"]]; O["swing"], O["Q"] = dict(tasks=len(U), groups=len({r["group"] for r in U})), dict(tasks=len(H), groups=len({r["group"] for r in H}), median=float(np.median([r["Q"] for r in H])))
+    O["Q none"] = {k: sum(r["r"][k].get("Q", 0) is None for r in H) for k in Z[0]["r"]}
     diff = lambda S, f, a, b: (lambda d: [float(d.mean()), *map(float, v.interval(d, .95))])(v.groups([(r["group"], *r["id"], float(f(r, a)) - float(f(r, b))) for r in S]))
     f20, wrong, qv = (lambda r, k: abs(r["r"][k]["swing"] / r["swing"] - 1) < .2), (lambda r, k: r["r"][k]["swing"] < 0), (lambda r, k: r["r"][k]["Q"] if r["r"][k].get("Q") is not None else np.inf); far10 = lambda r, k: not abs(qv(r, k) - r["Q"]) < 10
     UA = [r for r in Z if r["swing"]]; HA = [r for r in Z if r["Q"] is not None and "Q" in r["r"]["off-off"]]; bad = lambda r, k: r["r"][k]["swing"] * r["swing"] < 0

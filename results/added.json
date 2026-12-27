@@ -5751,6 +5751,14 @@
    -0.09368403871736096
   ]
  },
+ "Q none": {
+  "off-off": 11,
+  "off-pen": 10,
+  "off-hard": 7,
+  "hard-off": 1,
+  "hard-hard": 0,
+  "classical": 0
+ },
  "process checks": {
   "swing_classical": [
    0.0879829297910792,

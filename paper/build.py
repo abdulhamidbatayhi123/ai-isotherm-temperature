@@ -26,9 +26,12 @@ def itmax():
     m = max(abs(K(f"{c} both / same at base", w)["R"] - 1) for c in ("it50", "it200", "it400") for w in ("far", "near")); assert m < .01; return "1"
 def setrange():
     v = [K(f"{c} T / off", w)["R"] for c in ("k2", "k8", "no_offset", "random_sign") for w in ("far", "near")]; return f"{100 * (1 - max(v)):.0f} to {100 * (1 - min(v)):.0f}"
+def addgain():   # both rules / temperature rule under the ten other settings: only where the interval lies below 1
+    v = [x["R"] for c in ("k2", "k8", "l2_1e5", "l2_1e3", "l2_1e2", "it50", "it200", "it400", "no_offset", "random_sign") for w in ("far", "near") for x in [K(f"{c} both / T", w)] if x["R95"][1] < 1]; return f"{100 * (1 - max(v)):.0f} to {100 * (1 - min(v)):.0f}"
 def records():
+    m = {"NIST-MATDB-416c6a5472c887712eda9008c47df1d5": "Graphite oxide Cu-BTC: ", "NIST-MATDB-ca1e1d6eb427abb04a6e3ed19af8f5d8": "Graphite oxide/urea Cu-BTC 2: "}
     n = {"N-Butane": "Butane", "Carbon Dioxide": "Carbon dioxide", "P-Xylene": "p-Xylene"}
-    return "".join(f"{n.get(k[2], k[2])} & \\url{{{k[0]}}} & {x['reason'][0].upper() + x['reason'][1:].replace('%', chr(92) + ',' + chr(92) + '%')}\\\\\n" for x in sorted(RE, key=lambda x: x["key"]) for k in [x["key"].split("|")])
+    return "".join(f"{n.get(k[2], k[2])} & \\url{{{k[0]}}} & {m.get(k[1], '')}{x['reason'][0].upper() + x['reason'][1:].replace(' %', '%').replace('%', chr(92) + ',' + chr(92) + '%')}\\\\\n" for x in sorted(RE, key=lambda x: x["key"]) for k in [x["key"].split("|")])
 SPLIT = J("paper/split.json")["share_broken"]
 src = open("paper/src.tex", encoding="utf-8").read(); used = []
 def sub(m):
