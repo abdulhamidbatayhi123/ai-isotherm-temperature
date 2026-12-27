@@ -17,10 +17,15 @@ The isotherms belong to the NIST/ARPA-E Database of Novel and Emerging Adsorbent
 copied here. `scripts/fetch_isodb_candidates.py` and `fetch_list.py` download them; `merge_raw.py` and `screen.py` rebuild the data sets.
 
 ## Run
-Python 3 with the packages in `requirements.txt`. `python -m pytest tests`, then the scripts above from the repository root, then
-`paper/summary.py`, `paper/split.py`, `paper/figs.py`, `paper/diagrams.py`, `paper/build.py` (LaTeX by Tectonic).
+Python 3 with the packages in `requirements.txt`, all commands from the repository root. These need no raw data:
 
-Without the raw isotherms these still run from the stored results: the tests, `scripts/analyse.py`, `scripts/second_scorer.py`,
-`scripts/added.py`, `paper/split.py`, `paper/summary.py` and `paper/build.py`. The fits and `paper/figs.py` need the raw data.
+    python -m pytest tests
+    python scripts/analyse.py results/analysis.json results/confirmatory_main_0.jsonl results/confirmatory_main_1.jsonl results/confirmatory_main_2.jsonl results/confirmatory_main_3.jsonl
+    python scripts/second_scorer.py results/analysis.json results/confirmatory_main_0.jsonl results/confirmatory_main_1.jsonl results/confirmatory_main_2.jsonl results/confirmatory_main_3.jsonl
+    python scripts/added.py        # some minutes on the first run: all bootstrap intervals
+    python paper/split.py
+    python paper/build.py          # fills the numbers into the manuscript; the PDF needs Tectonic (path in the variable TECTONIC)
+
+The fits, `paper/summary.py` and `paper/figs.py` need the raw isotherms.
 
 Licence: MIT for the code and result files. Cite as in `CITATION.cff` (doi:10.5281/zenodo.25673531).

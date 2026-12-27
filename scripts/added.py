@@ -6,7 +6,7 @@ import numpy as np, verdict as v
 L = lambda g: [json.loads(l) for f in sorted(glob.glob(g)) for l in open(f, encoding="utf-8")]
 M = L("results/confirmatory_main_*.jsonl"); I = {tuple(r["id"]): r for r in M}; BAD = {s["key"] for s in json.load(open("results/record_errors.json"))["sets"]}; O = {}
 far = lambda r: r["step"] >= 1
-CF = pathlib.Path("data_raw/stat_cache.json"); CACHE = json.load(open(CF)) if CF.exists() else {}   # keyed by the exact group values and the code of verdict.py; delete to recompute
+CF = pathlib.Path("data_raw/stat_cache.json"); CF.parent.mkdir(exist_ok=True); CACHE = json.load(open(CF)) if CF.exists() else {}   # keyed by the exact group values and the code of verdict.py; delete to recompute
 VH = hashlib.sha256(open("src/verdict.py", "rb").read()).hexdigest()
 def stat(rows):
     d = v.groups(rows); key = hashlib.sha256(VH.encode() + d.tobytes()).hexdigest()
