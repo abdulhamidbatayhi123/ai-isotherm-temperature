@@ -8,7 +8,7 @@ Code, frozen protocol and results of a pre-specified comparison on 338 sets of m
 - `src/`: network and fitting (`net.py`), tasks and errors (`study.py`), intervals and wording (`verdict.py`)
 - `scripts/run_confirmatory.py`, `analyse.py`, `second_scorer.py`: the pre-specified run and its two scorings
 - `scripts/secondary.py`, `violations.py`: analyses named in the protocol, coded after the main results
-- Added after the results: `scripts/baselines.py`, `duplicates.py`, `formulas.py` (more formulas), `sensitivity.py` (other settings), `process.py`
+- Added after the results: `scripts/baselines.py`, `duplicates.py`, `formulas.py` (more formulas), `formulas_same.py` (all formulas fitted alike), `sensitivity.py` (other settings), `validate_free.py` (a free network that chooses its own setting), `process.py`
   and `low_pressure.py` (heat, swing, low uptake), `audit_records.py` and `record_errors.py` (errors in the database), `added.py` (scores them all)
 - `results/`: every result file; `RESULTS.md` is a summary; `paper/`: figures and manuscript, numbers filled in from `results/`
 

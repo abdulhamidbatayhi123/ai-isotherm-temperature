@@ -59,6 +59,26 @@ for c in sorted({os.path.basename(f).rsplit("_", 1)[0] for f in glob.glob("resul
         for n, a, b in (("T / off", "off-hard", "off-off"), ("P / off", "hard-off", "off-off"), ("both / T", "hard-hard", "off-hard"), ("pen / T", "off-pen", "off-hard")): cmp(f"{c} {n}", Z, a, b)
         for n, a in (("off", "off-off"), ("both", "hard-hard"), ("T", "off-hard")): cmp(f"{c} {n} / classical", Z, a, None, eb=lambda r: I[tuple(r["id"])]["r"]["classical"]["E"]); cmp(f"{c} {n} / same at base", Z, a, None, eb=lambda r: I[tuple(r["id"])]["r"][a]["E"])
     O[f"{c} violations"] = {k: share([(r["group"], *r["id"], float(r["r"][k]["T"] > .01)) for r in Z]) for k in Z[0]["r"]}
+# all formulas fitted in the same two ways
+Q = L("results/same_*.jsonl")
+if len(Q) == 676:
+    e = {tuple(r["id"]): r["r"] for r in Q}
+    for f in Q[0]["r"]:
+        for n, a in (("off", "off-off"), ("T", "off-hard"), ("both", "hard-hard"), ("classical", "classical")): cmp(f"{n} / {f}", M, a, None, eb=lambda r: e[tuple(r["id"])][f])
+        if f.endswith("r4"): cmp(f"{f} / {f[:-2]}r0", Q, None, None, ea=lambda r: r["r"][f], eb=lambda r: r["r"][f[:-2] + "r0"])
+        d = [(r["group"], *r["id"], np.log10(max(r["r"]["hard-hard"]["E"], 1e-6) / max(e[tuple(r["id"])][f], 1e-6))) for r in M if far(r)]; g = sorted({x[0] for x in d}); w = g[int(np.argmin(v.groups(d)))]
+        cmp(f"loo both / {f} without the most favourable group", [r for r in M if r["group"] != w], "hard-hard", None, ("far",), eb=lambda r: e[tuple(r["id"])][f])
+    for t in ("r0", "r4"): cmp(f"sips2 / lang2 {t}", Q, None, None, ea=lambda r: r["r"][f"sips2_{t}"], eb=lambda r: r["r"][f"lang2_{t}"])
+# free networks at better settings, against the guaranteed one at the frozen setting; and a free network that chooses its setting
+SE = {c: {tuple(r["id"]): r["r"] for r in L(f"results/sens/{c}_[0-9].jsonl")} for c in ("base", "it50", "it200", "it400", "l2_1e5", "l2_1e3", "l2_1e2", "no_offset")}
+for c in ("it50", "l2_1e3"): cmp(f"T at base / off at {c}", M, "off-hard", None, eb=lambda r: SE[c][tuple(r["id"])]["off-off"]["E"])
+VA = L("results/validate_*.jsonl")
+if len(VA) == 252:
+    ok = [r for r in VA if r["r"]]; ch = {tuple(r["id"]): min(r["r"], key=r["r"].get) for r in ok}; O["validate"] = dict(tasks=len(ok), groups=len({r["group"] for r in ok}), sets=len({r["id"][0] for r in ok}), chosen=collections.Counter(ch.values()))
+    S4 = [I[tuple(r["id"])] for r in ok]; own = lambda r: SE[ch[tuple(r["id"])]][tuple(r["id"])]["off-off"]["E"]
+    for n, a in (("off", "off-off"), ("T", "off-hard"), ("both", "hard-hard"), ("classical", "classical")): cmp(f"{n} at base / off self-tuned", S4, a, None, ("near", "all"), eb=own)
+    cmp("four or more temperatures T / off", S4, "off-hard", "off-off", ("near", "all"))
+sp = {c: [(r["group"], *r["id"], float(np.std(np.log10(np.maximum(r["r"][c]["E_seeds"], 1e-6))))) for r in M] for c in ("off-off", "off-pen", "off-hard", "hard-hard")}; O["seed spread"] = {c: share(x) for c, x in sp.items()}
 # process quantities
 Z = L("results/process_*.jsonl")
 if len(Z) == 676:
@@ -70,6 +90,11 @@ if len(Z) == 676:
         for n, a in (("both", "hard-hard"), ("T", "off-hard")): cmp(f"low pressure, no offset {n} / classical", W, None, None, ea=lambda r: lo_[tuple(r["id"])][a], eb=lambda r: r["r"]["classical"]["low"]); cmp(f"low pressure, no offset {n} / with offset", W, None, None, ea=lambda r: lo_[tuple(r["id"])][a], eb=lambda r: r["r"][a]["low"])
     O["low"] = dict(tasks=len(W), groups=len({r["group"] for r in W}))
     U = [r for r in Z if r["swing"] is not None and r["swing"] > .02]; H = [r for r in Z if r["Q"] is not None and 5 < r["Q"] < 200 and "Q" in r["r"]["off-off"]]; O["swing"], O["Q"] = dict(tasks=len(U), groups=len({r["group"] for r in U})), dict(tasks=len(H), groups=len({r["group"] for r in H}), median=float(np.median([r["Q"] for r in H])))
+    diff = lambda S, f, a, b: (lambda d: [float(d.mean()), *map(float, v.interval(d, .95))])(v.groups([(r["group"], *r["id"], float(f(r, a)) - float(f(r, b))) for r in S]))
+    f20, wrong, qv = (lambda r, k: abs(r["r"][k]["swing"] / r["swing"] - 1) < .2), (lambda r, k: r["r"][k]["swing"] < 0), (lambda r, k: r["r"][k]["Q"] if r["r"][k].get("Q") is not None else np.inf); far10 = lambda r, k: not abs(qv(r, k) - r["Q"]) < 10
+    UA = [r for r in Z if r["swing"]]; HA = [r for r in Z if r["Q"] is not None and "Q" in r["r"]["off-off"]]; bad = lambda r, k: r["r"][k]["swing"] * r["swing"] < 0
+    O["process checks"] = dict(swing_classical=diff(U, f20, "off-hard", "classical"), heat_classical=diff(H, far10, "off-hard", "classical"), heat_all=dict(tasks=len(HA), diff=diff(HA, far10, "off-hard", "off-off"), **{k: share([(r["group"], *r["id"], float(far10(r, k))) for r in HA]) for k in ("off-off", "off-hard")}),
+                               swing_all=dict(tasks=len(UA), diff=diff(UA, bad, "off-hard", "off-off"), **{k: share([(r["group"], *r["id"], float(bad(r, k))) for r in UA]) for k in ("off-off", "off-hard")}), low_near=sum("low" in r["r"]["off-off"] and not far(I[tuple(r["id"])]) for r in Z), low_far=sum("low" in r["r"]["off-off"] and far(I[tuple(r["id"])]) for r in Z))
     for k in Z[0]["r"]:
         e = lambda r: abs(r["r"][k]["swing"] / r["swing"] - 1); O["swing"][k] = dict(within20=share([(r["group"], *r["id"], float(e(r) < .2)) for r in U]), within50=share([(r["group"], *r["id"], float(e(r) < .5)) for r in U]), wrong_sign=share([(r["group"], *r["id"], float(r["r"][k]["swing"] < 0)) for r in U]))
         z = lambda r: r["r"][k]["Q"] if r["r"][k]["Q"] is not None else np.inf; O["Q"][k] = dict(negative=share([(r["group"], *r["id"], float(z(r) < 0)) for r in H]), off10=share([(r["group"], *r["id"], float(not abs(z(r) - r["Q"]) < 10)) for r in H]), median_abs=float(np.median([abs(z(r) - r["Q"]) for r in H])))

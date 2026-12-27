@@ -1382,5 +1382,53 @@
   "page": "297-307",
   "year": 1989,
   "type": "journal-article"
+ },
+ "10.1021/acs.jpcb.5c05384": {
+  "title": "Prediction of Methane Adsorption Isotherms in Metal–Organic Frameworks by Neural Networks: Two-Dimensional Energy Gradient Feature and Masked Learning Mechanism",
+  "authors": [
+   [
+    "Dong",
+    "Meng-en"
+   ],
+   [
+    "Wu",
+    "Xuanjun"
+   ],
+   [
+    "Cai",
+    "Weiquan"
+   ]
+  ],
+  "journal": "J. Phys. Chem. B",
+  "full": "The Journal of Physical Chemistry B",
+  "volume": "129",
+  "issue": "43",
+  "page": "11333-11349",
+  "year": 2025,
+  "type": "journal-article"
+ },
+ "10.1007/s10450-020-00206-7": {
+  "title": "Coupled gravimetric, manometric and calorimetric study of CO2, N2 and CH4 adsorption on zeolites for the assessment of classical equilibrium models",
+  "authors": [
+   [
+    "Orsikowsky-Sanchez",
+    "Alejandro"
+   ],
+   [
+    "Plantier",
+    "Frédéric"
+   ],
+   [
+    "Miqueu",
+    "Christelle"
+   ]
+  ],
+  "journal": "Adsorption",
+  "full": "Adsorption",
+  "volume": "26",
+  "issue": "7",
+  "page": "1137-1152",
+  "year": 2020,
+  "type": "journal-article"
  }
 }

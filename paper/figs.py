@@ -28,7 +28,7 @@ G = lambda r: np.log10(r["r"]["off-hard"]["E"] / r["r"]["off-off"]["E"]); rows =
 def pick(cond, at):
     q = sorted((k for k in rows if cond(k)), key=lambda k: G(rows[k])); return q[int(at * len(q))]   # sorted from the largest gain
 brk = lambda k: V[k]["r"]["off-off"]["T"] > .01
-ex = [pick(lambda k: not brk(k), .5), pick(brk, .5), pick(brk, .1)]
+ex = [pick(lambda k: not brk(k), .5), pick(brk, .5), pick(lambda k: brk(k) and rows[k]["step"] >= 1, .5)]
 unit = {(s["doi"], s["material"], s["gas"]): s["unit"] for s in json.load(open("results/screen_all.json", encoding="utf-8"))["sets"]}
 import re
 chem = lambda x: re.sub(r"(?<=[A-Za-z)])(\d+)", r"$_{\1}$", x) if re.match(r"^[A-Z][a-z]?\d?\(", x) else x
@@ -64,7 +64,7 @@ def sub(cond, a="off-hard", b="off-off"):
     d = v.groups([(r["group"], *r["id"], np.log10(r["r"][a]["E"] / r["r"][b]["E"])) for r in M if cond(r)]); lo, hi = v.interval(d, .95); return dict(R=10 ** d.mean(), R95=[10 ** lo, 10 ** hi], n=len(d))
 bars = [("breaks\nthe rule", sub(lambda r: V[tuple(r["id"])]["r"]["off-off"]["T"] > .01)), ("obeys\nthe rule", sub(lambda r: V[tuple(r["id"])]["r"]["off-off"]["T"] <= .01)), ("3 tempe-\nratures", sub(lambda r: r["n_T"] == 3 and r["step"] < 1)), ("more\nthan 3", sub(lambda r: r["n_T"] > 3 and r["step"] < 1))]
 for i, (l, x) in enumerate(bars): ax[1].errorbar(i + .3 * (i > 1), x["R"], yerr=[[x["R"] - x["R95"][0]], [x["R95"][1] - x["R"]]], fmt="o", color=HARD, ms=5, capsize=2, lw=1.2)
-ax[1].axhline(1, color="k", lw=.7); ax[1].set_xticks([0, 1, 2.3, 3.3]); ax[1].set_xticklabels([b[0] for b in bars], fontsize=6.6); ax[1].set_ylabel("Error ratio R,\nguaranteed / no rule"); ax[1].set_ylim(.45, 1.22); ax[1].text(.5, 1.13, "free model", ha="center", fontsize=7); ax[1].text(2.8, 1.13, "measured, near", ha="center", fontsize=7)
+ax[1].axhline(1, color="k", lw=.7); ax[1].set_xticks([0, 1, 2.3, 3.3]); ax[1].set_xticklabels([b[0] for b in bars], fontsize=6.6); ax[1].set_ylabel("Error ratio R,\nguaranteed / no rule"); ax[1].set_ylim(.45, 1.22); ax[1].text(.5, 1.13, "free network", ha="center", fontsize=7); ax[1].text(2.8, 1.13, "measured, near", ha="center", fontsize=7)
 for c, col, ls, l in (("off-off", FREE, "--", "no rule"), ("off-pen", PEN, "-.", "penalised"), ("off-hard", HARD, "-", "guaranteed"), ("classical", CLA, ":", "classical")):
     e = np.sort([r["r"][c]["E"] for r in M]); ax[2].plot(e, 100 * (1 - np.arange(len(e)) / len(e)), ls, color=col, lw=1.3, label=l)
 ax[2].set_xscale("log"); ax[2].set_xlim(.1, 1); ax[2].set_ylim(0, 32); ax[2].set_xticks([.1, .2, .5, 1]); ax[2].set_xticklabels(["0.1", "0.2", "0.5", "1"]); ax[2].minorticks_off(); ax[2].set_xlabel("Error E"); ax[2].set_ylabel("Tasks with a larger error (%)"); ax[2].legend(fontsize=6.5); [tag(a, s, -.3) for a, s in zip(ax, "abc")]; save(f, "fig_why")
@@ -75,10 +75,10 @@ nm = {"primary": "main analysis", "single seeds": "single starts, no median", "c
 for a, w in zip(ax, ("far", "near")): forest(a, [((nm[k] + " " if w == "far" else "") + f"({S[f'{k} | rule T guaranteed / off | {w}']['groups']})", S[f"{k} | rule T guaranteed / off | {w}"], HARD, "o") for k in vs], (.5, 1.3)); a.set_title(w, fontsize=8.5, fontweight="bold")
 save(f, "fig_robust"); print(info); print({k: (round(x["R"], 2), np.round(x["R95"], 2).tolist(), x["n"]) for k, x in bars})
 B, K = json.load(open("results/baselines.json")), json.load(open("results/added.json")); W2 = (("far", "o"), ("near", "s"))
-f, ax = plt.subplots(1, 2, figsize=(7.2, 3.5), gridspec_kw=dict(wspace=.5))
-fm = [("sips1", "one-site Sips"), ("toth", "Toth"), ("lang2", "dual-site Langmuir"), ("lang1", "one-site Langmuir"), ("aicc", "chosen by AICc")]
+f, ax = plt.subplots(1, 2, figsize=(7.2, 4.6), gridspec_kw=dict(wspace=.5))
+fm = [("sips2_r0", "two-site Sips, $\\mu=0$"), ("sips2_r4", "two-site Sips, $\\mu=10^{-4}$"), ("lang2_r0", "dual-site Langmuir, $\\mu=0$"), ("lang2_r4", "dual-site Langmuir, $\\mu=10^{-4}$"), ("sips1_r4", "one-site Sips, $\\mu=10^{-4}$"), ("toth_r4", "Toth, $\\mu=10^{-4}$"), ("lang1_r4", "one-site Langmuir, $\\mu=10^{-4}$"), ("aicc", "chosen by AICc, $\\mu=0$")]
 for a, c, l, k in ((ax[0], "off", "Network without rules", FREE), (ax[1], "both", "Network with both rules", HARD)):
-    r = [(f"{n}, {w}" if c == "off" else "", K[f"{c} / {q} | {w}"] if q != "classical" else P_(f"{c} / classical", w), k, m) for q, n in [("classical", "two-site Sips")] + fm for w, m in W2]
+    r = [(f"{n}, {w}" if c == "off" else "", K[f"{c} / {q} | {w}"] if q != "classical" else P_(f"{c} / classical", w), k, m) for q, n in [("classical", "two-site Sips, planned fit")] + fm for w, m in W2]
     forest(a, r, (.55, 1.45)); a.set_title(l, fontsize=8.5, fontweight="bold"); a.set_xlabel("Error ratio $R$, network / formula")
 save(f, "fig_formulas")
 f, ax = plt.subplots(figsize=(4.6, 2.2)); forest(ax, [(f"{l}, {w}", B[f"{c} / clausius | {w}"], col, m) for c, l, col in (("off-off", "network, no rule", FREE), ("off-hard", "network, temperature rule", HARD), ("classical", "two-site Sips formula", CLA)) for w, m in W2], (.75, 1.5)); save(f, "fig_textbook")

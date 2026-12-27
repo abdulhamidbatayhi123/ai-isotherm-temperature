@@ -31,6 +31,9 @@ Exploratory, found after the results: where the free model breaks rule T (162 of
 - Rule T against rule P directly: 0.95 [0.84, 1.04] FAR, 0.94 [0.88, 1.02] NEAR: not separated.
 - Settings (scripts/sensitivity.py): gain FAR 9 % at 50 iterations, 18 % at 100 (frozen), 30 % at 200, 39 % at 400; none at mu = 1e-2. With both rules the error changes by less than 1 % from 50 to 400.
 - Penalty weight: violations 21 % (0.01), 8 % (1, frozen), 1 % (100); at 100 the FAR error against the guarantee is 1.13 [1.03, 1.36].
-- Formulas (scripts/formulas.py): both rules / dual-site Langmuir 0.70 FAR, 0.82 NEAR; level with two-site Sips NEAR.
+- Formulas (scripts/formulas_same.py): both rules / dual-site Langmuir 0.71 FAR, 0.83 NEAR without regularisation of the formula, 0.84 [0.72, 0.92] and 0.91 [0.83, 0.98] with the network's own.
+- Two-site Sips: level NEAR in every fit. FAR 0.87 [0.61, 0.99] planned fit (one group decides, not claimed), 0.76 [0.54, 0.88] without and 0.80 [0.63, 0.92] with regularisation.
+- Free network choosing its own setting on a hidden training temperature (scripts/validate_free.py, 126 sets, 49 groups): no better than the frozen setting; guaranteed / self-tuned 0.87 [0.75, 1.02], not resolved.
+- Swing with the wrong sign: 8 -> 2 % where the measured swing exceeds 2 % of the largest uptake; over all tasks 11 -> 8 %, not resolved.
 - Process quantities (scripts/process.py, low_pressure.py): heat off by > 10 kJ/mol 36 -> 20 % of tasks; below 10 % uptake the offset c costs accuracy.
 - FAR and NEAR are confounded with the number of temperatures (212 of 219 FAR tasks have three) and with the hidden side (177 hide the coldest).
