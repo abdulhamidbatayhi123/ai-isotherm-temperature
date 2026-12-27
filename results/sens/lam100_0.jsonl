@@ -1,0 +1,136 @@
+{"id": ["10.1002/adfm.200600944|NIST-MATDB-7fdf5997d47b59af2318c9cf774e49ca|Benzene", "high"], "group": 41, "r": {"off-pen": {"E": 0.048957904218726415, "T": 0.0, "top": 0.4589705315649669}}}
+{"id": ["10.1002/adfm.200600944|NIST-MATDB-7fdf5997d47b59af2318c9cf774e49ca|Dimethyl ether", "low"], "group": 41, "r": {"off-pen": {"E": 0.039161973749045495, "T": 0.0, "top": 1.081217107339688}}}
+{"id": ["10.1002/adfm.200600944|NIST-MATDB-7fdf5997d47b59af2318c9cf774e49ca|N-Hexane", "high"], "group": 41, "r": {"off-pen": {"E": 0.05351078872514227, "T": 0.0, "top": 0.65024409526859}}}
+{"id": ["10.1002/adfm.200800058|NIST-MATDB-98261e1cacd11dbc66fdc2910f2226ce|1-Butanol", "low"], "group": 56, "r": {"off-pen": {"E": 0.08429270426179601, "T": 0.0, "top": 1.1945037485289274}}}
+{"id": ["10.1002/adfm.200800058|NIST-MATDB-98261e1cacd11dbc66fdc2910f2226ce|Ethanol", "high"], "group": 56, "r": {"off-pen": {"E": 0.03527121324177361, "T": 0.0, "top": 0.1518934283803339}}}
+{"id": ["10.1002/adfm.200800058|NIST-MATDB-98261e1cacd11dbc66fdc2910f2226ce|Methanol", "low"], "group": 56, "r": {"off-pen": {"E": 0.04039676119813662, "T": 0.0, "top": 1.0433094228608428}}}
+{"id": ["10.1002/ceat.201300046|NIST-MATDB-20d7aa36608e434d9344bab88bf808f4|Carbon Dioxide", "high"], "group": 3, "r": {"off-pen": {"E": 0.006357158041143203, "T": 0.0, "top": 0.4035077406185352}}}
+{"id": ["10.1002/chem.200902104|NIST-MATDB-6afecfa2ea127a837cdccaf9ad231fe5|Carbon Dioxide", "low"], "group": 29, "r": {"off-pen": {"E": 0.06924326690179695, "T": 0.0, "top": 1.2686056897871552}}}
+{"id": ["10.1002/chem.201002818|NIST-MATDB-a913314565a8850d65ecf76b10569999|Carbon Dioxide", "high"], "group": 63, "r": {"off-pen": {"E": 0.0029572833807543024, "T": 0.0, "top": 0.5011199268584792}}}
+{"id": ["10.1002/cite.201300063|NIST-MATDB-7746cb1f97a8094bf4bceb8ceb76355b|Oxygen", "low"], "group": 38, "r": {"off-pen": {"E": 0.03334886783697366, "T": 0.0, "top": 0.974988436385942}}}
+{"id": ["10.1002/cssc.201700657|NIST-MATDB-8cae84fb784881ac1d577dea3d006c4e|1-butene", "high"], "group": 104, "r": {"off-pen": {"E": 0.28278692493661517, "T": 0.0, "top": 0.7308616867004882}}}
+{"id": ["10.1002/cssc.201700657|NIST-MATDB-8cae84fb784881ac1d577dea3d006c4e|Trans-2-Butene", "low"], "group": 104, "r": {"off-pen": {"E": 0.48537804748853863, "T": 0.0, "top": 2.1714073812652366}}}
+{"id": ["10.1002/slct.201601095|NIST-MATDB-775250b0154475da1a9521dd991a76d6|Ethane", "high"], "group": 107, "r": {"off-pen": {"E": 0.018421655084048704, "T": 0.0, "top": 0.8043498337918215}}}
+{"id": ["10.1002/slct.201601095|NIST-MATDB-8b2f5bfff597fd6ac1507365a3732a97|Ethene", "low"], "group": 107, "r": {"off-pen": {"E": 0.05392440582657944, "T": 0.0, "top": 1.1907486208956928}}}
+{"id": ["10.1006/jcis.1998.5733|NIST-MATDB-024028219ad4a29635e01012098fb479|Nitrogen", "high"], "group": 0, "r": {"off-pen": {"E": 0.10782251962676706, "T": 0.0, "top": 0.8512177974869943}}}
+{"id": ["10.1007/bf02495483|NIST-MATDB-bb0785eb8d3dbeb2bf7d5afe090b801e|Methane", "low"], "group": 79, "r": {"off-pen": {"E": 0.15998068441098057, "T": 0.0, "top": 0.84411965386853}}}
+{"id": ["10.1007/s10450-005-6043-z|NIST-MATDB-95a3b439f33c756c9b0853e80f803fd1|Methane", "high"], "group": 55, "r": {"off-pen": {"E": 0.07966837501781206, "T": 0.0, "top": 0.7049759604863435}}}
+{"id": ["10.1007/s10450-007-9101-x|NIST-MATDB-6e957f954c53fdb58089b9c1c783bb4c|Propene", "low"], "group": 68, "r": {"off-pen": {"E": 0.0864498378109499, "T": 0.0, "top": 1.2913195526613779}}}
+{"id": ["10.1007/s10450-012-9423-1|NIST-MATDB-035dc75dddd00241bd76627f78cbef2d|Ethene", "high"], "group": 104, "r": {"off-pen": {"E": 0.03833032038824912, "T": 0.0, "top": 0.8429808418638453}}}
+{"id": ["10.1007/s10450-015-9658-8|NIST-MATDB-9f48f357da31792f5382f6702572a0b8|Ethene", "low"], "group": 91, "r": {"off-pen": {"E": 0.08270619918224788, "T": 0.0, "top": 1.1918790660903662}}}
+{"id": ["10.1007/s10450-015-9658-8|NIST-MATDB-d972efac2be9eeffd8056ce5efa0521d|Ethene", "high"], "group": 91, "r": {"off-pen": {"E": 0.1719617399320523, "T": 0.0, "top": 0.3695599566514288}}}
+{"id": ["10.1007/s10450-016-9821-x|NIST-MATDB-4f5fa4f7e08d36a88816f0922f489ad8|Methane", "low"], "group": 100, "r": {"off-pen": {"E": 0.013563122192337655, "T": 0.0, "top": 1.220809214340257}}}
+{"id": ["10.1007/s10450-016-9821-x|NIST-MATDB-ec90abc80afc6ffe95701251c71c369a|Carbon Dioxide", "high"], "group": 100, "r": {"off-pen": {"E": 0.014296466171175193, "T": 0.0, "top": 0.787249429879523}}}
+{"id": ["10.1007/s10450-016-9821-x|NIST-MATDB-ed378ba79d73d835787346e39b9002d6|Carbon Dioxide", "low"], "group": 100, "r": {"off-pen": {"E": 0.02275508821021095, "T": 0.0, "top": 1.0555667294237432}}}
+{"id": ["10.1007/s10450-017-9894-1|NIST-MATDB-a901b7748b538fe82ba7db946cf7a879|Methane", "high"], "group": 62, "r": {"off-pen": {"E": 0.005552099917929075, "T": 0.00021450161673759738, "top": 0.17671473234651397}}}
+{"id": ["10.1007/s10450-018-00004-2|NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f|Carbon Dioxide", "low"], "group": 104, "r": {"off-pen": {"E": 0.028175116501338936, "T": 0.0, "top": 1.0778544101926162}}}
+{"id": ["10.1007/s10450-018-9933-6|NIST-MATDB-3e23c285dfd1413564b307d1a0f09d49|Methane", "high"], "group": 13, "r": {"off-pen": {"E": 0.018695163554427262, "T": 0.0, "top": 0.6923780478699888}}}
+{"id": ["10.1007/s10450-018-9935-4|NIST-MATDB-eb5c3289f8316967d80760beb1d20adc|Isooctane", "low"], "group": 99, "r": {"off-pen": {"E": 0.09761391139610329, "T": 0.0, "top": 1.068061011704131}}}
+{"id": ["10.1007/s10450-019-00086-6|NIST-MATDB-cbc2904d2251b5c41242d7f9e24771b9|Hydrogen", "high"], "group": 88, "r": {"off-pen": {"E": 0.02696959069849221, "T": 0.0, "top": 0.6592074063096676}}}
+{"id": ["10.1007/s10450-019-00086-6|NIST-MATDB-cbc2904d2251b5c41242d7f9e24771b9|Nitrogen", "low"], "group": 88, "r": {"off-pen": {"E": 0.009137977604694507, "T": 0.0, "top": 1.263650298661577}}}
+{"id": ["10.1007/s10450-019-00118-1|NIST-MATDB-b89321f89e11dc76b6c7bd4f26d45f15|Carbon Dioxide", "high"], "group": 78, "r": {"off-pen": {"E": 0.015131693021553136, "T": 0.0, "top": 0.28261207261928056}}}
+{"id": ["10.1007/s10450-019-00162-x|NIST-MATDB-31605b288bc8e7bd41b9097396702439|Nitrogen", "low"], "group": 8, "r": {"off-pen": {"E": 0.025857916256337075, "T": 0.0, "top": 1.2466622109642427}}}
+{"id": ["10.1007/s10450-020-00199-3|NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f|Water", "high"], "group": 104, "r": {"off-pen": {"E": 0.0779901850615993, "T": 0.0, "top": 0.6511205092296687}}}
+{"id": ["10.1007/s10450-020-00205-8|NIST-MATDB-862496b2ec4b169d0de5b9af8527aa18|Carbon monoxide", "low"], "group": 45, "r": {"off-pen": {"E": 0.08247528036629036, "T": 0.0, "top": 1.313238482630772}}}
+{"id": ["10.1007/s10450-020-00206-7|NIST-MATDB-035dc75dddd00241bd76627f78cbef2d|Carbon Dioxide", "high"], "group": 104, "r": {"off-pen": {"E": 0.028535169715789857, "T": 0.0, "top": 0.7974626812628621}}}
+{"id": ["10.1007/s10450-020-00206-7|NIST-MATDB-081a0818678716f502aee0b58ac1b30a|Carbon Dioxide", "low"], "group": 104, "r": {"off-pen": {"E": 0.11238504404490374, "T": 0.0, "top": 1.471608432898563}}}
+{"id": ["10.1007/s10450-020-00206-7|NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f|Nitrogen", "high"], "group": 104, "r": {"off-pen": {"E": 0.17461312454637362, "T": 0.0, "top": 0.6073379130877057}}}
+{"id": ["10.1007/s10450-020-00206-7|NIST-MATDB-dc8e07418122ab23781118b30627e7d3|Nitrogen", "low"], "group": 104, "r": {"off-pen": {"E": 0.2774128878156851, "T": 0.0, "top": 1.2474908992192533}}}
+{"id": ["10.1007/s10450-020-00283-8|NIST-MATDB-6ba4b78d77cca6abf50ec0c98a19966a|Water", "high"], "group": 30, "r": {"off-pen": {"E": 0.1366958383658335, "T": 0.0, "top": 0.127537797652872}}}
+{"id": ["10.1007/s10450-020-00296-3|NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f|Carbon Dioxide", "low"], "group": 104, "r": {"off-pen": {"E": 0.014243546805563338, "T": 0.0, "top": 1.032220491070023}}}
+{"id": ["10.1007/s10450-021-00312-0|NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f|Nitrogen", "high"], "group": 104, "r": {"off-pen": {"E": 0.038755164748197325, "T": 0.0, "top": 0.5039783235298922}}}
+{"id": ["10.1007/s10450-022-00361-z|NIST-MATDB-b2cbe7a27aa1570f2ff2c04b82289f25|Carbon Dioxide", "low"], "group": 73, "r": {"off-pen": {"E": 0.002237158717171786, "T": 0.0, "top": 1.1960337537303614}}}
+{"id": ["10.1007/s10934-012-9612-z|NIST-MATDB-1b85b1862d4e9cc2e0f46d0e2698ab79|P-Xylene", "high"], "group": 2, "r": {"off-pen": {"E": 0.09853640205367349, "T": 0.00021426909271704542, "top": 0.5376575492409537}}}
+{"id": ["10.1016/0009-2509(83)80087-6|NIST-MATDB-035dc75dddd00241bd76627f78cbef2d|Nitrogen", "low"], "group": 104, "r": {"off-pen": {"E": 0.044945024580944966, "T": 0.0, "top": 1.1824430449910899}}}
+{"id": ["10.1016/j.carbon.2013.10.081|NIST-MATDB-5442cdd93ee8028ce1e8b57896f7a844|Carbon monoxide", "high"], "group": 18, "r": {"off-pen": {"E": 0.04710503929370384, "T": 0.0, "top": 0.6144306722037938}}}
+{"id": ["10.1016/j.cattod.2012.08.014|NIST-MATDB-297b4922646460cb60675413e5cb837b|Carbon Dioxide", "low"], "group": 110, "r": {"off-pen": {"E": 0.14663457757791318, "T": 0.0, "top": 1.468921431152501}}}
+{"id": ["10.1016/j.cej.2010.07.041|NIST-MATDB-991daf7313251e7e607e2bab2da57e33|N-propane", "high"], "group": 57, "r": {"off-pen": {"E": 0.05295122409204752, "T": 0.0, "top": 0.8711756252349918}}}
+{"id": ["10.1016/j.cej.2012.04.071|NIST-MATDB-e23e0f3921a269533d74caae8c5a12bf|Carbon Dioxide", "low"], "group": 97, "r": {"off-pen": {"E": 98.59100119547044, "T": 0.0031275551111729083, "top": 0.9746546206045905}}}
+{"id": ["10.1016/j.cej.2014.09.123|NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f|Nitrogen", "high"], "group": 104, "r": {"off-pen": {"E": 0.07817118331758117, "T": 0.0, "top": 0.8060896051666442}}}
+{"id": ["10.1016/j.cej.2014.09.123|NIST-MATDB-f29882182db86fed33f1592eb84038f5|Sulfur Hexafluoride", "low"], "group": 104, "r": {"off-pen": {"E": 0.15968161188121496, "T": 0.0, "top": 1.4406031104263752}}}
+{"id": ["10.1016/j.cej.2015.04.087|NIST-MATDB-e8a1a82c4fe2ad952d1c107156f780f2|Sulfur Hexafluoride", "high"], "group": 104, "r": {"off-pen": {"E": 0.014423843039957605, "T": 0.0, "top": 0.672805226827612}}}
+{"id": ["10.1016/j.ces.2014.07.008|NIST-MATDB-775250b0154475da1a9521dd991a76d6|Methane", "low"], "group": 107, "r": {"off-pen": {"E": 0.061387127207256954, "T": 0.0, "top": 1.0903925303098592}}}
+{"id": ["10.1016/j.ces.2014.08.039|NIST-MATDB-ab995b569e3eef266e371252ec189e8b|Carbon monoxide", "high"], "group": 65, "r": {"off-pen": {"E": 0.0068427714292236905, "T": 0.0, "top": 0.5140659116684301}}}
+{"id": ["10.1016/j.ces.2014.10.028|NIST-MATDB-1b5c20248717ca46ef341e3c5f2c1f30|Carbon Dioxide", "low"], "group": 1, "r": {"off-pen": {"E": 0.08894553608880006, "T": 6.997284491805367e-05, "top": 1.3268349665118886}}}
+{"id": ["10.1016/j.energy.2014.11.022|NIST-MATDB-e23e0f3921a269533d74caae8c5a12bf|Ethanol", "high"], "group": 97, "r": {"off-pen": {"E": 0.030021734392308822, "T": 0.0, "top": 0.9234891927087688}}}
+{"id": ["10.1016/j.fluid.2016.09.008|NIST-MATDB-b2cbe7a27aa1570f2ff2c04b82289f25|N-propane", "low"], "group": 73, "r": {"off-pen": {"E": 0.05215437702817306, "T": 0.0, "top": 1.0165155595239241}}}
+{"id": ["10.1016/j.fuproc.2015.10.038|NIST-MATDB-6e06b600852a831d878e281ae41a7d6d|Methane", "high"], "group": 34, "r": {"off-pen": {"E": 0.009847939686963946, "T": 0.0, "top": 0.6990838430809816}}}
+{"id": ["10.1016/j.jcis.2011.06.047|NIST-MATDB-b142150d6b54a92cea0bc0d437973f06|Ethene", "low"], "group": 71, "r": {"off-pen": {"E": 0.05299724712876213, "T": 0.0, "top": 0.9953803513023285}}}
+{"id": ["10.1016/j.jct.2018.06.009|NIST-MATDB-91e6017ce2073e123992c958a96dfbc3|Nitrogen", "high"], "group": 51, "r": {"off-pen": {"E": 0.0036605975040884422, "T": 0.0, "top": 0.3122896693421476}}}
+{"id": ["10.1016/j.micromeso.2011.06.024|NIST-MATDB-991daf7313251e7e607e2bab2da57e33|N-propane", "low"], "group": 57, "r": {"off-pen": {"E": 0.052063716720877735, "T": 0.0, "top": 1.1382306018204502}}}
+{"id": ["10.1016/j.micromeso.2014.02.016|NIST-MATDB-8cae84fb784881ac1d577dea3d006c4e|Methane", "high"], "group": 104, "r": {"off-pen": {"E": 0.15321594142348277, "T": 0.0, "top": 0.27368367675116756}}}
+{"id": ["10.1016/j.micromeso.2014.03.022|NIST-MATDB-1ce14eb3e9cae7c5664342ced717c6d0|Carbon Dioxide", "low"], "group": 33, "r": {"off-pen": {"E": 0.1738284166377172, "T": 0.0, "top": 1.4336663212743095}}}
+{"id": ["10.1016/j.micromeso.2014.03.022|NIST-MATDB-1ce14eb3e9cae7c5664342ced717c6d0|Methane", "high"], "group": 33, "r": {"off-pen": {"E": 0.041308060982593035, "T": 0.0, "top": 0.4874818977609626}}}
+{"id": ["10.1016/j.micromeso.2014.03.022|NIST-MATDB-1ce14eb3e9cae7c5664342ced717c6d0|N-propane", "low"], "group": 33, "r": {"off-pen": {"E": 0.027401181382904045, "T": 0.0, "top": 1.0639986938622954}}}
+{"id": ["10.1016/j.micromeso.2014.03.022|NIST-MATDB-6e0014114e24ab8e83b8782e3c9ed523|Carbon Dioxide", "high"], "group": 33, "r": {"off-pen": {"E": 0.016096834637823042, "T": 0.0, "top": 0.34896089929130525}}}
+{"id": ["10.1016/j.micromeso.2014.03.022|NIST-MATDB-6e0014114e24ab8e83b8782e3c9ed523|Ethene", "low"], "group": 33, "r": {"off-pen": {"E": 0.03605784915008525, "T": 0.0, "top": 1.4770352915606746}}}
+{"id": ["10.1016/j.micromeso.2014.03.022|NIST-MATDB-6e0014114e24ab8e83b8782e3c9ed523|N-propane", "high"], "group": 33, "r": {"off-pen": {"E": 0.024093890321169213, "T": 0.0, "top": 0.7721213466744464}}}
+{"id": ["10.1016/j.micromeso.2016.12.015|NIST-MATDB-370bba64762a1df97a9bc00ef4e9611f|Carbon Dioxide", "low"], "group": 84, "r": {"off-pen": {"E": 0.06610717005407425, "T": 0.0, "top": 1.2737133690022993}}}
+{"id": ["10.1016/j.seppur.2012.10.009|NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f|Propene", "high"], "group": 104, "r": {"off-pen": {"E": 0.12832685408356592, "T": 0.0, "top": 0.9212598533950564}}}
+{"id": ["10.1016/j.seppur.2017.03.036|NIST-MATDB-62df1ce09c126da2a0753b6c5e4da27b|Methane", "low"], "group": 24, "r": {"off-pen": {"E": 0.022591756350287037, "T": 0.0, "top": 1.6594574437465406}}}
+{"id": ["10.1016/j.seppur.2021.119917|NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f|Carbon Dioxide", "high"], "group": 104, "r": {"off-pen": {"E": 0.038708656882650905, "T": 0.0, "top": 0.7448289110905403}}}
+{"id": ["10.1016/j.supflu.2016.01.008|NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f|Carbon Dioxide", "low"], "group": 104, "r": {"off-pen": {"E": 0.04060690939979294, "T": 0.0, "top": 0.9921245882869636}}}
+{"id": ["10.1016/s0167-2991(08)80275-3|NIST-MATDB-991daf7313251e7e607e2bab2da57e33|Isobutene", "high"], "group": 57, "r": {"off-pen": {"E": 0.012067599322937684, "T": 0.0, "top": 0.9317958459129407}}}
+{"id": ["10.1016/s1387-1811(02)00428-6|NIST-MATDB-ae8d8ff1beb21b72d00e6d08b9ccda5e|1,1,2-Trichloroethene", "low"], "group": 67, "r": {"off-pen": {"E": 0.012147873659789959, "T": 0.0, "top": 1.0747408705803247}}}
+{"id": ["10.1021/acs.chemmater.8b04683|NIST-MATDB-864fdb8e089d4fb59dbfe1d0ebcead9c|Methane", "high"], "group": 46, "r": {"off-pen": {"E": 0.048228009328571096, "T": 0.0, "top": 0.3417460668366734}}}
+{"id": ["10.1021/acs.energyfuels.5b00975|NIST-MATDB-62cac39e7df6723d237dfb0c4bd20985|Methane", "low"], "group": 23, "r": {"off-pen": {"E": 0.01080465767515313, "T": 0.0, "top": 1.1537826152139237}}}
+{"id": ["10.1021/acs.energyfuels.7b02671|NIST-MATDB-d5d85c36970e85d96281f49547769c72|Nitrogen", "high"], "group": 89, "r": {"off-pen": {"E": 0.0045532295226753386, "T": 0.0, "top": 0.2967872148450129}}}
+{"id": ["10.1021/acs.iecr.0c05067|NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f|Nitrogen", "low"], "group": 104, "r": {"off-pen": {"E": 0.09331752188054804, "T": 0.0, "top": 1.433015880408493}}}
+{"id": ["10.1021/acs.iecr.6b03139|NIST-MATDB-43bd1af63d46e8c9c904a5e9727c544f|Ethanol", "high"], "group": 15, "r": {"off-pen": {"E": 0.013392172955572941, "T": 0.0, "top": 0.9709002310884485}}}
+{"id": ["10.1021/acs.iecr.7b00229|NIST-MATDB-810f774ed06a6416ba74c19ba4d8d6c9|Carbon monoxide", "low"], "group": 47, "r": {"off-pen": {"E": 0.009878050541468092, "T": 0.0, "top": 1.0028412033087606}}}
+{"id": ["10.1021/acs.iecr.7b00229|NIST-MATDB-810f774ed06a6416ba74c19ba4d8d6c9|Nitrogen", "high"], "group": 47, "r": {"off-pen": {"E": 0.015471456297996351, "T": 0.0, "top": 0.5919901836254832}}}
+{"id": ["10.1021/acs.iecr.7b00229|NIST-MATDB-8a8f6b8befba091e13b80a67b12a16d1|Carbon monoxide", "low"], "group": 47, "r": {"off-pen": {"E": 0.015570257882740851, "T": 0.0, "top": 1.1972810600088017}}}
+{"id": ["10.1021/acs.iecr.7b00229|NIST-MATDB-8a8f6b8befba091e13b80a67b12a16d1|Nitrogen", "high"], "group": 47, "r": {"off-pen": {"E": 0.014900597297985624, "T": 0.0, "top": 0.6010021350653572}}}
+{"id": ["10.1021/acs.iecr.7b01536|NIST-MATDB-b2dc02871a66ac38e4b195796cf3e00b|Ethene", "low"], "group": 74, "r": {"off-pen": {"E": 0.17439694796187186, "T": 0.0, "top": 1.8502169470811451}}}
+{"id": ["10.1021/acs.jced.1c00921|NIST-MATDB-c98fbdda40971aed0e37255955541597|2,3,3,3-Tetrafluoropropene", "high"], "group": 85, "r": {"off-pen": {"E": 0.024645923671676583, "T": 0.0, "top": 0.7653652752480158}}}
+{"id": ["10.1021/acs.jced.6b00374|NIST-MATDB-70115cb9031821a26027a4c9d98ac864|Carbon Dioxide", "low"], "group": 76, "r": {"off-pen": {"E": 0.03574671235657855, "T": 0.0, "top": 1.0461188657423515}}}
+{"id": ["10.1021/acs.jced.6b00374|NIST-MATDB-b48d99c3dda5b02ce7bc35a8b758a016|Nitrogen", "high"], "group": 76, "r": {"off-pen": {"E": 0.018097502819064647, "T": 0.0, "top": 0.4976116604736198}}}
+{"id": ["10.1021/acs.jced.6b00604|NIST-MATDB-fb877f45a8159b706491376bfb744e67|Nitrogen", "low"], "group": 111, "r": {"off-pen": {"E": 0.06489864005739589, "T": 0.0, "top": 1.5113055881774078}}}
+{"id": ["10.1021/acs.langmuir.5b02390|NIST-MATDB-2fe240d51711eb0a08df862a62523b78|Methane", "high"], "group": 60, "r": {"off-pen": {"E": 0.0040428986411339875, "T": 0.0, "top": 0.4114324577443399}}}
+{"id": ["10.1021/acs.langmuir.5b02390|NIST-MATDB-6879515ed690fea6c4270f2ce3f002e7|Carbon Dioxide", "low"], "group": 60, "r": {"off-pen": {"E": 0.0052110878667899815, "T": 0.0, "top": 1.5603466262046943}}}
+{"id": ["10.1021/acs.langmuir.5b02390|NIST-MATDB-a725006d4c48604d4cb358c596baabef|Methane", "high"], "group": 60, "r": {"off-pen": {"E": 0.007084680225896042, "T": 0.0, "top": 0.4641628254247695}}}
+{"id": ["10.1021/acs.langmuir.7b02686|NIST-MATDB-b76bbf3e404395a8b5d1b9ec08bf2d8f|Nitrogen", "low"], "group": 104, "r": {"off-pen": {"E": 0.015423219568714706, "T": 0.0, "top": 1.4091373045219666}}}
+{"id": ["10.1021/acsami.5b07953|NIST-MATDB-b326c3dbf440a20fdd9fa30b84918fb1|Methane", "high"], "group": 75, "r": {"off-pen": {"E": 0.01495416848524187, "T": 0.0, "top": 0.7453912381137664}}}
+{"id": ["10.1021/am404952z|NIST-MATDB-1ff6de109bbbb406886f1a8bdf86bedb|Carbon Dioxide", "low"], "group": 108, "r": {"off-pen": {"E": 0.04739432424637121, "T": 0.0, "top": 1.0808174785404678}}}
+{"id": ["10.1021/am404952z|NIST-MATDB-416c6a5472c887712eda9008c47df1d5|Carbon Dioxide", "high"], "group": 108, "r": {"off-pen": {"E": 0.30548320071281043, "T": 1.1575417924292175e-05, "top": 0.9842735843647683}}}
+{"id": ["10.1021/am404952z|NIST-MATDB-6d6c0b4be11df2c1d3b6d42b0b680684|Carbon Dioxide", "low"], "group": 108, "r": {"off-pen": {"E": 0.029720649039261637, "T": 0.0, "top": 1.136052706386465}}}
+{"id": ["10.1021/am404952z|NIST-MATDB-988e2344208307996bea9f6ca9fcddad|Carbon Dioxide", "high"], "group": 108, "r": {"off-pen": {"E": 0.035372010631161355, "T": 0.0, "top": 0.6693070130513864}}}
+{"id": ["10.1021/am404952z|NIST-MATDB-b101b517903573cbf3169a444440f238|Carbon Dioxide", "low"], "group": 108, "r": {"off-pen": {"E": 0.7925742037396205, "T": 0.0, "top": 1.005345965154045}}}
+{"id": ["10.1021/am404952z|NIST-MATDB-c0fbfed4724d172cf9d09810605ce826|Carbon Dioxide", "high"], "group": 108, "r": {"off-pen": {"E": 0.0224120580412298, "T": 0.0, "top": 0.7079857032939125}}}
+{"id": ["10.1021/am404952z|NIST-MATDB-d034be362e7e4dbe8326044ed97ada85|Carbon Dioxide", "low"], "group": 108, "r": {"off-pen": {"E": 0.03243922824399175, "T": 0.0, "top": 1.0925398863803761}}}
+{"id": ["10.1021/am5028346|NIST-MATDB-b2dc02871a66ac38e4b195796cf3e00b|Nitrogen", "high"], "group": 74, "r": {"off-pen": {"E": 0.12769987590725507, "T": 0.0, "top": 0.7748209371813127}}}
+{"id": ["10.1021/ic101517t|NIST-MATDB-83c9ec8ce2c66f44f5f33055468dd8fb|Methanol", "low"], "group": 43, "r": {"off-pen": {"E": 0.3542808951553529, "T": 0.0, "top": 1.019497434741844}}}
+{"id": ["10.1021/ie5006146|NIST-MATDB-1b85b1862d4e9cc2e0f46d0e2698ab79|Carbon Dioxide", "high"], "group": 2, "r": {"off-pen": {"E": 0.07171896889341402, "T": 0.0, "top": 0.5103024912599949}}}
+{"id": ["10.1021/ja01159a024|NIST-MATDB-90f0951725860967c6b057ba27a8977d|N-propane", "low"], "group": 50, "r": {"off-pen": {"E": 0.03053342282655035, "T": 0.0, "top": 1.6422210722557515}}}
+{"id": ["10.1021/jacs.5b02556|NIST-MATDB-36e6d6fa10ea3bfb7d41432cc77db300|Xenon", "high"], "group": 10, "r": {"off-pen": {"E": 0.08114665758450527, "T": 0.00611469229849837, "top": 0.9683275195092271}}}
+{"id": ["10.1021/je025636f|NIST-MATDB-99b2d1b315d9bd0b70972c5b0da4b675|R-115", "low"], "group": 58, "r": {"off-pen": {"E": 0.02713670126019209, "T": 0.0, "top": 1.086540592151736}}}
+{"id": ["10.1021/je400517c|NIST-MATDB-34bf34c35a760d32736792d000f12c45|2-Propanol", "high"], "group": 87, "r": {"off-pen": {"E": 0.034194384302799315, "T": 0.0, "top": 0.31790522692944667}}}
+{"id": ["10.1021/je400517c|NIST-MATDB-34bf34c35a760d32736792d000f12c45|Water", "low"], "group": 87, "r": {"off-pen": {"E": 0.14821326212946226, "T": 0.0, "top": 2.4472164685133166}}}
+{"id": ["10.1021/je400517c|NIST-MATDB-3bbd678da7e3b737c4373ac0e2a4e18b|Water", "high"], "group": 87, "r": {"off-pen": {"E": 0.0059549381944474875, "T": 4.7534527127357507e-05, "top": 0.0017318594781234875}}}
+{"id": ["10.1021/je400517c|NIST-MATDB-ca1adf6343498a52b1d5d36b94dccb25|Toluene", "low"], "group": 87, "r": {"off-pen": {"E": 0.04048343111241218, "T": 0.0, "top": 1.1971250804929332}}}
+{"id": ["10.1021/je700183y|NIST-MATDB-5e1799fc58eeae66f4589bc647c395d4|Nitrogen", "high"], "group": 21, "r": {"off-pen": {"E": 0.048158582783392516, "T": 0.0, "top": 0.752788077819828}}}
+{"id": ["10.1021/je7005902|NIST-MATDB-5d0728ebc1e0053aa120288307a704c8|Nitrogen", "low"], "group": 67, "r": {"off-pen": {"E": 0.06512630812587102, "T": 0.0, "top": 1.1861323318208292}}}
+{"id": ["10.1021/jp3046356|NIST-MATDB-dd648c6388274576eaa6f506d849b3f9|Carbon Dioxide", "high"], "group": 94, "r": {"off-pen": {"E": 0.005399705804710044, "T": 0.0, "top": 0.19451113512746365}}}
+{"id": ["10.1021/la1045207|NIST-MATDB-1b5c20248717ca46ef341e3c5f2c1f30|Methane", "low"], "group": 1, "r": {"off-pen": {"E": 0.0854780533457815, "T": 0.003263947784142185, "top": 0.5211046748141632}}}
+{"id": ["10.1038/nature15732|NIST-MATDB-2550464c822ab8167fa0d14bb017902e|Methane", "high"], "group": 5, "r": {"off-pen": {"E": 0.11060541293200685, "T": 0.0017194950935477266, "top": 0.3801970707300608}}}
+{"id": ["10.1038/nchem.1457|NIST-MATDB-c9b48f1b01eb70760c7d618b9ac9c937|Carbon monoxide", "low"], "group": 86, "r": {"off-pen": {"E": 0.2857915301249272, "T": 0.001032289397879138, "top": 1.6369016015650824}}}
+{"id": ["10.1038/nchem.1457|NIST-MATDB-c9b48f1b01eb70760c7d618b9ac9c937|Sulfur dioxide", "high"], "group": 86, "r": {"off-pen": {"E": 0.07541539520898438, "T": 0.0, "top": 0.9476083157660888}}}
+{"id": ["10.1039/b810574j|NIST-MATDB-775250b0154475da1a9521dd991a76d6|Carbon Dioxide", "low"], "group": 107, "r": {"off-pen": {"E": 0.019831591090098872, "T": 0.0, "top": 1.0686534217987502}}}
+{"id": ["10.1039/c2cp44436d|NIST-MATDB-55ef2bf83720982f8d98ce6a6b8da4b0|Carbon Dioxide", "high"], "group": 70, "r": {"off-pen": {"E": 0.005389574110830619, "T": 0.0, "top": 0.23262582639653662}}}
+{"id": ["10.1039/c2jm15860d|NIST-MATDB-c13650734eb64829309037d71e280fc3|Nitrogen", "low"], "group": 83, "r": {"off-pen": {"E": 0.23450151078608147, "T": 0.0, "top": 0.8908431744860874}}}
+{"id": ["10.1039/c3sc52348a|NIST-MATDB-98261e1cacd11dbc66fdc2910f2226ce|Argon", "high"], "group": 56, "r": {"off-pen": {"E": 0.023515075591623174, "T": 0.0, "top": 0.5253259785873987}}}
+{"id": ["10.1039/c4dt03183k|NIST-MATDB-db9292834bd222bebfdb169ed5de5afc|Carbon Dioxide", "low"], "group": 92, "r": {"off-pen": {"E": 0.07516734722948519, "T": 0.0, "top": 1.1977195555131828}}}
+{"id": ["10.1039/c5ra23888a|NIST-MATDB-991daf7313251e7e607e2bab2da57e33|Dichloromethane", "high"], "group": 57, "r": {"off-pen": {"E": 0.0642121874457022, "T": 0.0, "top": 0.8729781069223786}}}
+{"id": ["10.1039/c5sc01191d|NIST-MATDB-74a41ba99c5a226cbde0bc0393f310db|Carbon Dioxide", "low"], "group": 36, "r": {"off-pen": {"E": 0.24941539078723177, "T": 0.0, "top": 1.5505430980020867}}}
+{"id": ["10.1039/c5ta02357b|NIST-MATDB-75f71aa95a5f799d9f0a04c5733bfbab|Carbon Dioxide", "high"], "group": 95, "r": {"off-pen": {"E": 0.04853894298741956, "T": 0.0, "top": 0.7257420154569789}}}
+{"id": ["10.1039/c5ta02357b|NIST-MATDB-7eba5db32fe81faa4d6c608e15eae5d4|Carbon Dioxide", "low"], "group": 95, "r": {"off-pen": {"E": 0.03866496303741732, "T": 0.0, "top": 1.1184487511074694}}}
+{"id": ["10.1039/c8ce01397g|NIST-MATDB-43374620f5335bb0cb4e5c5b8f0b12b0|Carbon Dioxide", "high"], "group": 64, "r": {"off-pen": {"E": 0.032277317627541234, "T": 0.0, "top": 0.45248183234960615}}}
+{"id": ["10.1039/c8ce01397g|NIST-MATDB-9eca9de4913e6da0291b076626d9bb91|Carbon Dioxide", "low"], "group": 64, "r": {"off-pen": {"E": 0.23216273721409417, "T": 0.0, "top": 1.122385948217292}}}
+{"id": ["10.1039/c8ce01397g|NIST-MATDB-aa1b3116a47fa98e1fa9c160167a7f2b|Methane", "high"], "group": 64, "r": {"off-pen": {"E": 0.06355063511225771, "T": 0.0, "top": 0.5262020644687084}}}
+{"id": ["10.1080/01496390701512034|NIST-MATDB-5d0728ebc1e0053aa120288307a704c8|Carbon Dioxide", "low"], "group": 67, "r": {"off-pen": {"E": 0.10479371487894507, "T": 0.0, "top": 1.1557769359254502}}}
+{"id": ["10.3390/en10060827|NIST-MATDB-711a5d86d8c3d6b2444cbc4cc6215ce0|Carbon Dioxide", "high"], "group": 93, "r": {"off-pen": {"E": 0.006333561865481789, "T": 0.0, "top": 0.5651822042638369}}}
+{"id": ["10.3390/en10060827|NIST-MATDB-711a5d86d8c3d6b2444cbc4cc6215ce0|Oxygen", "low"], "group": 93, "r": {"off-pen": {"E": 0.010654221086305775, "T": 0.0, "top": 1.429619564627806}}}
+{"id": ["10.3390/en10060827|NIST-MATDB-dd54d7cacde7ac48a6f3c53b525617d7|Nitrogen", "high"], "group": 93, "r": {"off-pen": {"E": 0.0394325102389346, "T": 0.0, "top": 0.4428294331672675}}}
+{"id": ["10.3390/en10060827|NIST-MATDB-dd54d7cacde7ac48a6f3c53b525617d7|Water", "low"], "group": 93, "r": {"off-pen": {"E": 0.08252817713239463, "T": 0.0, "top": 1.0138898275433068}}}
+{"id": ["10.3390/ma10101159|NIST-MATDB-ae6259bb1e493730cebe104ab746bb64|Methane", "high"], "group": 66, "r": {"off-pen": {"E": 0.005533537960389978, "T": 8.879420804966398e-05, "top": 0.011218730139726907}}}
+{"id": ["10.5012/bkcs.2010.31.01.220|NIST-MATDB-991daf7313251e7e607e2bab2da57e33|Propene", "low"], "group": 57, "r": {"off-pen": {"E": 0.02356313667317616, "T": 0.0, "top": 1.0141269847879115}}}

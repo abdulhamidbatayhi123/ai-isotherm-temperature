@@ -87,6 +87,14 @@ sn = [("base", "main settings"), ("k2", "2 units"), ("k8", "8 units"), ("l2_1e5"
 f, ax = plt.subplots(1, 2, figsize=(7.2, 3.4), gridspec_kw=dict(wspace=.62)); sn = [x for x in sn if f"{x[0]} T / off | far" in K]
 for a, w in zip(ax, ("far", "near")): forest(a, [(n if w == "far" else "", K[f"{c} T / off | {w}"], HARD, "o") for c, n in sn], (.45, 1.3)); a.set_title(w, fontsize=8.5, fontweight="bold")
 save(f, "fig_settings")
+f, ax = plt.subplots(1, 2, figsize=(5.8, 2.5), sharey=True, gridspec_kw=dict(wspace=.12)); N_ = (50, 100, 200, 400)
+for a, w in zip(ax, ("far", "near")):
+    a.axhline(1, color="k", lw=.7)
+    for c, l, k, m, dx in (("off", "no rule", FREE, "o--", .97), ("both", "both rules guaranteed", HARD, "s-", 1.03)):
+        x = [K[f"{'base' if i == 100 else f'it{i}'} {c} / classical | {w}"] for i in N_]; y = np.array([z["R"] for z in x]); e = np.array([z["R95"] for z in x]).T
+        a.errorbar(np.array(N_) * dx, y, yerr=[y - e[0], e[1] - y], fmt=m, color=k, ms=4.5, capsize=2, lw=1.3, label=l)
+    a.set_xscale("log"); a.set_xticks(N_); a.set_xticklabels(map(str, N_)); a.minorticks_off(); a.set_xlabel("Training iterations"); a.set_title(w, fontsize=8.5, fontweight="bold")
+ax[0].set_ylabel("Error relative to\nthe two-site Sips formula"); ax[0].legend(fontsize=7, loc="upper left"); save(f, "fig_iterations")
 # process quantities (added)
 if "swing" in K:
     f, ax = plt.subplots(1, 3, figsize=(7.2, 2.4), gridspec_kw=dict(wspace=.5)); cs = [("off-off", "no\nrule", FREE), ("off-pen", "pena-\nlised", PEN), ("off-hard", "guaran-\nteed", HARD), ("classical", "two-site\nSips", CLA)]

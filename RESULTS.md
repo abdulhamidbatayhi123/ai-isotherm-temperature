@@ -25,3 +25,12 @@ Exploratory, found after the results: where the free model breaks rule T (162 of
   (1.17 [1.00, 1.40]); with rule T there is no difference larger than 25 % (0.97 NEAR, 0.94 FAR). All models are far better than copying the nearest isotherm.
 - One water set carries identical points at 393 and 413 K (results/duplicates.json); without it no confirmatory ratio changes by more than 0.001.
 - Tasks in which the free network breaks rule T carry 54 % of the total gain (paper/split.py), so "mostly" would be too strong.
+
+## Added after a review round, 2026-12-27 (results/added.json, all from scripts/added.py)
+- Records (scripts/audit_records.py, record_errors.py): 16 of 338 sets carry likely database errors. Without them H1 0.81 [0.70, 0.93], H2 0.81 [0.73, 0.88], H4 0.86 [0.77, 0.95].
+- Rule T against rule P directly: 0.95 [0.84, 1.04] FAR, 0.94 [0.88, 1.02] NEAR: not separated.
+- Settings (scripts/sensitivity.py): gain FAR 9 % at 50 iterations, 18 % at 100 (frozen), 30 % at 200, 39 % at 400; none at mu = 1e-2. With both rules the error changes by less than 1 % from 50 to 400.
+- Penalty weight: violations 21 % (0.01), 8 % (1, frozen), 1 % (100); at 100 the FAR error against the guarantee is 1.13 [1.03, 1.36].
+- Formulas (scripts/formulas.py): both rules / dual-site Langmuir 0.70 FAR, 0.82 NEAR; level with two-site Sips NEAR.
+- Process quantities (scripts/process.py, low_pressure.py): heat off by > 10 kJ/mol 36 -> 20 % of tasks; below 10 % uptake the offset c costs accuracy.
+- FAR and NEAR are confounded with the number of temperatures (212 of 219 FAR tasks have three) and with the hidden side (177 hide the coldest).

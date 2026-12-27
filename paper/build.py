@@ -22,6 +22,10 @@ D = J("results/added.json"); K = lambda n, w: D[f"{n} | {w}"]; RE = J("results/r
 ci3 = lambda x: f"{x['R']:.3f}\\;[{x['R95'][0]:.3f}, {x['R95'][1]:.3f}]"
 def synmax():
     m = max(abs(K(f"synonyms merged {n}", w)["R"] - A["tests"][h]["R"]) for h, n, w in (("H1", "T / off", "far"), ("H2", "T / off", "near"), ("H3", "pen / T", "far"), ("H4", "P / off", "far"))); return f"{np.ceil(100 * m) / 100:.2f}"
+def itmax():
+    m = max(abs(K(f"{c} both / same at base", w)["R"] - 1) for c in ("it50", "it200", "it400") for w in ("far", "near")); assert m < .01; return "1"
+def setrange():
+    v = [K(f"{c} T / off", w)["R"] for c in ("k2", "k8", "no_offset", "random_sign") for w in ("far", "near")]; return f"{100 * (1 - max(v)):.0f} to {100 * (1 - min(v)):.0f}"
 def records():
     n = {"N-Butane": "Butane", "Carbon Dioxide": "Carbon dioxide", "P-Xylene": "p-Xylene"}
     return "".join(f"{n.get(k[2], k[2])} & \\url{{{k[0]}}} & {x['reason'][0].upper() + x['reason'][1:].replace('%', chr(92) + ',' + chr(92) + '%')}\\\\\n" for x in sorted(RE, key=lambda x: x["key"]) for k in [x["key"].split("|")])

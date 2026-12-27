@@ -1,5 +1,5 @@
 Nine networks differ only in how they treat two physical rules of adsorption
-Test on 338 measured data sets, with hypotheses and analysis fixed in advance
-Guaranteeing the temperature rule cut the extrapolation error by 18 % on average
-Adding the pressure rule to the temperature rule brought no further gain
-The rule brings the network level with textbook methods, not clearly above them
+Test on 338 measured data sets, with hypotheses and main analysis fixed in advance
+The temperature rule cut the error at unmeasured temperatures by 18 % on average
+Without rules the network got worse with longer training; with rules it was stable
+With rules it matched two-site Sips and was more accurate than dual-site Langmuir
