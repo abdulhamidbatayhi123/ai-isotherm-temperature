@@ -49,5 +49,5 @@ a = ax[1]; a.axis("off"); a.set_xlim(0, 1); a.set_ylim(0, 1); f.canvas.draw(); a
 box(a, .02, .60, .96, .34, "Uptake must not rise\nwith temperature", "#BFDCEE", fs=9); box(a, .02, .08, .96, .34, f"Pre-specified test on\n{S['sets']} measured data sets", fs=9); arrow(a, (.5, .60), (.5, .42))
 a = ax[2]; a.spines[["top", "right"]].set_visible(False); v = [B["off-off / clausius | near"]["R"], B["off-hard / clausius | near"]["R"]]; e = [B["off-off / clausius | near"]["R95"], B["off-hard / clausius | near"]["R95"]]
 for i, c in enumerate((FREE, HARD)): a.errorbar(i, v[i], yerr=[[v[i] - e[i][0]], [e[i][1] - v[i]]], fmt="o", color=c, ms=9, capsize=4, lw=2)
-a.axhline(1, color="k", lw=1); a.set_xlim(-.5, 1.5); a.set_ylim(.8, 1.35); a.set_xticks([0, 1]); a.set_xticklabels(["free\nnetwork", "network\nwith rule"], fontsize=9); a.set_ylabel("Error relative to\ntextbook method", fontsize=9); a.set_title("The rule closes the gap to\nthe textbook method", fontsize=10, fontweight="bold")
+a.axhline(1, color="k", lw=1); a.set_xlim(-.5, 1.5); a.set_ylim(.8, 1.35); a.set_xticks([0, 1]); a.set_xticklabels(["free\nnetwork", "network\nwith rule"], fontsize=9); a.set_ylabel("Error relative to the\nClausius–Clapeyron method", fontsize=9); a.set_title("The rule closes the gap to\na textbook method", fontsize=10, fontweight="bold")
 save(f, "graphical_abstract")
