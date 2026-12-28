@@ -1,10 +1,10 @@
 """Fill src.tex from result files, write refs.bib from the Crossref records, compile, run gates. python paper/build.py"""
-import glob, json, os, pathlib, re, subprocess, sys
+import glob, json, os, pathlib, re, subprocess, sys, unicodedata
 import numpy as np
 os.chdir(pathlib.Path(__file__).resolve().parents[1]); J = lambda p: json.load(open(p, encoding="utf-8"))
 A, S, B, W, G, U = J("results/analysis.json"), J("paper/summary.json"), J("results/baselines.json"), J("results/violation_shares.json"), J("paper/subgroups.json"), J("results/duplicates.json")
 Z = {k: x for f in glob.glob("results/secondary_[0-9].json") for k, x in J(f).items()}; H1, H2, H3, H4 = (A["tests"][f"H{i}"] for i in (1, 2, 3, 4)); H5 = Z["H5"]
-th = lambda n: f"{n:,}".replace(",", "\\,"); ci = lambda x: f"{x['R']:.2f}\\;[{x['R95'][0]:.2f}, {x['R95'][1]:.2f}]"; pc = lambda x: f"{100 * (1 - x['R']):.0f}"
+th = lambda n: f"{n:,}".replace(",", "\\," if n >= 10000 else ""); ci = lambda x: f"{x['R']:.2f}\\;[{x['R95'][0]:.2f}, {x['R95'][1]:.2f}]"; pc = lambda x: f"{100 * (1 - x['R']):.0f}"
 P = lambda n, w: Z[f"primary | {n} | {w}"]; X = lambda n, w: Z[f"{n} | rule T guaranteed / off | {w}"]; N = lambda n, w: B[f"{n} | {w}"]
 pv = lambda p: "$<0.001$" if p < .001 else f"{p:.3f}"
 row = lambda x: f"{x['groups']} & {ci(x)} & {x['R_median']:.2f} & {pv(x.get('p_holm', x['p']))} & {x['words'].replace('%', chr(92) + '%')}"
@@ -56,6 +56,12 @@ bib += """@misc{pavsekhard, author={Pav{\\v s}ek, Jan and Rittig, Jan G. and Mit
 @misc{code, author={Batayhi, Abdulhamid}, title={{Code, frozen protocol and results for: Do physical rules help a neural network predict adsorption isotherms at unmeasured temperatures? [software]}}, year={2026}, howpublished={Zenodo, version 1.0.0}, doi={10.5281/zenodo.25673531}}
 @misc{isodb, author={Siderius, Daniel}, title={{NIST/ARPA-E Database of Novel and Emerging Adsorbent Materials [dataset]}}, year={2020}, howpublished={National Institute of Standards and Technology, version 1.0.4}, doi={10.18434/T43882}}
 """
+def ascii_tex(t):   # plain ASCII with LaTeX accents: BibTeX cuts multi-byte letters when it makes initials
+    acc = {"\u0300": "`", "\u0301": "'", "\u0302": "^", "\u0303": "~", "\u0308": '"', "\u030c": "v ", "\u0327": "c "}; o = ""
+    for c in t.replace("\u2013", "--").replace("\u2019", "'"):
+        d = unicodedata.normalize("NFD", c); o += c if ord(c) < 128 else "{" + chr(92) + acc[d[1]] + d[0] + "}"
+    return o
+bib = ascii_tex(bib); assert bib.isascii()
 open("paper/refs.bib", "w", encoding="utf-8").write(bib); open("paper/main.tex", "w", encoding="utf-8").write(tex)
 # gates
 cited = {k for g in re.findall(r"\\cite[pt](?:\[[^\]]*\])*\{([^}]+)\}", tex) for k in g.split(",")}; have = set(re.findall(r"@\w+\{(\w+),", bib)); assert cited == have, (cited - have, have - cited)
