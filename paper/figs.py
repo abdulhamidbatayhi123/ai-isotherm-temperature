@@ -96,7 +96,8 @@ for a, w in zip(ax, ("far", "near")):
 ax[0].set_ylabel("Error relative to\nthe two-site Sips formula"); ax[0].legend(fontsize=7, loc="upper left"); save(f, "fig_iterations")
 # process quantities (added)
 if "swing" in K:
-    f, ax = plt.subplots(1, 3, figsize=(7.2, 2.4), gridspec_kw=dict(wspace=.5)); cs = [("off-off", "no\nrule", FREE), ("off-pen", "pena-\nlised", PEN), ("off-hard", "guaran-\nteed", HARD), ("classical", "two-site\nSips", CLA)]
-    for a, (q, z, t) in zip(ax, (("Q", "off10", "Heat of adsorption off by more\nthan 10 kJ/mol (% of tasks)"), ("swing", "wrong_sign", "Swing capacity with\nthe wrong sign (% of tasks)"), ("swing", "within20", "Swing capacity within\n20 % of measured (% of tasks)"))):
+    K["cycle"] = {c: dict(miss=x) for c, x in json.load(open("results/cycle_heat.json"))["all cs1.0 tol0.2"]["share"].items()}
+    f, ax = plt.subplots(2, 2, figsize=(5.6, 4.7), gridspec_kw=dict(wspace=.45, hspace=.45)); ax = ax.ravel(); cs = [("off-off", "no\nrule", FREE), ("off-pen", "pena-\nlised", PEN), ("off-hard", "guaran-\nteed", HARD), ("classical", "two-site\nSips", CLA)]
+    for a, (q, z, t) in zip(ax, (("Q", "off10", "Heat of adsorption off by more\nthan 10 kJ/mol (% of tasks)"), ("swing", "wrong_sign", "Swing capacity with\nthe wrong sign (% of tasks)"), ("swing", "within20", "Swing capacity within\n20 % of measured (% of tasks)"), ("cycle", "miss", "Regeneration heat off by more\nthan 20 % (% of tasks)"))):
         v_ = [100 * K[q][c][z] for c, *_ in cs]; a.bar(range(4), v_, color=[c[2] for c in cs]); a.set_xticks(range(4)); a.set_xticklabels([c[1] for c in cs], fontsize=6.6); a.set_ylabel(t, fontsize=7.5); [a.text(i, x + max(v_) * .02, f"{x:.0f}", ha="center", fontsize=7.5) for i, x in enumerate(v_)]
-    [tag(a, s_, -.34) for a, s_ in zip(ax, "abc")]; save(f, "fig_process")
+    [tag(a, s_, -.34) for a, s_ in zip(ax, "abcd")]; save(f, "fig_process")

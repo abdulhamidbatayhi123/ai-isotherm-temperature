@@ -6,7 +6,7 @@ This definition was written before any value of it was computed for any model.
 T_hot, T_cold  the hidden temperature and the nearest measured one, in the order that makes T_hot the hotter
 dn             uptake at T_cold minus uptake at T_hot at the highest usable pressure ("swing" of process.py), in mol per kg
 Q              isosteric heat ("Q" of process.py), measured: straight line through all isotherms; model: at the hidden temperature
-cs             specific heat of the solid, 1 kJ/(kg K); 0.6 and 1.4 are the variants
+cs             specific heat of the solid, 1 kJ/(kg K); 0.6 and 1.4 are the variants (0.4, the lowest value of doi 10.1038/s41563-022-01374-3, was added after the first run)
 No heat recovery, no void gas, no heat capacity of the adsorbed gas: this is a yardstick for the isotherm model, not a process design.
 
 Tasks   unit of uptake per mass (screen: per_mass); measured swing > 2 % of the largest training uptake; measured heat 5 to 200 kJ/mol;
@@ -40,7 +40,7 @@ def share(S, f): d = v.groups([(x["group"], *x["id"], f(x)) for x in S]); return
 M = ("off-off", "off-pen", "off-hard", "hard-hard", "classical"); O = dict(tasks=len(T), groups=len({x["group"] for x in T}), far=sum(x["far"] for x in T))
 h = [heat(x, None, 1.0) for x in T]; O["measured median"] = float(np.median(h)); O["sensible share median"] = float(np.median([1 - x["r"]["Q"] / y for x, y in zip(T, h)]))
 for name, S in (("all", T), ("far", [x for x in T if x["far"]]), ("near", [x for x in T if not x["far"]])):
-    for cs in (1.0, .6, 1.4):
+    for cs in (1.0, .6, 1.4, .4):
         for tol in (.2, .1, .5):
             if name != "all" and (cs, tol) != (1.0, .2): continue
             O[f"{name} cs{cs} tol{tol}"] = dict(tasks=len(S), groups=len({x["group"] for x in S}), share={m: share(S, lambda x: miss(x, m, cs, tol))[0] for m in M},

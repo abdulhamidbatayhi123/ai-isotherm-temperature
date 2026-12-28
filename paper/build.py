@@ -18,7 +18,7 @@ def errors():
     for a in n:
         for b in n: o += f"{n[a]} & {n[b]} & {f(a + '-' + b)}\\\\\n"
     return o + f"\\midrule\n\\multicolumn{{2}}{{l}}{{Two-site Sips formula}} & {f('classical')}\\\\\n"
-D = J("results/added.json"); K = lambda n, w: D[f"{n} | {w}"]; RE = J("results/record_errors.json")["sets"]; RB = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"][len({x["key"] for x in RE} & set(J("results/rule_breaking_sets.json")))]
+D = J("results/added.json"); Y = J("results/cycle_heat.json"); YM = Y["all cs1.0 tol0.2"]; ych = lambda k, d="off-hard minus off-off": (lambda x: f"{-100 * x[0]:.0f} points ({-100 * x[2]:.0f} to {-100 * x[1]:.0f})")(Y[k][d]); K = lambda n, w: D[f"{n} | {w}"]; RE = J("results/record_errors.json")["sets"]; RB = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"][len({x["key"] for x in RE} & set(J("results/rule_breaking_sets.json")))]
 ci3 = lambda x: f"{x['R']:.3f}\\;[{x['R95'][0]:.3f}, {x['R95'][1]:.3f}]"
 def synmax():
     m = max(abs(K(f"synonyms merged {n}", w)["R"] - A["tests"][h]["R"]) for h, n, w in (("H1", "T / off", "far"), ("H2", "T / off", "near"), ("H3", "pen / T", "far"), ("H4", "P / off", "far"))); return f"{np.ceil(100 * m) / 100:.2f}"
@@ -42,7 +42,7 @@ KEY = {"langmuir": "10.1021/ja02242a004", "sips": "10.1063/1.1746922", "nuhnen":
        "pavsekcace": "10.1016/j.compchemeng.2026.109678", "raissi": "10.1016/j.jcp.2018.10.045", "karniadakis": "10.1038/s42254-021-00314-5", "daniels": "10.1109/TNN.2010.2044803", "park": "10.1021/acs.chemmater.7b04287", "myers": "10.1021/la026399h",
        "suh": "10.1021/cr200274s", "dong": "10.1021/acs.jpcb.5c05384", "toth": "10.1016/0001-8686(94)00226-3", "aicc": "10.1093/biomet/76.2.297", "hanna": "10.1039/d4sc05115g", "rittigmitsos": "10.1039/d4sc04554h", "han": "10.1021/acs.iecr.5b01305", "schneemann": "10.1039/C4CS00101J", "marquardt": "10.1137/0111030", "sumida": "10.1021/cr2003272", "cao": "10.1016/j.cej.2023.146553", "yu": "10.1021/acs.jpcc.1c05266", "lakens": "10.1177/2515245918770963", "nosek": "10.1073/pnas.1708274114",
        "lin": "10.1038/s41524-025-01819-8", "mayer": "10.1021/acs.iecr.4c01395", "farmahini": "10.1021/acs.chemrev.0c01266", "nooraiepour": "10.1021/acsomega.6c08678", "rittig": "10.1039/d3dd00103b", "lu": "10.1137/21m1397908", "mason": "10.1039/c1ee01720a", "hanikel": "10.1038/s41565-020-0673-x",
-       "sun": "10.1039/c8sc05340e", "exa": "10.1021/acs.langmuir.5b02390", "exb": "10.1039/c3sc52348a", "exc": "10.1021/la4004998", "exd": "10.1007/s10450-020-00206-7"}
+       "sun": "10.1039/c8sc05340e", "moosavi": "10.1038/s41563-022-01374-3", "exa": "10.1021/acs.langmuir.5b02390", "exb": "10.1039/c3sc52348a", "exc": "10.1021/la4004998", "exd": "10.1007/s10450-020-00206-7"}
 TODO_OK = "--draft" in sys.argv
 ABB = {"The Journal of Chemical Physics": "J. Chem. Phys.", "Computers &amp; Chemical Engineering": "Comput. Chem. Eng.", "Journal of Computational Physics": "J. Comput. Phys.", "Nat Rev Phys": "Nat. Rev. Phys.", "Journal of the Society for Industrial and Applied Mathematics": "J. Soc. Ind. Appl. Math.",
        "Advances in Methods and Practices in Psychological Science": "Adv. Methods Pract. Psychol. Sci.", "npj Comput Mater": "npj Comput. Mater.", "Advances in Colloid and Interface Science": "Adv. Colloid Interface Sci.", "Chemical Engineering Journal": "Chem. Eng. J."}

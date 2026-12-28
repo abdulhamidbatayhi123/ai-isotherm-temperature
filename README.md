@@ -9,7 +9,7 @@ Code, frozen protocol and results of a pre-specified comparison on 338 sets of m
 - `scripts/run_confirmatory.py`, `analyse.py`, `second_scorer.py`: the pre-specified run and its two scorings
 - `scripts/secondary.py`, `violations.py`: analyses named in the protocol, coded after the main results
 - Added after the results: `scripts/baselines.py`, `duplicates.py`, `formulas.py` (more formulas), `formulas_same.py` (all formulas fitted alike), `sensitivity.py` (other settings), `validate_free.py` (a free network that chooses its own setting), `process.py`
-  and `low_pressure.py` (heat, swing, low uptake), `audit_records.py` and `record_errors.py` (errors in the database), `added.py` (scores them all)
+  and `low_pressure.py` (heat, swing, low uptake), `cycle_heat.py` (heat per mole in a temperature swing cycle), `audit_records.py` and `record_errors.py` (errors in the database), `added.py` (scores them all)
 - `results/`: every result file; `RESULTS.md` is a summary; `paper/`: figures and manuscript, numbers filled in from `results/`
 
 ## Data
@@ -26,6 +26,6 @@ Python 3 with the packages in `requirements.txt`, all commands from the reposito
     python paper/split.py
     python paper/build.py          # fills the numbers into the manuscript; the PDF needs Tectonic (path in the variable TECTONIC)
 
-The fits, `paper/summary.py` and `paper/figs.py` need the raw isotherms.
+The fits, `scripts/cycle_heat.py`, `paper/summary.py` and `paper/figs.py` need the raw isotherms.
 
 Licence: MIT for the code and result files. Cite as in `CITATION.cff` (doi:10.5281/zenodo.25673531).

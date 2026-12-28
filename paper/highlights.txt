@@ -1,5 +1,5 @@
-Nine networks differ only in how they treat two physical rules of adsorption
-Test on 338 measured data sets, with hypotheses and main analysis fixed in advance
+Pre-specified test of nine neural networks on 338 sets of measured isotherms
 The temperature rule cut the error at unmeasured temperatures by 18 % on average
+Heats of adsorption wrong by over 10 kJ/mol fell from 36 to 20 % of the tasks
 Without rules the network got worse with longer training; with rules it was stable
 With rules it was level with two-site Sips over short steps, and beat Langmuir
