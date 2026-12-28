@@ -1430,5 +1430,69 @@
   "page": "1137-1152",
   "year": 2020,
   "type": "journal-article"
+ },
+ "10.1038/s41563-022-01374-3": {
+  "title": "A data-science approach to predict the heat capacity of nanoporous materials",
+  "authors": [
+   [
+    "Moosavi",
+    "Seyed Mohamad"
+   ],
+   [
+    "Novotny",
+    "Balázs Álmos"
+   ],
+   [
+    "Ongari",
+    "Daniele"
+   ],
+   [
+    "Moubarak",
+    "Elias"
+   ],
+   [
+    "Asgari",
+    "Mehrdad"
+   ],
+   [
+    "Kadioglu",
+    "Özge"
+   ],
+   [
+    "Charalambous",
+    "Charithea"
+   ],
+   [
+    "Ortega-Guerrero",
+    "Andres"
+   ],
+   [
+    "Farmahini",
+    "Amir H."
+   ],
+   [
+    "Sarkisov",
+    "Lev"
+   ],
+   [
+    "Garcia",
+    "Susana"
+   ],
+   [
+    "Noé",
+    "Frank"
+   ],
+   [
+    "Smit",
+    "Berend"
+   ]
+  ],
+  "journal": "Nat. Mater.",
+  "full": "Nature Materials",
+  "volume": "21",
+  "issue": "12",
+  "page": "1419-1425",
+  "year": 2022,
+  "type": "journal-article"
  }
 }
